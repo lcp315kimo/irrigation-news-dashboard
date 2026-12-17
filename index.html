@@ -24,7 +24,7 @@ a{color:#17603c}
 <header><h1>農田水利署新聞儀表板</h1>
 <p>台中管理處／農田水利署（署本部）／其他管理處，每類分正向與負面新聞（中性歸正向）</p>
 <p id="updated">載入中…</p>
-<p>每天 07:00、16:00 整理過去 24 小時新聞，公開頁於 07:17、16:17 更新。來源：新聞媒體＋政府公告＋社群貼文，每則附出處與原文連結。</p></header>
+<p>每天 07:00、12:00、16:00 整理過去 24 小時新聞，公開頁於 07:17、12:17、16:17 更新。來源：新聞媒體＋政府公告＋社群貼文，每則附出處與原文連結。網頁僅保留 30 日內新聞，新聞內容預設折疊，點擊標題展開。</p></header>
 <main>
 <section class="cards" id="cards"></section>
 <div class="filters">
@@ -34,7 +34,7 @@ a{color:#17603c}
 <input id="from" type="date"><input id="to" type="date">
 </div>
 <section id="list"></section>
-<p class="note">說明：正向＝表揚、獲獎、完工、便民、政策利多、活動成果及中性報導；負面＝抗議陳情、工程爭議、停水缺水、弊案調查、災害損失、被質疑批評等。自動分類為初步判定，實際內容以原文為準。同一則新聞只歸一類（台中管理處＞其他管理處＞署本部），歷史紀錄保留可查詢。</p>
+<p class="note">說明：正向＝表揚、獲獎、完工、便民、政策利多、活動成果及中性報導；負面＝抗議陳情、工程爭議、停水缺水、弊案調查、災害損失、被質疑批評等。自動分類為初步判定，實際內容以原文為準。同一則新聞只歸一類（台中管理處＞其他管理處＞署本部），歷史紀錄保留 30 日可查詢，超過 30 日自動移除。</p>
 </main>
 <script>
 let ALL=[];
@@ -42,7 +42,9 @@ const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&g
 async function load(){
  const d=await (await fetch("data.json?"+Date.now())).json();
  document.getElementById("updated").textContent="最近整理："+d.updatedAt+"（Asia/Taipei）";
- ALL=d.checks.flatMap(c=>c.findings).sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
+ const cutoff=new Date(Date.now()-30*24*3600*1000);
+ ALL=d.checks.flatMap(c=>c.findings).filter(f=>new Date(f.publishedAt.replace(" ","T")+":00+08:00")>=cutoff)
+   .sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
  const cats=["台中管理處","農田水利署","其他管理處"];
  document.getElementById("cards").innerHTML=cats.map(cat=>{
    const p=ALL.filter(f=>f.category===cat&&f.sentiment==="正向").length;
@@ -57,11 +59,12 @@ function render(){
  const rows=ALL.filter(f=>(!kw||(f.title+f.source).includes(kw))&&(!cat||f.category===cat)&&(!sent||f.sentiment===sent)
    &&(!from||f.publishedAt.slice(0,10)>=from)&&(!to||f.publishedAt.slice(0,10)<=to));
  document.getElementById("list").innerHTML=rows.length?rows.map(f=>`<article class="item">
-  <h3><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.title)}</a></h3>
-  <div><span class="tag">${esc(f.category)}${f.office?"・"+esc(f.office):""}</span>
-  <span class="tag ${f.sentiment==="負面"?"neg":""}">${esc(f.sentiment)}</span></div>
+  <details><summary style="cursor:pointer"><b>${esc(f.title)}</b>
+  <span class="tag">${esc(f.category)}${f.office?"・"+esc(f.office):""}</span>
+  <span class="tag ${f.sentiment==="負面"?"neg":""}">${esc(f.sentiment)}</span></summary>
   <p class="meta">出處：${esc(f.source)}｜發布：${esc(f.publishedAt)}（Asia/Taipei）｜判定：${esc(f.reason)}</p>
-  </article>`).join(""):'<p class="note">目前條件下沒有新聞紀錄。</p>';
+  <p><a href="${esc(f.url)}" target="_blank" rel="noopener">開啟原文（${esc(f.source)}）</a></p>
+  </details></article>`).join(""):'<p class="note">目前條件下沒有新聞紀錄。</p>';
 }
 for(const id of ["kw","cat","sent","from","to"])document.getElementById(id).addEventListener("input",render);
 load();
