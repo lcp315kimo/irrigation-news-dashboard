@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>農田水利署新聞儀表板</title>
+<style>
+body{font-family:system-ui,"Noto Sans TC",sans-serif;margin:0;background:#f4f7f5;color:#1c2b24}
+header{background:#17603c;color:#fff;padding:20px}
+header h1{margin:0 0 6px;font-size:24px} header p{margin:2px 0;opacity:.92;font-size:14px}
+main{max-width:1080px;margin:auto;padding:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:16px}
+.card{background:#fff;border-radius:12px;padding:14px;box-shadow:0 1px 4px #0002}
+.card h2{font-size:17px;margin:0 0 8px}
+.pos{color:#17603c;font-weight:700}.neg{color:#b3261e;font-weight:700}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.filters input,.filters select{padding:8px;border:1px solid #bbb;border-radius:8px;font-size:14px}
+.item{background:#fff;border-radius:12px;padding:14px;margin-bottom:10px;box-shadow:0 1px 4px #0002}
+.item h3{margin:0 0 6px;font-size:16px;line-height:1.45}
+.meta{font-size:13px;color:#555}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;margin-right:6px;background:#e3efe7}
+.tag.neg{background:#fbe7e5;color:#b3261e}
+a{color:#17603c}
+.note{font-size:13px;color:#555;background:#fff;border-radius:12px;padding:12px}
+</style></head><body>
+<header><h1>農田水利署新聞儀表板</h1>
+<p>台中管理處／農田水利署（署本部）／其他管理處，每類分正向與負面新聞（中性歸正向）</p>
+<p id="updated">載入中…</p>
+<p>每天 07:00、16:00 整理過去 24 小時新聞，公開頁於 07:17、16:17 更新。來源：新聞媒體＋政府公告＋社群貼文，每則附出處與原文連結。</p></header>
+<main>
+<section class="cards" id="cards"></section>
+<div class="filters">
+<input id="kw" type="search" placeholder="關鍵字搜尋（標題／出處）">
+<select id="cat"><option value="">全部類別</option><option>台中管理處</option><option>農田水利署</option><option>其他管理處</option></select>
+<select id="sent"><option value="">正向＋負面</option><option>正向</option><option>負面</option></select>
+<input id="from" type="date"><input id="to" type="date">
+</div>
+<section id="list"></section>
+<p class="note">說明：正向＝表揚、獲獎、完工、便民、政策利多、活動成果及中性報導；負面＝抗議陳情、工程爭議、停水缺水、弊案調查、災害損失、被質疑批評等。自動分類為初步判定，實際內容以原文為準。同一則新聞只歸一類（台中管理處＞其他管理處＞署本部），歷史紀錄保留可查詢。</p>
+</main>
+<script>
+let ALL=[];
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+async function load(){
+ const d=await (await fetch("data.json?"+Date.now())).json();
+ document.getElementById("updated").textContent="最近整理："+d.updatedAt+"（Asia/Taipei）";
+ ALL=d.checks.flatMap(c=>c.findings).sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
+ const cats=["台中管理處","農田水利署","其他管理處"];
+ document.getElementById("cards").innerHTML=cats.map(cat=>{
+   const p=ALL.filter(f=>f.category===cat&&f.sentiment==="正向").length;
+   const n=ALL.filter(f=>f.category===cat&&f.sentiment==="負面").length;
+   return `<div class="card"><h2>${cat}</h2><div>累計 <b>${p+n}</b> 則</div>
+   <div class="pos">正向 ${p} 則</div><div class="neg">負面 ${n} 則</div></div>`}).join("");
+ render();
+}
+function render(){
+ const kw=document.getElementById("kw").value.trim(),cat=document.getElementById("cat").value,
+ sent=document.getElementById("sent").value,from=document.getElementById("from").value,to=document.getElementById("to").value;
+ const rows=ALL.filter(f=>(!kw||(f.title+f.source).includes(kw))&&(!cat||f.category===cat)&&(!sent||f.sentiment===sent)
+   &&(!from||f.publishedAt.slice(0,10)>=from)&&(!to||f.publishedAt.slice(0,10)<=to));
+ document.getElementById("list").innerHTML=rows.length?rows.map(f=>`<article class="item">
+  <h3><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.title)}</a></h3>
+  <div><span class="tag">${esc(f.category)}${f.office?"・"+esc(f.office):""}</span>
+  <span class="tag ${f.sentiment==="負面"?"neg":""}">${esc(f.sentiment)}</span></div>
+  <p class="meta">出處：${esc(f.source)}｜發布：${esc(f.publishedAt)}（Asia/Taipei）｜判定：${esc(f.reason)}</p>
+  </article>`).join(""):'<p class="note">目前條件下沒有新聞紀錄。</p>';
+}
+for(const id of ["kw","cat","sent","from","to"])document.getElementById(id).addEventListener("input",render);
+load();
+</script></body></html>
