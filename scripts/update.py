@@ -111,7 +111,7 @@ def main():
     if DATA.exists():
         data = json.loads(DATA.read_text(encoding="utf-8"))
     else:
-        data = {"updatedAt": "", "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）", "checks": []}
+        data = {"updatedAt": "", "schedule": "每天 07:00、12:00、16:00 整理過去 24 小時新聞（公開頁 07:17、12:17、16:17 更新），僅保留 30 日內新聞", "checks": []}
     known = {f["url"] for chk in data["checks"] for f in chk["findings"]}
     new = [f for f in found if f["url"] not in known]
     counts = {}
@@ -123,6 +123,11 @@ def main():
         "summary": "；".join(f"{c}{s} {n} 則" for (c, s), n in sorted(counts.items())) or "本次無新增新聞",
         "findings": new,
     })
+    # 僅保留 30 日內新聞與整理紀錄
+    keep_from = (now - timedelta(days=30)).strftime("%Y-%m-%d %H:%M")
+    for chk in data["checks"]:
+        chk["findings"] = [f for f in chk["findings"] if f["publishedAt"] >= keep_from]
+    data["checks"] = [c for c in data["checks"] if c["checkedAt"] >= keep_from]
     data["updatedAt"] = now.strftime("%Y-%m-%d %H:%M")
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"checked {total}, new {len(new)}, counts {counts}")
