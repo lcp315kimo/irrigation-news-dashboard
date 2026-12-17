@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17 09:05",
+ "updatedAt": "2026-12-17 09:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -26,6 +26,34 @@
      "category": "農田水利署",
      "sentiment": "正向",
      "reason": "標題含正向關鍵詞：節水、智慧",
+     "office": ""
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-17 09:18",
+   "resultCount": 174,
+   "newCount": 2,
+   "summary": "農田水利署正向 2 則",
+   "findings": [
+    {
+     "title": "🌊 水還在流，灌溉的田不在了——隆恩圳，好像被新竹人忘了。\n💎 三民路旁，還藏著一個新竹的寶庫！\n\n新竹 3D 巡禮--15｜隆恩圳：「四百甲」說的不是長度，是這條圳灌溉的田\n\n📌 追蹤我，每週至少一集，帶你用 3D 逛台灣的景點。\n\n三民路步道旁的隆恩圳，還有個名字叫「四百甲圳」。很多人以為是這條圳有四百甲那麼長，其實不是：農田水利署記載，它灌溉的田地最多約四百甲，名字說的是灌溉面積。\n\n清康熙末年，竹塹一帶開圳，引頭前溪的水進農田；乾隆年間，田地和水圳歸公，改稱「隆恩圳」，成了竹塹重要的官圳。水怎麼分、水租怎麼收、圳壞了誰出錢修，是這條圳能不能長久使用的關鍵。\n\n後來這條圳旁多了步道。2018 年前後，三民路從東大路到民主路這一段做了親水改造。這支全片約 5 分 20 秒，用 3D 帶你從水面往上看：石砌護岸、岸頂的步道、橫跨水渠的小橋。金線標岸頂，青線標水面，高低差直接畫在模型上。\n\n七講，跟著水走一遍：\n00:00 片頭｜腳下這條水路\n00:21 01｜為什麼叫四百甲圳\n00:56 02｜水租和修圳\n01:37 03｜跟水走一遍\n02:23 04｜主幹之外還有什麼\n03:06 05｜在市區找三民路親水段\n03:51 06｜3D 看護岸和水面\n04:40 07｜從灌溉到散步\n05:14 片尾｜影像與資料來源\n\n下次走過三民路，在橋上停一停。低頭看看橋下的水，再想想「四百甲圳」這個名字裡的那一片片田。\n\n👉【追蹤我】每週至少更新一集，不錯過下一座古蹟或地景！\n\n#新竹3D巡禮 #新竹 #隆恩圳 #四百甲圳 #三民路 #水圳 #文化資產 #3D導覽",
+     "url": "https://news.google.com/rss/articles/CBMivAdBVV95cUxNUmVLMkxjSENLS1B6Q0V5OFFQUVBnSjhVcFpJLTJtbWFHTGVySG1hbEFTTl90RTJkbkhzWEU0MTRLU2FOWFVKQ0JwemN3VXNsdjhPNXNKR05pQ0VlOUFJY05ERnRjWkpMVmFXSXFIZ0ZuV2xMSmYta1lBYVhSRHlvUUk4Wlk5SXcxRzFaaFRUQmR3T3JTT3ZscDdpUHoyeVlyRWltYzNpWGljXzV1N0VBTmxOaVRDVGczZ3UzTS11UnFoNnVBY0sycWZUbEZER1ZpN3ROZGlaeDJLVG9uYTUzWHV1eDFCN21HWWhtckZlS2h1di1hNGxadnozMXI3SG5JVzYwNXpDRGZsdmRGTkRVZXFRR21iN0pSX1A4bXF4N3ZmWTN4RHhqUXZ3N2FKcXVnSkZMc0t0U3I1RVFJVTVqbHM5TzF0N0dDVEVZY25YR3FjTk9sX1RXcWQwSGtUTXhaVkYzU0V5VVZFNHhOQWNYajdBcS1qaHl0dlY2R0JvSkJibVM0TWp0eXhKWmZZYTdfTy1qcldZLWt1cGtxd3h5Z2N3Y2hlUXB3TVZ0UFNYY2pIa2poWnlKWm5qeFlia3MtQTFoT1lrVUEtWkY2bHc3YnBnb1UxcW8xbG5DRzN0NXFJUmM0bERQTFI0NmRZUW4xemZsMTBrOXpYa05JTXdiRGVOQi1ZVmx0U1FvMFJNdUNjMkdCaXRVX2U2NXBzQ3JKYXpCOHlCRk5KdE5oWjhGUjQ2YmpSeUlZcHE4LXZoMTlERUpUcTY3X2xrdjhRd05rbnlaa1FteFYyYnVJU3dzNzBhdUF5U0Z3ejRXa1pJc1Z6ZEhBWFJ1cVc4WFJod2dRLUNJNTBXRTNDajN6cVZNZ1ZpLW4zcGJoTVI3OTYtakk4bHBYUzhuek0xTjR0RkpPZ0xuSHp3UEx0QWtuNW9VUTZaUnlaZE5BUXVVTl90Ym55ZFBOaTFSV0ljZU90YVZCaE9MUTRNYnVPR3ZiVF8tcVREUG45S1RXNTQ0b1ctc2hUczJnRkZIblV5OUVaeFlZNFlfbGEyeDRKVEhlZWhKYldpNEdvVEQyVVN4VXItZk1yeGY1anBBbExVRkNiUzFwdFFQR2FFeXd6Ui1vQ05XT0FuTmFGcGhGZW1qS29zQ1dKS050Mm01VXFFXzM3ZFkwLVJNQTQ2TlhLemdHRHlQZDdnZi1FMmJEazB2bDZQbXJEdm5fM2V3M2I1bFd0b25IRjN3UnFLR3E0Mzk5ZDFBV1dlaHVLaXJjV25xXw?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-16 19:23",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    },
+    {
+     "title": "🌟持續推進，建設彰化！\n\n城市治理需要專業的決策，更需要中央地方攜手並進！素月今天分別與台電公司董事長曾文生、農業部農田水利署署長蔡昇甫，以及交通部觀光署署長陳玉秀，面對面交換意見，💪為彰化發展請命。\n\n從產業發展、農田水利灌溉工程、推動彰化觀光產業，每一項公共建設也都需要中央的大力支持。✅未來，素月會持續與中央攜手合作，為彰化爭取更多資源挹注，讓縣政持續推進，為縣民頭家創造更好的生活，一起為彰化開創更多發展機會。",
+     "url": "https://news.google.com/rss/articles/CBMiowhBVV95cUxNZ3hxaTZtOVFnMmhmcVhsQUNhczQ1dHpYTldDM2JJMUVtWnlqdlpBd2d4TDhFYW9CTUpsTGpHSVFfcWtJMHlZWERTY2ZPQkhISWhLUk10bmFmWHprM3N5eE5TUjhJM0liTmItbjNuc1VkNnNyT2ZaeWZGbE9OVmgyYi1ZdFljYjZsSVRMWXc2dFpqQUFfeG1ReGtBZ3FCb0thLVBtcnQ2Ymt1RFZxNW9KYXJNX3VHemhvekpQNm1XYU10RGpJR2JQOXpXY2ZkcjVwMGhEeDlUUGZQbi01VFZqYkNCVjBTeUZPUlpjV1RGUFY2Q1Z1ZFFJSi05R2QtckdqSVF0TWVEZXhVWHJJVkRDejhaRlpkcUJYN0ZvZUZGMXdJd1lDWWFCbWw4a1lrSUlHNTVnb3pqb0JaclREbGRVRW5BM2dHWTRMVjNWNXBDQnFqaURDU3M4eTRqR09kRGg3MThfS2VBVkwzWXZmcXZDOTA4aElmVlNIaHBGdW9mV2lUdW9ocnAzY2hIYXdsLW9WRGVId3hxWjAxWmZ3ektENmR3OHpqTzBGTGVsbTJ2aDdyT0hwemw1aGFmZ1Znc3BXMU83Snh5UzBINVM0RGhXVkdXSTIycklOZU1EUHZLLWtaOHdkZ3RBRnZNQVVPRW1lNWNiTm03bHd3NUtWbzFnUXdyeExGOVQzbEFuZ2hQUWdjZDRWOHZQRXNKZXpQUXg0ZkJtWVpOUThyX1RtbERiMzlOa0FVdlJjd0ZOanNxRW9xcFNwdmxBUE1oLWdhS1JtbXZLdUVOYzg2RFlHeHdjVDJiUTBQd1NPcEU2Rm1QMlBpZmo0bGFVRHBpejFPLXNGX2hjMUhXdHljSUdfWDZGS3Y4dFNoNnlNTU1vOWhOMHlOTHJMd2xPRlNmZHhTWUdEeHRJYVhNUlhnckNrTXh0SnRPZnNvd0g4RUM1dXpIZVpuWjB4Y0t3Y3p6WnRTUTZlZTZxOFBETE5CZmxHNjBRYmtvbmZ3M2xsNlo4c3VzdGhZRElxUE1pT3Mxd1N4SFVNeHh0SXRZR0kzdmJjZjNoSVJqOGxMSEQ5SC1HRDByM0tJeWtwVE1KenFJczN4RkViMUtFYVVUd1Mtb1N5WXFiclVsN2gwdnlzLU9pdWY3SGRGRWZiZFNQMGxJRk9FbmpIbTZoMWQtelo3cXEwR0cwXzFjb2FDXzJfaVpXQmhnWXQtT1JyNXk0VHJuVlFWZWNaZDRzbFNQaFR4N3Z4S184SV9yM1Y0U3kxaWFTZkNJb05yRTQ3dDQ0SEZvSFhDUkJGbkdMcHJJZlUwaG50bDlnamprT3pfSlF6VmhVOGNIYXJVYTZFRmdlOHlMSWVVV1U4ZFRMTEl5T1prWUkxMHQtdVFxcmFxUE43VFcxTTlwRGhiWFE?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-16 18:30",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：合作",
      "office": ""
     }
    ]
