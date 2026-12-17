@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17 16:18",
+ "updatedAt": "2026-12-17 23:05",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -101,6 +101,54 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": "雲林管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-17 23:05",
+   "resultCount": 124,
+   "newCount": 4,
+   "summary": "其他管理處正向 2 則；農田水利署正向 2 則",
+   "findings": [
+    {
+     "title": "公告農業部農田水利署新竹管理處申請地下水農業用水水權展限及變更登記。",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdWJKRFFhRi0yT1RXblo5VXN5Szk0N0hoLTREZHlGd0hlWnhpclhhSm1UZGhIbUNGdTQ4ZkwzbzZ1dU9jTEZxU1ZETHZNU2hZWjJBaEhSSGJ5U21CaTBEUEJqRE5hOWpsNlNNclFieDhDNVFsdDllTkt5eFE3Q3BMRjhHVEgwNlNNdFR1NnZaMUc1aDc2M3N5Ny0zRDNMRll0bjRuV0U3bm5QcE5RM3h2SWFuTzA?oc=5",
+     "source": "新竹市政府全球資訊網",
+     "publishedAt": "2026-12-17 19:31",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "新竹管理處"
+    },
+    {
+     "title": "農業部農田水利署雲林管理處公告一百一十六年第一期水稻作各埤圳兩期作田灌區灌溉通水日期",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BWkZFVkZpUnhrd08zbjhNQW9OR2E2aG1qT05sSDhLUG9FWkN0TWd0YXNYWjhOcEkyNGJXVndWS21pOHNjZGZWVzdxVExjQ0NwZFMxTExwcXpJaVN5Z095b0o3NFhjZ0x5WUoxdnVvTQ?oc=5",
+     "source": "嘉義縣太保市公所",
+     "publishedAt": "2026-12-17 16:02",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：通水",
+     "office": "雲林管理處"
+    },
+    {
+     "title": "精進灌溉節水管理技術-以嘉南灌溉區為例(第二期)」\n試驗田區農民溝通說明會\n\n議  程\n一、 內容說明：\n中華電信南區分公司執行水利署南水局「精進灌溉節水管理技術-以嘉南灌區為例(第二期)」委託服務案，本研究選定嘉南水利會五甲小組試驗田區進行現地試驗及監測儀器佈置，本研究將以試驗田區實地驗證測試新一代研發感測元件與中央智慧管理平台功能穩定性及適用性，進而拓展灌溉節水設備模組化，創造內需市場，並期能將開發之傳輸系統整合技術、感測元件產品及智慧管理分析軟體等技術輸出，爭取國際水資源科技產業市場商機。為利於計畫執行及農田水利會現地實際操作人員操作現地設備，規劃辦理本次農民溝通說明會。\n\n二、 研習對象：嘉南農田水利會(煩請轉知五甲小組試驗田區農民)、掌水工及業務相關同仁(嘉南農田水利會轄下麻豆區管理處、隆田工作站)\n三、 研習時間及地點：\n(一) 研習時間：107年6月22日(星期五）上午9時30分至12時\n(二) 研習地點：嘉南農田水利會烏山頭區管理處2樓會議室\n四、 報名方式：網路報名/單位調查表報名/至下方QR-code網路報名\n(一) 報名網址：https://goo.gl/EgFjhM\n(二) 聯絡人：邵文川經理，電話:0975-217188; 甘宜珮小姐、吳芝琪小姐，\n電話:06-2997596，Email: taia.irrig@gmail.com/ irrig@taia.org.tw\n(三) 為利掌握人數，請於6月19日(二) 前完成報名，現場並備有餐盒。",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XRk5yTXpmV0tkYm41NGF2VTQ3aG1tc0lYbDdSQWdFMGJLQm9laS1vaEtCMzgxWXZ6b3hUZTlwYkRUUVNGRW5xa2RCR3BsSGFrc1NzNkJXcURlUnVJVHRWbWtZVQ?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-17 14:53",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：節水、智慧",
+     "office": ""
+    },
+    {
+     "title": "雜湊值驗證",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeW8yQ0JodUhzU1l6MGI1bm5CR0NtQ2pYVm9Sa0ctN01ObzlSaDVvZ2ZFVE10dDBna19mVE9mUlZFLWF0WDBCdjAzUEc3NUNvN2x0UEd0TWxwTFUzSGFzS3JDRzJ5Q3VxRjV5RDJTVkJ1ZnVrQTdIN2YwZjJZLW5mUU85UEpRdXJBbTlBLWN2M3RSV2NpRng0ZFIwWE9IVWYxTm9ua0dFN3BVdm1YbjZNc1d4MlBsOXRjWEE?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-17 09:49",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
     }
    ]
   }
