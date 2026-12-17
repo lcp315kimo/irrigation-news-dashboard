@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17 09:18",
+ "updatedAt": "2026-12-17 13:31",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -55,6 +55,24 @@
      "sentiment": "正向",
      "reason": "標題含正向關鍵詞：合作",
      "office": ""
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-17 13:31",
+   "resultCount": 183,
+   "newCount": 1,
+   "summary": "其他管理處正向 1 則",
+   "findings": [
+    {
+     "title": "民國一百一十六年雲林管理處各埤圳兩期作田灌區第一期水稻作暨春季甘蔗灌區（第三小區）及地下水雜作灌區三年二作(第一小區）灌溉通水日期，敬請公告週知",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LaS1hUmZ0SlBMSmI4ZHM4QTFReUtZc28zb2Q4NXROUUZ0eG14Nk9UU2ZaV25QRDJPNmRUNXZENUJkd2h3bFVjWEFrQ1k2b2ZfRWpYejVxZFpCT05qTlNVU05PWFhndU0yU0ZZ?oc=5",
+     "source": "雲林管理處",
+     "publishedAt": "2026-12-17 00:54",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：通水",
+     "office": "雲林管理處"
     }
    ]
   }
