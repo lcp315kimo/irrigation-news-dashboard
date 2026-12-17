@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17 13:31",
+ "updatedAt": "2026-12-17 16:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -72,6 +72,34 @@
      "category": "其他管理處",
      "sentiment": "正向",
      "reason": "標題含正向關鍵詞：通水",
+     "office": "雲林管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-17 16:18",
+   "resultCount": 162,
+   "newCount": 2,
+   "summary": "其他管理處正向 1 則；農田水利署正向 1 則",
+   "findings": [
+    {
+     "title": "林內農田水利會的落雨松",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZSlV0OGJMSzNZUkVwSGI2UzBVdXd3cGM2Wkg3cE9tVXdEOThwbk1aOXlVa0p2cVVNVFRmdWpyQzdsX2FWYVFXU25HRFhfaDFvb0RmVUQyYTJ1MDdUbE9nbWpHWUtmSFB6bk9CazF3?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-17 11:18",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    },
+    {
+     "title": "農田水利署",
+     "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPRUFCeWdjTW1vUUx2Q0lyYUVyS3N5QUpiTXUwUHM1OG5jSzctVjVnSVVBNE9QSDhIS3FxUl9WRXZVcUdkTk1rZ29FODlxRFJldjA0UElWTXFkdWg3SVJUbkZXQVlzOXVSOERMSTljOWtDZ1ZyaXBvSWVENTcwRG9jMG5sMnVLZmpVSUlLOFBMVURIMHhZbXlBUjhuenVJWldjYnNVTVl5TFozOEs0bUJVb25UUTUwcEZEOFBkSm83bG5QN1d6UEdhQ2NrMmMyRDgzWHFMb2w1VF9US0FjWVhINnBfQk55RFpuWkFsLURmZUFrcGlPSUFCVE1TQW1sN3RDMU9iM1hScGJfTVBISFlWSHNLY0t3Yks5MjhFNkRzYUVMNklUR0ljNkUtNFhtYi02bDh3Q2JvVDRWTGxqV3o0TmxfNTRtOExYbkZyT1E3Z2ZKMkpYOU82OFhBeUhtbnJ3SXY0?oc=5",
+     "source": "雲林管理處",
+     "publishedAt": "2026-12-17 08:21",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
      "office": "雲林管理處"
     }
    ]
