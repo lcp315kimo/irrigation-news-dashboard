@@ -69,7 +69,7 @@ async function load(){
    const total=p+n, pp=total?Math.round(p/total*100):0;
    return `<div class="card"><h2>${cat==="台中管理處"?"台中管理處（含臺中）":cat}</h2>
    <div><span class="big">${total}</span> 則（近 30 日）</div>
-   <div class="bar"><div class="p" style="width:${pp}%"></div><div class="n" style="width:${100-pp}%"></div></div>
+   <div class="bar"><div class="p" style="width:${total?pp:0}%"></div><div class="n" style="width:${total?100-pp:0}%"></div></div>
    <div class="legend"><span class="pos">● 正向 ${p} 則</span><span class="neg">● 負面 ${n} 則</span></div></div>`}).join("");
  render();
 }
