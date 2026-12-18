@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18 12:18",
+ "updatedAt": "2026-12-18 16:19",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -271,6 +271,34 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": "瑠公管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-18 16:19",
+   "resultCount": 200,
+   "newCount": 2,
+   "summary": "其他管理處正向 1 則；農田水利署正向 1 則",
+   "findings": [
+    {
+     "title": "#海底的社會住宅 新北擁有145公里海岸線與28座漁港，除了豐富的海鮮文化，還有值得探索的海洋生態。本集從珊瑚復育、海洋造林聊到漁業資源管理，帶你認識海底世界的生命力，以及如何讓海洋資源永續共好。\n\n🎧 EP07｜原來海底也能種森林！走進新北的海派生活\n🎤 主持人｜馮忠恬\n🎤 本集來賓｜新北市政府漁業及漁港事業管理處 漁業技術課 張中福課長",
+     "url": "https://news.google.com/rss/articles/CBMi6wdBVV95cUxPaTJFb2xxSS1DbmM2S0FoeVc0WmhUaHhIZ2hzZ1pDbUNKVEI3akJEaTlYQzJlWGdWWkpFdW9SdTVXZkhoSEZIcGtROFM3ZUhuak5SR0RDM2RlcUlXTXkySjhSYW14cDBBRjJoYWVjQl96T3hTYWhYNFdfT0J3c2lmMVlleFdYYUt6X1JTazloRVJrTWp5cjdkdE1HbXpIWjB6NmliSnlnbk9CUHBzMGo4QV9VNklTVF9tM0hJRzA0OE9rQkM4NE11U0QyWGV5elBFTEptdXJycko2YVRlWVVQSzJ4MlptU1lNNmJhbDQ2WmhRTGpxdFIzRVdTMWZ4MjVWcGlhdUNQQUcxVTd4UEJXUlBndzZEdzhPNWR3QzNQRDN4ZzZUbnRjVzFyZHRwcnVZUVBOam9LVU1Mekx2eF9MTWZfRGNaYXMtM1F1dy1LX05sOXQ4N1RjWm15NjBmTU9GbmEycm93OC1XUkVmVWI5OUtFODlDelFZVk11NVU3RV9PbWd5S09WeUU5U1FIZzgyeXh3aWh2WWRyQXZQRjlEdkRBZFhOR1NjX2RQNWNDUmo0ZlRraXUxdmZnQVZyRFIzZDRxRkswS1MxNEI1V2tWeENpVVNmS3Atd3hFZDlnNGNLSnZwbFQ3SkQtWUpvNVBPVDRIT0txSmNObF9PUkVLYjF1SEE1eEZyTUE4bkRtMk5Lcm41ZjdHRkpUeTdMNERvLXFKQWZ1SWNaR3BVU3FFU0Q2ZWt0MlNkSXFBdzAyWTAwWjVZZVkxSG1hX1JJeGxfczNrNHctVHFzSGJxZ3A3SDR0SUI4NGxreS1adFVyN29wR1Q5ZGRGUERHbHp5a0lfRnEtQlMwdUliclpUMHp0eTFBaGJoUjIyNTNrVDhwYTlPS29SYkFiZXVGMXZzbVpaU0lIR1FmcU43el9HX0tEdEtYMWxNMkNMdHRnSTYxZVdJYjdJanlGMkItREtNcVQ5VnZIS3B2NVdHVUVUX1JjZ0FyT29nbTkwZmlTRERvdnVEb2VMYzVwUGtCUzFrYnVVYUNBRndTMTd6T3pDVmctTmFsNzlRbU5uWUpTRVlaSmN1ZHEtbEJjQTI0VVdlS3RVdnNyWGdiY2dQOVptRjEyN1RjeWJOblhwOU5LQ0EtcG5jTU1YMDZyTF9Bdm9jRDg4RlUxX2xYVkp5WEo4M0xGdDg0cktZMFpCREhxNjVhSzlrTzVGbWpFdEQ3c0xHMm9tMkFuUFpGMXdnbUN6UlhCSVZENm5hV2xSS1BjNVNmUldCeDNzWWEwMFVnLWxqWjJxdHlZSktPMUEwR1VtaDc4M2hEY01VTEdCV09z?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-18 16:00",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：永續",
+     "office": ""
+    },
+    {
+     "title": "【感謝各界慰問，這份情誼，我們永遠銘記於心】\n\n父親魏東河先生的告別式已圓滿完成。這段日子以來，承蒙各界先進、前輩、好友及鄉親們的關懷與慰問，嘉賢、嘉彥謹代表全體家屬，向大家致上最深的謝意。\n\n這些日子，見到了許多父親生前的老朋友，也見到了許多母親生前的好朋友，更有非常非常多陪伴嘉賢、嘉彥一路走來的親朋好友、同學及工作上的夥伴。有些人許久未見，有些人特地從外地趕回花蓮，只為了送父親最後一程。\n\n聽著大家說起父親、母親過去的點點滴滴，那些藏在記憶深處的往事，又一幕幕浮現在眼前。許多話，讓人紅了眼眶；許多情誼，也未曾因歲月而淡去。\n\n父親、母親一生與人為善，不論身在什麼位置，總是盡自己所能去幫助別人。如今才更加深刻地體會到，他們留給我們最珍貴的資產，是這一輩子與大家結下的善緣。\n\n無論是親自前來送父親最後一程，或是致贈花籃、果籃、輓詞，以及透過電話、訊息表達關懷的每一位朋友，都讓我們在思念父親的日子裡，感受到莫大的溫暖與力量。\n\n謹在此向各界致上誠摯的謝意：\n\n▍中央機關及各界先進\n\n總統府賴清德總統、蕭美琴副總統、何志偉副秘書長 立法院韓國瑜院長、江啟臣副院長 立法委員傅崐萁、林俊憲、洪孟楷、林沛祥、黃建賓、牛煦庭、賴士葆、廖偉翔、羅智強、柯志恩、徐欣瑩、謝龍介、吳宗憲 前立法委員侯彩鳳 前省長宋楚瑜先生 前總統陳水扁先生 行政院政務顧問暨中華民國田徑協會理事長王景成 國立故宮博物院黃永泰副院長 國立自然科學博物館黃文山館長 科學博物館人類學組廖紫均 客家委員會古秀妃主任委員 林業保育署花蓮分署黃群策分署長 衛生福利部東區老人之家宋冀寧主任 財政部北區國稅局花蓮分局沈一芳秘書長 農業部農田水利署花蓮管理處張麒瑋處長、張貴壽副處長 陸軍第八軍團指揮部劉暐欣中將指揮官 花蓮縣後備指揮部鄧宏年上校指揮官 花蓮憲兵隊周東億上校隊長 花蓮市後備軍人輔導中心黃達祥主任 中國國民黨中常委暨天成醫療體系董事長張育美 中國國民黨中央委員暨工商建研會第36期會長呂孟倫 中國國民黨中常委楊博仁、王姿茵、高思博、曾文培 中國國民黨中央委員陳秀敬 民主進步黨中央黨部徐國勇秘書長\n\n▍地方政府機關\n\n花蓮縣徐榛蔚縣長、顏新章副縣長、鄧子榆副秘書長 花蓮縣地方稅務局呂玉枝局長 花蓮縣政府觀光處 花蓮縣消防局吳兆遠局長 花蓮縣環保局饒慶龍局長 花蓮縣警察局范織坤局長、張躍騰行政科科長、張家駿刑事警察",
+     "url": "https://news.google.com/rss/articles/CBMiqAhBVV95cUxOX2dFX0QybDZoY1ozS3g3VWdMenM4blFlYWV4Nm1RNFcyU0FpWnVJOWhoNWQtZU1tVmN3d0tCS2dhaWRkOU5DUDZuRGFYcVRlYUdWZDlldFZUVlA0U0VZVHNFSkVvclVTZ1Z0cWVNTVhXdFFwbFpjb3BSTE41ejNBWXhTNDloeGkwaXhEU2tPRlRUUEdyaEVBcTAwcEVISENKTW9WNjBlSmJGR2xhT0lzTU5JY0FkaXdPVmY2bU9BaUpndWRCSkRJX2taV3IzMGZrNDFvZUtDTUMtSU5VSjM0YzZLbXRQSi1LNDNIcXpwb1k3Sm9TeV9JVklEckxjVHBTWnZ6MGxjeXpla3VUM2ZPaTI4RlBHbTlWdzAwLVFDV1F2MW9FUWY0dk5ERDBSZlZzeF8xQ3psandEenFkZEJYZmM1N2RPWWhSckNCbjVqcGJsQVFIejdGaTVGaVFFdFZ1ejJzWWU5TldRbHRjbmM1V1lUWEJDSWVTb0hXSDd2bXJRNTgzU05jYUFyZ3ZSdlpkVmRma2RRWTdaT0xKNzQyNUFCdjVITnl6R1MtbGdTbFBxRk5WZUgtSDBRS0hLVUFIY3VrY1NqUjNPZzdNMTd1NWxiY3l0MExYWTJPQWpHMTN3RGROR2Z3MHUxRGVnY3FHb0FVVnV1UzZZTzdzQmtsbEN6N1hMUzBwdUlmWlN6N1NJUkxRcFRUMGFSQUhwS0NLVi1UVnhyUzRuQkp0Y2REV3VEaDhobENENkZ2U3hkVlV0M3AwbGZ6UHFMemwyMEdlR0Z6eVE4cWdQYjVLMnYtYUpZQU1LUUZyMGM0THZESHNmT2V2Qzl0SjJVX2RYUVZmODNhNHhZVkxzZVZ4Zmg3dDJLZ0g2eXBXb2x4NG9vSmx3SkJ5QzdrVTlaQzZtdDBtM09fcG1ZcHlsY3VoTGdVMFBnWDFiS01abVBIME1PWXUzZ0pfNFdyMjlzcndUS3gtdUhxNEhxaTZ4MEdzNTFXQWNIa1p3aUxMZDRvOWk1OG1vLWZaZzlYcVVIYndRaUczNTBkUUh4MWtmakMyWTR5RjRmXzJvQ0hLZlNvOTlkaUJGZ1RjbUk2d0JEQUdMX3RJcW9zdUlVNV96ZkE0c2NOLXpYU01hV0FCV3NXdkVvMGN2ZDc3SVFLdzIwLVFKZWIzT2dCZ1hKWUZPbmpvcjg4MGMxaVFsUjB4QWF4ZktqbC1QYzRyUUZLMlJqem5Qano5UkNkRjFtZXZJbTUzYmdDcEw0ZFNkTWJGTnlkWTg1bG5wc0plNU1rZ1R5YkdoUnJLckJOay0zWVNJN25CbGRWbnVHU29PVU41VUZDbVB0dExNdmhlaGx2LUhSUlpROE85VDlZc0w4V0wzajFwcHd5ZU1zdUQ0b2ZnWXFRamRjdUlqdzJldWxtQg?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-18 11:08",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：感謝",
+     "office": "花蓮管理處"
     }
    ]
   }
