@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18 16:19",
+ "updatedAt": "2026-12-18 22:59",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -299,6 +299,54 @@
      "sentiment": "正向",
      "reason": "標題含正向關鍵詞：感謝",
      "office": "花蓮管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-18 22:59",
+   "resultCount": 206,
+   "newCount": 4,
+   "summary": "台中管理處正向 1 則；農田水利署正向 2 則；農田水利署負面 1 則",
+   "findings": [
+    {
+     "title": "#寶安里瑠公圳整治\n\n明才政見逐一實現，明才昨(17)日參與瑠公圳整治完工典禮，此區段的瑠公圳因鄰近市場和附近污水排放，長年惡臭伴隨著蟑螂老鼠，明才最要感謝的是當地里長宋美雪，她一直向明才陳情，不管是明才辦的下鄉考察或是市府的座談，持續不斷的希望可以改善(加蓋)，明才多次招集農田水利署和新北市政府水利局商討解決方案，最終農業部農田水利署同意新北市政府水利局在此段增設污水設施和綠美化工程，讓此段不再惡臭，也增加綠化美觀市容，明才之前政見有提出這段的改善(加蓋)，現在已成功爭取完成，讓新店大坪林捷運站出口附近不再招受惡臭和環境髒亂!!!!!\n\np.s第一張照片是三年前明才召集各單位下鄉考察瑠公圳\n\n現況和現照轉錄 記者媽的日常感謝!!!!\n\n#羅明才\n#寶安里瑠公圳整治\n#明才政見逐一實現\n#大坪林捷運站\n#感謝寶安里長宋美雪",
+     "url": "https://news.google.com/rss/articles/CBMiiAhBVV95cUxPd0lPR1lnOUowS3B6NHVTSUxUdThCOFhuY0VqWWU2MEJ3R0llc0JlQmRneG5QNGhhUzV4UFdGa2dkTTlWc0hUVFlQR25kRjh4VEZKb29Vdk1hVDladWVxaU00SUNIOUNTc0VtdjJaVHQ2c01rQmZ0Q2NjNlVzQjdrd3pKOENpdlZfcmx1ZU1SZ3RaY3duczJZOTcyZ1hVNXV4RjdzQmVxQmp3MXVhSXMza3lUUGpvUGx2VG9yQVB5WXd1WmllSDJTVVFseFNFSVdfQjk1c09xYkdjYWdESko3RnZKQndyWjUtV2J6VlVOVXJQcV9NOUliRmo2NXVYMEtCLWZWbWJJeHMxMUQtYWQzMTBndy1OQndPTWpvY09uZUhuRHRUb1hycTItS0ZtQWVXTHFIOFRsWjRybE1weWRnRWVxNm1PSGlhNmppRDhFVlF4b3lYWjFBT2FfaVVGZDZWWlVSalRvdU1TeUFKVjE5WkR2aWphX2RNN2Y5NU5TM0twbUVnTHpvb09sNkp4OHhTLUxmbUtURnlJTHFibXZ5bTR5YWhwcExPOENIUFpkbkpmMHhJb2RVTkpiWWlrU2R5aDRxcnZqcTZjeFBmbmVZVG9udkt2aU05bWFEaXpRSldhanY1LXctb2NoRzl6WU1vREdwdE1QakRHVE1nTlF0Nkt1SFJ5dHVhaWRBbGFNWC1CbTNWdjNPTnJzMmVkQUVQeXMxRldpS3hNNG0xUWNnR3A4Z2R3Y1lldUNud1VSYVpMbDhzLVZmUHgtZ2p0bWotMUg4WnlyLUYyU3RvTDd2THJ6N3VXVWJyb3p4MGZPdHc3dnRVQVRpOXRMa0FNVldmbHloUWRyandDT0xMNnFWT3hNV3NzbksyUkJLczdPSkEtVFREa2VjUlE3aGVvNVJUSW5oNVhPOVV4TTRlNjdFdGFBTkdHRDZ3bzI0UlZUaWx0VG5ELWVWbUVaMzV4eUJvNTIwRnR2WE1uOHBvNFNwU3dLTC1NWVZnd3VaRHh1TldMblFZaURYbkFhRTdzUnBVUmh3WFk0c09WcU1OYlJrb0xEYkdkVkY3X3MtWUIwZVkyalpSbTFKcl9XbkpiREdRYXdYNTJPenZtRnRkR0hHaW02TXVLR1pzXy1GcFIyYnpQVEhxbDU5QlR6SUJ5MFRSemFqT1ZKYy00NVNNY3VyRUhTTUM5Z3piQ3EwamRYcDNNWXVidU5BUjRfM2JRaFYxZWJtM3Y3YlJJY3BtQy11cVdXeGp2ZmFLV1hVYUNXTHp2QmcxcFdoVFU2dmNBMEZMcjlWcUdYSUs4SHhlZURZUG83dzRBajM5cm5RREo3ZkZMLW9xNDl0aFVlSVNxdW5pY0Nwem9WRF8?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-18 20:41",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：完工、改善、感謝",
+     "office": ""
+    },
+    {
+     "title": "【大甲區經國路1866巷排水改善工程動工了！】\n\n文傑歷經質詢、會勘與地方說明會，持續爭取的排水改善工程終於動工！\n\n感謝農田水利署臺中管理處與臺中市政府水利局的經費支持，\n也感謝立法院副院長江啟臣、孟春里長、地方人士及鄉親共同努力，\n讓排水改善工程順利動工。\n\n📌 過去爭取及追蹤紀錄：\n114.11.06質詢\nhttps://www.facebook.com/reel/1104526261754181?locale=zh_TW\n115.01.26會勘\nhttps://www.facebook.com/share/p/1Cmg8F4hjw/\n115.01.30大台中新聞報導\nhttps://www.facebook.com/share/p/1FbECvDuvH/\n115.05.05質詢\nhttps://www.facebook.com/share/p/1cFN6UwBUR/\n115.07.22說明會\nhttps://www.facebook.com/share/v/1Dtia1LjTR/",
+     "url": "https://news.google.com/rss/articles/CBMi4wdBVV95cUxPQzF6NHlod25Ua0Z0VkJIb2JjXzZoUzVTNE96cjZWdm45NjFGbXlkQ3RpTlA5QVNOQk9TV1Vna0o2dDdfQ2R0dDNrTkNOZjVRZFp0SHFqSU9ZX1UxeGhzNDdlalgtSEc0azR1UWp2emxtZkZzcjdCYThfUkNGXzJoWWFZUFRhSFQxNVkzak51aWx6dUc1enRHenF2LXlna0Y3WWJRNktZX3V0UlFIMTJILTY1Zk5KQU9yYWtRX1Y1dVQ0Sk84c0xaZzdUZGhINDB1UTFNaTQteTlYWUZsX0l6bzZZcXF4NHdfN1I2Ymc1MkZucTUxbkhFZ2JlanV5RGN5OEFaT2NCT0p0V2RqSXkxQ0hsVDFQVmZ0ZFRyYTcxZlpLOVFTRHFRdzRvQTMxblc3eV9FV01fM0hlV0pDcERvWkRZQ3pfRjgxVFVDelg5U2ZRZ2ROTktQWmoxYW1zZ1YzMWh3R25NVGw4YTRtTmE4U2ZLdklVZnBIRzFGR3gyeVpnSTFqRzA0ai1hU19nMzRVWFZVYUU4R2l2RlZ1U193UkJCWTdpRkd5ZGJ2SVhNMzh4dDk3YnZIRGpPNFVqeTh2bXVWSVozRUE5V0dxdnhPb3RNdWZzendPODlhM0s0NXJBYmk3VlEwY2U3eGhPUDJ4T1dLTUJpSTZoRkVkclAzcEtTdk1FVVpWYzBnMmc4VjBsSlBLUW5XVExVM0dfVXZVZGQ3a3JGalBiZUJzMXFsaWt3ck4yOXhSRUR3aHNKLURmUXZ0cndTSWtXd0djRHctMGVBNFJqb01rSTJXalNpeDhQVWptS2F1a09UMUozMnJZdjVYUmk2MzZDRXFqUGRjRUc4eDljd1VFTUNkMXlnOGhGQVNNU0FIVXpOUzVMN2NEMDkzRVNRbVBzTjRaZmRGVjlWbWxnN2dhVVp3QTdBdjJycklCbTByd0dVNWxGS1FsbWJlZWdzWkxUeU1QM3lOcWR3UHN3Y1NPcFdJQ3RxVFJsTFpwUkNyTWpram9OeUIwSHl5Umh5Skc5QWFaSUFNaEQxTWV2cERNUnhYUkVDTi1FZUpPT25SRjdPcTdQMUxOTHJSeVMtRHZqWnBiak1uYzdPTFF5cVR3ekNEMHROMlhKWm8zNUJLdnpxdXB2bkthZVd0TXAzM3JLblhzX3ZEVzJqbEJrN2xncmlqY1ZHdG1sSzJpZ2xJZ3RtZ1JISzlpeTJmaVYyNlM0ZXlwVi1LY2JOcmRMTEdocDBRWVZjbXBfTlZjcFR3Z0VvdlZneXV6MGNhOEl0RmxaelptZlpuZEtEdmVEWUFDUG85dXljUWpoaw?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-18 19:59",
+     "category": "台中管理處",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：改善、感謝",
+     "office": ""
+    },
+    {
+     "title": "約莫五十年前的夏天，一位來自美國的年輕學者羅彰南背著行囊，輾轉來到群山環繞的南投魚池鄉頭社活盆地。\n踏下巴士瞬間他眺望綠油油稻田，直呼太漂亮了，開啟近兩年駐村農村產業變遷調查，更與頭社鄉親結下一段長達半世紀跨國善緣。\n純樸熱情的頭社居民眼中，把這位金髮碧眼的外國人當成遠道而來的家人。\n房東端出溫馨家常菜讓年輕的「阿兜」填飽肚子；他則用真誠的傾聽與鏡頭記錄當年頭社居民生活信仰，留下最珍貴的影像與文字紀錄。\n50年後的今天，研究台灣水利史與水文化的中原大學通識中心兼任助理教授吳佳融做頭社盆地農田水利百年發展史田調。\n吳佳融發現50年前就有美國學者羅彰南駐村做田調，想盡辦法連繫羅博士，直至今年終獲回覆並獲授權拿到當年所拍珍貴影像豐富特展。\n羅博士拍攝的頭社老照片近期於日月潭向山辦「頭社米跨世紀影像故事展」中展出至廿九日。\n在吳佳融積極牽線下，12月上旬羅博士由家人陪同踏上這片朝思暮想的土地，拜訪老房東與鄰居，參觀頭社米故事展，與村民敘舊。\n當年的孩童與年輕學者今已兩鬢飛霜，但緊握的雙手與眼角閃爍的淚光，印證這段跨國情誼未因時間距離而褪色。\n#日月潭向山日昇月恆藝廊 \n#頭社米跨世紀影像故事展\n#美國人類學博士羅彰南\n#頭社活盆地農村產業變遷調查\n#中原大學通識中心兼任助理教授吳佳融\n#頭社活盆地\n#農田水利百年發展史田調\nhttps://pse.is/a24xny",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLb3N3NGVqZVZZNXZEckczWVlPYXpNZ1o4Z3FUZDNyU0k3MEF2M0tNY1ZqN3hkZkI3cDVHY0hDYXBvNGQ5bmw4MXBjd05EeXo3WlRPMGwwYzM0NXRpT2s0NXluUnlVaDFQTElkVXpJS1NYMWlwdzFUc0JPU0Y?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-18 19:54",
+     "category": "農田水利署",
+     "sentiment": "負面",
+     "reason": "標題含負面關鍵詞：調查",
+     "office": ""
+    },
+    {
+     "title": "🌟循光漫遊淡水河畔！\n金色水岸耶誕光雕展12/20唯美啟幕\n12/20起每晚6時至10時\n六大主題光景接力綻放\n陪你度過最暖冬夜\n\n沿著水岸一次收集六大打卡點：\n🔔幸福鈴響：鈴光許願起點\n🎄星願集合：8米聖誕樹與雪花光環\n🌠追星之約：穿越4米流星拱門\n✨禮遇時光：2米發光麋鹿禮物堆\n😍幸福入鏡：3米禮物相框拍賀卡\n🚶拾光漫步：三色微光星光步道\n快約親友共度浪漫冬夜吧！\n#金色水岸 #新北聖誕 #河岸光雕 #聖誕打卡\n\n🚍 交通資訊 : \n🚇捷運：搭乘捷運淡水信義線(紅線)至淡水捷運站下車(1號出口)，往河岸方向步行約5-10分鐘即可抵達。\n🚌公車：大臺北公車紅26、836路及三重客運(淡海-板橋)等皆可抵達淡水。\n\n🌿用最自在的步調赴約！\n推薦搭乘捷運漫步水岸\n輕鬆享受無負擔的低碳賞燈之旅✨\n🎁今年聖誕節\n帶上最珍視的家人、摯友或另一半\n一起走進 #新北金色水岸 留下幸福合照！📸\n#耶誕打卡地圖 #新北景點 #新北市政府 #新北水利局 #高灘地工程管理處 #新北水漾",
+     "url": "https://news.google.com/rss/articles/CBMi_AZBVV95cUxQYVlnLUdGbE92ZXRJNlQ3Q2xUQV9ibnpyclI2MFBHMzFoZTBXTjZiaW1ad21OYUZobFpiNnFuOVZEaEwwUUpFaGpZSm5KdTRubjdKS0FKazg5dm11WGxTWVpWZDhfb0hvNE9wQ0xybDN3NXJ1NHVfdUM4V1ZkN1RoRUVIMkNseFJ3WmJvazI3NWdRN01sVnQzd3BpYm5YOHlSQnoyU2ZqTTZXWDlDemQ5NWZzYWdvS21XRFlZT3RMMFlCY1M4djJtaEJQR2gzYlp6MGZ0MmVGSGlEWkkxbWFNMTR2R0F5NlRoWXo3ZzFYSzRFcVBZWHg3R0hYVjMzTFFYUnljT0xlQllzdHJIM3ExQ2t1M3FfanhQc1lxSGlmdmJGX29PR3JYd1dHVlJhQk11OTV2ZWlrSV92ZURvNnhiWEtYMnlaX3FVa2dhNUM1NUlSNTZGZG45VWNSWU9zWUJjU2VsRW9qOWRFbXl3aXc3UG5IUmpNc3BLbXJ0ZC03VXlxbWc2UmJOckFUam9URHRaTGc4VGpHeXVHY0xPX3JtdVZSRWFvQjBGMElGOC1Ca2VOVkhUQU1hbWJ6b1E3WktFamx3aEJoa09hSFFmclRVTldMRzFCR1hzcVBuZS1MbVAzazN4eHhCRzFtZk1fVWZUYlhYeUpobHQ5SWlqaGpadWw5WFZKSDNkRjI0dkx5S0Y1YXU3NmxsamNfRjhkdFBDQmViUVZWSHlQMnpJTlRTSDZpMW1NajRFUTZFcU91SmNsZE1vY0dlZGRRX3pXMnVqbmg2Y2I5MjBIb3lFT09TQ0pKNUMwSURmQmtmc0dBQXp3X0pNcUxnOTBtbHV1VmFSVjRaWFZReVZjUWhyT0luaU85OXlvQ2RCMWF2OXdDQkNRWFB3andkZDJLSDB1MHQxTGlCekJsMzkzTDl3cTBMNEthMUpwY3pOQllTeE9OUDlUaEFwQlNSS0FPRGtxRTYzN0lzbURpWk54R2VjZFlZend0NUNVcV9fWTRyazhldXQ4OXFDVFRvT2RWLS1zQmRiQ1E2dktxNklBQWw1ckZHS3pCNW9NZ21Kcl9DaGJaYWRpdU1ZQTE0bEtyVXkwODByQ3hsYUFMYmZnRTJaMkZTbXYwcnVnMTc0cjByVGdhanRmelV4TkpZSDBfNTlBTXk2VnlWb1pYMDlPdHZx?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-18 16:00",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
     }
    ]
   }
