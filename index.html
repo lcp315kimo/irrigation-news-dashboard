@@ -3,28 +3,37 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>農田水利署新聞儀表板</title>
 <style>
-body{font-family:system-ui,"Noto Sans TC",sans-serif;margin:0;background:#f4f7f5;color:#1c2b24}
-header{background:#17603c;color:#fff;padding:20px}
-header h1{margin:0 0 6px;font-size:24px} header p{margin:2px 0;opacity:.92;font-size:14px}
-main{max-width:1080px;margin:auto;padding:16px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:16px}
-.card{background:#fff;border-radius:12px;padding:14px;box-shadow:0 1px 4px #0002}
-.card h2{font-size:17px;margin:0 0 8px}
+*{box-sizing:border-box}
+body{font-family:system-ui,"Noto Sans TC",sans-serif;margin:0;background:#eef3f0;color:#1c2b24}
+header{background:linear-gradient(135deg,#14532d,#1b7a43);color:#fff;padding:22px 20px}
+header h1{margin:0 0 6px;font-size:26px}
+header p{margin:3px 0;opacity:.93;font-size:14px;line-height:1.5}
+main{max-width:980px;margin:auto;padding:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-bottom:16px}
+.card{background:#fff;border-radius:14px;padding:16px;box-shadow:0 2px 8px #0002}
+.card h2{font-size:17px;margin:0 0 10px}
+.big{font-size:30px;font-weight:800;line-height:1}
+.bar{display:flex;height:12px;border-radius:99px;overflow:hidden;background:#e5e7eb;margin:12px 0 8px}
+.bar .p{background:#1b7a43}.bar .n{background:#d92d20}
+.legend{display:flex;justify-content:space-between;font-size:14px}
 .pos{color:#17603c;font-weight:700}.neg{color:#b3261e;font-weight:700}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.filters input,.filters select{padding:8px;border:1px solid #bbb;border-radius:8px;font-size:14px}
-.item{background:#fff;border-radius:12px;padding:14px;margin-bottom:10px;box-shadow:0 1px 4px #0002}
-.item h3{margin:0 0 6px;font-size:16px;line-height:1.45}
-.meta{font-size:13px;color:#555}
-.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;margin-right:6px;background:#e3efe7}
-.tag.neg{background:#fbe7e5;color:#b3261e}
-a{color:#17603c}
-.note{font-size:13px;color:#555;background:#fff;border-radius:12px;padding:12px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;background:#fff;padding:12px;border-radius:14px;box-shadow:0 2px 8px #0001}
+.filters input,.filters select{padding:9px;border:1px solid #bbb;border-radius:9px;font-size:14px}
+.group{font-size:16px;margin:20px 4px 10px;color:#14532d}
+.item{background:#fff;border-radius:12px;padding:13px 15px;margin-bottom:9px;box-shadow:0 1px 4px #0001}
+.item summary{cursor:pointer;line-height:1.55;font-weight:600}
+.item summary:hover{color:#14532d}
+.meta{font-size:13px;color:#555;line-height:1.6}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;margin:2px 4px 2px 0;background:#e3efe7;font-weight:600}
+.tag.neg{background:#fbe7e5;color:#b3261e}.tag.src{background:#eef2ff;color:#3730a3}
+.full{white-space:pre-wrap;line-height:1.65;font-size:14px;background:#f8faf9;border-radius:9px;padding:10px}
+a{color:#17603c;font-weight:600}
+.note{font-size:13px;color:#555;background:#fff;border-radius:12px;padding:12px;line-height:1.6}
 </style></head><body>
-<header><h1>農田水利署新聞儀表板</h1>
-<p>台中管理處／農田水利署（署本部）／其他管理處，每類分正向與負面新聞（中性歸正向）</p>
+<header><h1>📰 農田水利署新聞儀表板</h1>
+<p>台中管理處（含臺中）／農田水利署（署本部）／其他管理處，每類分正向與負面新聞（中性歸正向）</p>
 <p id="updated">載入中…</p>
-<p>每天 07:00、12:00、16:00 整理過去 24 小時新聞，公開頁於 07:17、12:17、16:17 更新。來源：新聞媒體＋政府公告＋社群貼文，每則附出處與原文連結。網頁僅保留 30 日內新聞，新聞內容預設折疊，點擊標題展開。</p></header>
+<p>每天 07:00、12:00、16:00 整理過去 24 小時新聞，公開頁於 07:17、12:17、16:17 更新。來源：新聞媒體＋政府公告＋社群貼文，每則附出處與原文連結。僅保留 30 日內新聞，點擊標題展開內容。</p></header>
 <main>
 <section class="cards" id="cards"></section>
 <div class="filters">
@@ -34,11 +43,19 @@ a{color:#17603c}
 <input id="from" type="date"><input id="to" type="date">
 </div>
 <section id="list"></section>
-<p class="note">說明：正向＝表揚、獲獎、完工、便民、政策利多、活動成果及中性報導；負面＝抗議陳情、工程爭議、停水缺水、弊案調查、災害損失、被質疑批評等。自動分類為初步判定，實際內容以原文為準。同一則新聞只歸一類（台中管理處＞其他管理處＞署本部），歷史紀錄保留 30 日可查詢，超過 30 日自動移除。</p>
+<p class="note">說明：正向＝表揚、獲獎、完工、便民、政策利多、活動成果及中性報導；負面＝抗議陳情、工程爭議、停水缺水、弊案調查、災害損失、被質疑批評等。自動分類為初步判定，實際內容以原文為準。同一則新聞只歸一類（台中管理處含臺中＞其他管理處＞署本部），歷史紀錄保留 30 日可查詢，超過 30 日自動移除。Facebook 等社群貼文標題截短顯示，點擊展開全文重點。</p>
 </main>
 <script>
 let ALL=[];
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function cleanTitle(t){
+  let s=String(t||"").replace(/\s+/g," ").trim();
+  s=s.replace(/^[\p{Extended_Pictographic}\uFE0F\s✅🌟🌊💎🏠]+/u,"");
+  const cut=s.search(/[。！？\n]/);
+  if(cut>12) s=s.slice(0,cut+1);
+  if(s.length>60) s=s.slice(0,60)+"…";
+  return s||"（無標題）";
+}
 async function load(){
  const d=await (await fetch("data.json?"+Date.now())).json();
  document.getElementById("updated").textContent="最近整理："+d.updatedAt+"（Asia/Taipei）";
@@ -49,22 +66,42 @@ async function load(){
  document.getElementById("cards").innerHTML=cats.map(cat=>{
    const p=ALL.filter(f=>f.category===cat&&f.sentiment==="正向").length;
    const n=ALL.filter(f=>f.category===cat&&f.sentiment==="負面").length;
-   return `<div class="card"><h2>${cat}</h2><div>累計 <b>${p+n}</b> 則</div>
-   <div class="pos">正向 ${p} 則</div><div class="neg">負面 ${n} 則</div></div>`}).join("");
+   const total=p+n, pp=total?Math.round(p/total*100):0;
+   return `<div class="card"><h2>${cat==="台中管理處"?"台中管理處（含臺中）":cat}</h2>
+   <div><span class="big">${total}</span> 則（近 30 日）</div>
+   <div class="bar"><div class="p" style="width:${pp}%"></div><div class="n" style="width:${100-pp}%"></div></div>
+   <div class="legend"><span class="pos">● 正向 ${p} 則</span><span class="neg">● 負面 ${n} 則</span></div></div>`}).join("");
  render();
+}
+function groupName(dateStr){
+  const today=new Date().toLocaleDateString("sv-SE",{timeZone:"Asia/Taipei"});
+  const y=new Date(Date.now()-86400000).toLocaleDateString("sv-SE",{timeZone:"Asia/Taipei"});
+  if(dateStr===today)return "今天";
+  if(dateStr===y)return "昨天";
+  return "更早（"+dateStr+"）";
 }
 function render(){
  const kw=document.getElementById("kw").value.trim(),cat=document.getElementById("cat").value,
  sent=document.getElementById("sent").value,from=document.getElementById("from").value,to=document.getElementById("to").value;
- const rows=ALL.filter(f=>(!kw||(f.title+f.source).includes(kw))&&(!cat||f.category===cat)&&(!sent||f.sentiment===sent)
+ const rows=ALL.filter(f=>(!kw||(f.title+f.source).includes(kw)||(kw.includes("臺中")&&(f.title+f.source).includes("台中"))||(kw.includes("台中")&&(f.title+f.source).includes("臺中")))&&(!cat||f.category===cat)&&(!sent||f.sentiment===sent)
    &&(!from||f.publishedAt.slice(0,10)>=from)&&(!to||f.publishedAt.slice(0,10)<=to));
- document.getElementById("list").innerHTML=rows.length?rows.map(f=>`<article class="item">
-  <details><summary style="cursor:pointer"><b>${esc(f.title)}</b>
+ if(!rows.length){document.getElementById("list").innerHTML='<p class="note">目前條件下沒有新聞紀錄。</p>';return;}
+ let html="",lastGroup="";
+ for(const f of rows){
+  const g=groupName(f.publishedAt.slice(0,10));
+  if(g!==lastGroup){html+=`<h2 class="group">${esc(g)}</h2>`;lastGroup=g;}
+  html+=`<article class="item"><details>
+  <summary>${esc(cleanTitle(f.title))}<br>
   <span class="tag">${esc(f.category)}${f.office?"・"+esc(f.office):""}</span>
-  <span class="tag ${f.sentiment==="負面"?"neg":""}">${esc(f.sentiment)}</span></summary>
+  <span class="tag ${f.sentiment==="負面"?"neg":""}">${esc(f.sentiment)}</span>
+  <span class="tag src">${esc(f.source)}</span>
+  <span class="meta">${esc(f.publishedAt.slice(5))}</span></summary>
+  <p class="full">${esc(f.title)}</p>
   <p class="meta">出處：${esc(f.source)}｜發布：${esc(f.publishedAt)}（Asia/Taipei）｜判定：${esc(f.reason)}</p>
   <p><a href="${esc(f.url)}" target="_blank" rel="noopener">開啟原文（${esc(f.source)}）</a></p>
-  </details></article>`).join(""):'<p class="note">目前條件下沒有新聞紀錄。</p>';
+  </details></article>`;
+ }
+ document.getElementById("list").innerHTML=html;
 }
 for(const id of ["kw","cat","sent","from","to"])document.getElementById(id).addEventListener("input",render);
 load();
