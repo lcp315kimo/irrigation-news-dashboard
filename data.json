@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18 10:28",
+ "updatedAt": "2026-12-18 12:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -243,6 +243,34 @@
      "sentiment": "正向",
      "reason": "標題含正向關鍵詞：感謝",
      "office": "宜蘭管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-18 12:18",
+   "resultCount": 191,
+   "newCount": 2,
+   "summary": "其他管理處正向 1 則；農田水利署正向 1 則",
+   "findings": [
+    {
+     "title": "每天忙著工作，薪水卻總是追不上生活？\n想換跑道，又怕重新開始沒方向？\n\n如果你也在為下一步煩惱，不妨先看看這幾項年後轉職很值得留意的方向：\n\n【年後轉職・推薦四大國營類考試】\n🌾 農會招考：在地農會開缺，考科相對精簡（只考 3 科），貼近地方生活圈\n💧 農田水利署：起薪約 42K，不考英文、不需相關科系，跨領域也能評估切入\n📮 郵局招考：116 年預計大招 1,908 名、全體員工再調薪 4%，起薪約 40K 起且多選擇題\n⚡ 台電招考：116 年預計招考 583 名、簡章預定 12/23 公告，涵蓋行政與技術類科，是國營事業轉職的熱門選項\n\n更類考試介紹>> https://www.cek.tw/5230\n\n不用北漂、不必遠離家人\n在熟悉的城市，也能一步步打造自己的穩定未來\n立即加入💬 LINE： https://lin.ee/uMZxQKC\n線上專人諮詢|課程試聽\n\n🎯 提早準備，把握每一次招考機會！\n📍佳里志光｜在地輔考神隊友\n🏠 台南市佳里區延平路106號3樓（寶雅對面、中華電信樓上）  \n☎️ 06-7236776\n💬 LINE： https://lin.ee/uMZxQKC\n#轉職考試 #農會招考 #農田水利署 #郵局招考 #台電招考 #佳里志光",
+     "url": "https://news.google.com/rss/articles/CBMigAhBVV95cUxOeER0NHlOVVJuUzRkcGE2cGRpd01aOURKVXdieTZQQ054TzRmTHZDb0Fib2VDdlhCRXktWUdxWVc5LWc2VmhMSW1XelhXbTVNXzhiVEFmOERBNjZ5WWtpd1d6dXI4NU53SW9obHlHamI1NkxETDhMb19sWDZHWjNNRVc1d2M4TmVRMHRPbGs0YU05ZEJBekJJM28zc3BfWlFuZkZxWkx0aUhxcWowTnhRN0RTeHY2bE1DeXY0LURxMl9tZ2xfYVhpa2l4Q1k0a1k0cXMwUXZvN0lmTVRxTzdodXV1YndiZXE2RklwNVZnMXRBUHZhU25nME9Sa1NNOFZRUy1POG5vM1FodXRMT2FHa2Z6UndUd0Z2cHltd0wybzNBR2tYMDNWbmtBaVNMeWU4eW1SS05FV2g5VUh2OWg1MU00M2IyRTZtSzJQY3pQaVk1d3g2eFV2WjNwUFpsSkZYdnVXYVRzTzV2LV9Fc1EtUUR6cUpLTUhiS0lxVjJmdTdUa3JZUGtJVEl5dzJpb3JKYTZaUG85dmdQcVl6REk2NndfWHFhUk9HNTZPeDJQd3BhLVV1czlQUzJGMVotbExxYVRKM05nRU9zVnVCbmRHdlp2ZjFxUVJ5M2VoNzF6WER2MFFNQWxzaFhyQlExT0hld3ZEX1dfejlMQmtLMkVGY2NsTnNoWW15ckZfcUpyV2JWMHRUZU43SWt6c012SGlzTUdwa2huZk5fSFVYT1N1cWJCUXowSnd6dWotcVV2d1ltaVFaXzRpM2lQZU1Mb1dVMXF4RVk2MnpMdG94c1pVb0sybUpTcGN0UDdFWWRHRzQtMllsYm42dEhURVdBWE8zS2tpX2dIVGZ3d1hGcUh4Vmd0UmlJdC1HVklWaDdjSW9mMzNLbkxaM0lyLWw1YjBBb2dhUjhjSnFTUDljQnRCREp1NjNZMU0yZjlRRVVPaVBBQ1V1YlFkS1NMYUtNMmpLbUUtb0JldnhLVXlxa19PVUNvQ3NoUm8zQzdrV3N1aHNmOGgzeUtZN1Rkb1QxRVItc2tkcFdGdktOUFNDX29JOFphcHhxTk11RXM2dlVITXVTQ2t3Z1FnaXAwN0xuRWlwRU8yNUhZSks1WXlDTXIwUVZ2R29vZHhINEx6TmNqaVJyYW50azNhck1tWlpLbnFZZkhtQ2NMZnZuYUlSemxrWk5fSWVJcmt0X2dnY2pvUW9XZEs4ODJacUZiU3JtalpYaW9DSkNQUXBoOVFLTEVUSENPMmNTMlhsUDZHbGVXWWlFU0ZlTFRsUWFpVVppN3ZBcXJzUFhUMFpmZEY4YzNxZTdPZVN4Q3NFb042Zk55Sk1zbFhlNVhnc2c3Ry1Kd19C?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-18 08:32",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    },
+    {
+     "title": "農田水利署",
+     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPNjJHN0hnSVRJSkhzQk5acWNaLTk2c3I4Unc3V0xOYVVFRTYzcV8wdlZ4MDUzU3NsNUZ0aFY5VjZSWFpEdFBKZXFpN3lGM3JEWlF6Skd2R0ozSUFhdS1zSkJWbWhZRVQwNWhLcGZLMDd1Y3ZiX0JVRF9fdFotYnRKbGNjM1J5Wm13Y1VVMjl2N0h6WTlBWnFBNUxWVWp4WDhfMTlIRUJzSkcxOGZZVS1sS2JDV0Z5NVFaM3BuTU80b0V0N3RYNm81NnluQWlWOEFQa3lpb0Z1dWlRbU5IOV9ES0lKOUJNTW1uQ1JUX0dOd2JPWHFJSm56Z051RTBvbmJFOENLQ09qcmg4SzhKcnBaT215bUJUbm01R3VJOUNKOXNNaWFQTnVwYTJpWEJnUVZYRW40VkhRNkNVOU9UQU9zeGV2TQ?oc=5",
+     "source": "瑠公管理處",
+     "publishedAt": "2026-12-17 21:34",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "瑠公管理處"
     }
    ]
   }
