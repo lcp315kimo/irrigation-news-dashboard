@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18 09:34",
+ "updatedAt": "2026-12-18 10:28",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -225,6 +225,24 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": "屏東管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-18 10:28",
+   "resultCount": 188,
+   "newCount": 1,
+   "summary": "其他管理處正向 1 則",
+   "findings": [
+    {
+     "title": "清除埔林圳農水路1支線（台七丙19K+500三星路2段23巷口）給水溝渠汙泥，影響岔路口行車通行敬請改道造成不便請見諒❗️謝謝您的配合🙏🏻\n#感謝農田水利署宜蘭管理處羅東水利工作站調派機具人員⚒️",
+     "url": "https://news.google.com/rss/articles/CBMiqAdBVV95cUxOYjNIZFlRTWVQMjFob0JMVkh5TVRoSmNkb0U0WmhQdmpubDEwMDN5QlU5N0RMOTJtenBLbFpXemIxMHk4SHNLeDBKdGhxdHNENksyalk3TlA1S2oxZWZZSGVoRWNVa2ljSzZHWlpEM2JwLWcyQkxRRHAwQVl6ZERibktRUTVPWGROWUFtdlF3V1VXSGMwdUk2Z3pIdHRWRzFuUFgzQW1UUlBBQUVEOTktTzVOTVVOdzF1YjVadm1sTWxLN0wyWGtGY01lMkhaSktSVWVfcGNocVVtN0NCZ1FFNDB2SVJtbTZCcWZzdkw0d1U3TmVHWFFHOE9SQ01XLWEwSjdGSFVzQW1yMGJrYVBVLVVacVpDdkNYSGlTbXVRQmE4TW9LclFwNFdYS3pPdzM1WHNWeWtpbW9fbUl6VWdtdGd4Vmk1RWlfbzJ3Y2dqenVEelJweGprbkZGclBwRGllMHdUcXJTQ0VsVlduOGI3dGhGcFJCYjJBSXJpOC01c0o0UlZldG1yQWhRNkRFQl9teS13Q016aFdCdlFocmNpN3RsaWhqMGlrQXJMNG1BRktMYzYyQkYtNDl1eExvTkpLRE1ESUo1VFFfWTh2N3BudGNJOXByLUI0VFRxS1dQUThvVF9VNHgtSkRWRHhzTGE5SzdTbkJMTDVEa1FTX3Nid2N6YWo5bUpHQTFIa0puTjgxRm1SMWdkbzNjSTJaYTlRcXdwMGdtam9UZHdaM2F6cmJkWlA5R0ZEQ1oxWklSUUl3al9XeExaR2ExLURNamZEQ1c0c0Q1WlFLcldYM2drd1pydTF1eWJHZFhwWXphbV9aYkJVNjdIcUlNNTRJZGVqOHpjQVJveE5DWjlXTVRHbGdNWmtDWDJla0RLTFQ1ZXhqT0xKeGxmNU9TNHJaaVhJbV9RWHNCSmZlOVl4a1ZGbS1ydHdscVlnLXNhdFhSYl85cmVSYkhWYzNDYS1FUDBEVkZqYWtFLWlVUGVTbW5LNlgzSzdUU1lOUFB5MV9kakhacjZ2cVRXRHdwLU0wUGYzRGl3aE9NNUtGUjBydXpRWmRSY2lxYkpPNlVhUFpOZ0FSZW9yZUNxU0xoQUkwZWEtMkxSVFRBWV9YRnpJemUwSUY4bFNERWpWUE02eGlaQkNyd2JJTkdoWXA2blVzOU1Za1pUNzgxWE12OEFjNy1leUg4aUVmQTBrbXYzYlpEeF9rUnJ2aVh5N1NNQ2o0cFVybjRhOGJDdWw?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-17 11:35",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：感謝",
+     "office": "宜蘭管理處"
     }
    ]
   }
