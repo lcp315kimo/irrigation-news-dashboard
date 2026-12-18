@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18 07:18",
+ "updatedAt": "2026-12-18 09:34",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -197,6 +197,34 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": "雲林管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-18 09:34",
+   "resultCount": 188,
+   "newCount": 2,
+   "summary": "其他管理處正向 2 則",
+   "findings": [
+    {
+     "title": "農業部農田水利署屏東管理處臨時人員甄選",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tYzU5ampmUUVHNVZpV0VyYVJDRWN1ZFZ5d3dkUTBJTWRSSDVUR0dtRE5zLVFIcVFlNUw1TWZYWnVMZXdqV1hJQ1BOM2dWTnlEVzlZSldqYUwycU9CTDFlU2ExTWFpaTZ5TXF5QWU5aWpoQQ?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-18 01:26",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "屏東管理處"
+    },
+    {
+     "title": "農業部農田水利署屏東管理處身心障礙臨時人員甄選",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Yc0doSU9qajBxbnJfWFFlaWVxa21uMzVhQ3o2WE1vV2szc1Vxc04yMFc1MEFYT3ZWVk1Mb1MwbXBLQ2E3STg4MUlJdmFRMEtJVU5COEQ3MmRTSzJMVmJya05oWXBreU8wVmJSSG1XMlJmQQ?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-18 01:10",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "屏東管理處"
     }
    ]
   }
