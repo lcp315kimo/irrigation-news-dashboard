@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18 22:59",
+ "updatedAt": "2026-12-19 07:19",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -347,6 +347,74 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": ""
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-19 07:19",
+   "resultCount": 231,
+   "newCount": 6,
+   "summary": "其他管理處正向 3 則；其他管理處負面 1 則；農田水利署正向 2 則",
+   "findings": [
+    {
+     "title": "✨ 永康區｜永大商圈精華建地釋出 ✨\n\n✅️ 前方現況通行為農業部農田水利署與台南市政府工務局代管，處理方式可洽開發\n✅️ 地上物為未保存登記鋼構鐵皮屋，現為倉庫使用，出租中\n✅️ 租金4.2萬/月，租期到117/7/1如買賣完成地主會排除\n✅️ 現況買賣\n----------------------------------------\n委託價：2,658 萬\n地點：台南市永康區大安街\n面積：約 94.40坪(312.09 m²)\n面寬：約 8.65米\n深度：約 36米\n土地種類：都市計畫區\n物件類別：建地\n使用分區：住宅區\n建蔽率：60%\n容積率：200%\n\n鄰近市場：永康市場.大灣黃昏市場\n鄰近學校：大灣國小/國中\n公園綠地：探索公園\n金融機構：京城銀行.土地銀行\n----------------------------------------\n歡迎詢問｜預約賞屋\n✅0937287359☎ \n幸福家不動產大灣加盟店『吳國裕』\n✅LINE ID：dofather\n→https://line.me/ti/p/TDZJgbg19w\n鴻運福不動產開發有限公司 💁‍♂️ 吳國裕\n不動產營業員證號：(109)登字第359328號\n經紀人：黃淑珍(113)南市字第01003號\n\n＊ 以上資料僅供參考，如有因誤繕，誤寫等記載錯誤事由，一律以謄本登記為準。\n＊ 上架資料僅於委託銷售契約期間內有效。若因契約期滿，成交等情形而生無法銷售等事由者，請務必與承辦人員再次確認。",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QRk55dkpKMXRfUEZWNEhweU16ekRVM3lvbmJxcldscW5paXhsc0Rjb3dZdVZ2RjlVaG1jcWsya2RXYVBCLWNqbThGaHJGbFZ1clFScWR4aUVXcG5CT1VZTVhxc0xvWnl3d0dCcFMxVzgyQ2xmX09BVk00VG9lQQ?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-18 21:25",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    },
+    {
+     "title": "農業部農田水利署雲林管理處營運計畫預算對政府機關、民間團體及個人補(捐)助經費表115年度",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XWjZwNXFXeEpOcUVyWk0yd2NvVnlzTzRPc3FZRmlzR1pBZHFNZEVoWkpMN0VmNDNvdGR2cjRvanVlMHVIMWRlaXU2cVZLRjdRSG4zMVBORkpmU0hNT2U0VlY2S3R1V1dVVzB4TmVmUWw?oc=5",
+     "source": "雲林管理處",
+     "publishedAt": "2026-12-18 20:20",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "雲林管理處"
+    },
+    {
+     "title": "【感謝各界慰問，這份情誼，我們永遠銘記於心】\n\n父親魏東河先生的告別式已圓滿完成，這段日子以來，承蒙各界先進、前輩、好友及鄉親們的關懷與慰問，嘉彥謹代表全體家屬，向大家致上最深的謝意。\n\n無論是親自前來送父親最後一程，或是致贈花籃、果籃、輓詞，以及透過電話、訊息表達關懷的每一位朋友，這份深厚的情誼，都讓我們在思念父親的日子裡，感受到莫大的溫暖與力量。\n\n父親生前所結下的每一份善緣，都是留給我們最珍貴的資產。看著來自全臺各地，甚至遠從海外而來的祝福與慰問，心中有著說不盡的感動與感謝。\n\n謹在此向各界致上誠摯謝意：\n\n▍中央機關及各界先進\n\n總統府賴清德總統、蕭美琴副總統、何志偉副秘書長、盧博基國策顧問\n行政院卓榮泰院長\n立法院韓國瑜院長、江啟臣副院長\n立法委員傅崐萁、林俊憲、洪孟楷、林沛祥、黃建賓、牛煦庭、賴士葆、廖偉翔、羅智強、柯志恩、徐欣瑩、謝龍介、吳宗憲、馬文君、賴惠員、王定宇、王正旭、許宇甄、蘇清泉、蘇巧慧、羅廷瑋、王安祥、許智傑、柯建銘、葛如鈞、丁學忠、盧縣一、陳亭妃、林倩綺、張嘉郡、林思銘、黃健豪、鄭天財、林宜璟、范雲、陳冠廷、楊瓊瓔、王惠美、莊瑞雄、羅明才、邱若華、黃秀芳、陳雪生\n前立法委員侯彩鳳\n前省長 宋楚瑜先生\n前總統 陳水扁先生\n行政院政務顧問暨中華民國田徑協會理事長王景成\n國立故宮博物院黃永泰副院長\n國立自然科學博物館黃文山館長\n科學博物館人類學組廖紫均\n客家委員會古秀妃主任委員\n林業保育署花蓮分署黃群策分署長\n衛生福利部東區老人之家宋冀寧主任\n財政部北區國稅局花蓮分局沈一芳秘書長\n農業部農田水利署花蓮管理處張麒瑋處長、張貴壽副處長\n陸軍第八軍團指揮部劉暐欣中將指揮官\n花蓮縣後備指揮部鄧宏年上校指揮官\n花蓮憲兵隊周東億上校隊長\n花蓮市後備軍人輔導中心黃達祥主任\n中國國民黨鄭麗文主席\n中國國民黨中常委暨天成醫療體系董事長張育美\n中國國民黨中央委員暨工商建研會第36期會長呂孟倫\n中國國民黨中常委楊博仁、王姿茵、高思博、曾文培\n中國國民黨中央委員陳秀敬\n民主進步黨中央黨部徐國勇秘書長\n\n▍地方政府機關\n\n花蓮縣徐榛蔚縣長、顏新章副縣長、鄧子榆副秘書長\n花蓮縣地方稅務局呂玉枝局長\n花蓮縣政府觀光處\n花蓮縣消防局吳兆遠局長\n花蓮縣環保局饒慶龍局長\n花蓮縣警察局范織坤局長、張躍騰行政科科長、張家駿刑事警察大隊偵二隊隊長\n臺北市蔣萬安市長\n新北市侯友宜市長",
+     "url": "https://news.google.com/rss/articles/CBMitAhBVV95cUxOdTU5Z3ZRb2pDbVIyYmd5RHhET3luamo3aGlIZEJuWW9yMXVCcUgxZ3NLM3BGdVVKRUVubUF5Y21jdTFtTGVDd2t4TzV1S2pWRnVjbW1ScWdHak1nY21DNVN2MkNKY3RCZ0ltbE1oWUVyMi0tWXdpOGVaVVhlN2VpdHk3QU1Ja0VTM2FITnZSLXRmSndQLVkxTlRXQXlSTHI3VHNrWXo0MkZpXzlSYklrYkhRTHJSMkl2MDVwYkIwUVl5TG13OVc5TXd2eFgxWDBrZzVPX1pPdDN5RzFBNmRlNTFNX21LYTNzZlhoX1hyZFY2dTRJTnJHelZZdjJwbXJzcGQyNmwwNWdESlRONFMwcDR3cTZncHVISEM4RWc3bm51OXNrZGY3UzFLLUZJRHh6Y0Itb3ZmSXNNX2xnYzc2X0lYX1dMbXF1VlBiZC1OMnIxZkpmVlBCNmpIX0UtNXJ2Q3NwT05TTFotTXVMdmdRWHIxS2s1OXJkT0Z6b043UlppMkNyZk5odGpfRGJ3MW9BNDg4VXh0Wjh5X2NmMDk0OElmb2pFMWRVYm9Ud2cyci1zdDJmUlo1bjF4T2cxMlRNTjg3ODNGbTR5M0tSSU0yT2JpcXZweko3eHlOYmRRMl83anRBY1pySUJJOERmVklzRVB2ZFo1VHZJcml2TkNiSU9ya1hxaGZXeVZIMjd6aGdoUHVBYklzZEU2eUVXdGFpZWZNTjRzYV9SMm96cXp0VHVTTU50WEp4T1N4X3d1NG5KeTRWSVI4djE0SXNNTnp1UE1zbGRwME90Y0g4NDNzSUwtazYwNWhPWDVCYktFX2djVjQ5a3VPSW1naHFlaFhIYV9fb2hoVWV5ZFdoWHRiWG5FdWI0cHFneWI4amdpbGNPa1VwMHBRYkZOMUVxUzctRll5dEw0TFdBZjBpcVZ1cmZ2YnpFM0xLUXZ3QzQwajhlUVg2YmFrM21rQlB5cmJiV0ZBeVh4dzl2S0VNMi1qeWlxdVJRU2hZVmpjbkRtN0NmYjdPekhKZkpxZTN4TUFuODdBeS15a3BKeDVlZ1dsQnZxZGFDTjlTNm9icVJsSmZEc2MyemdQWXdZZDU5MDBKdVFwYXlrcFV1d1dub0FTR08wUG5EdTVpbUh6Sk9XT2xoZUs1RnhqTVMwdE9PdFVrNXlzYkJhMG9Lc2hKVEtPendka1RESVpSYWVNQThrcVd6M0N2UDJJREp4LThodDNNOFd2Wl9QMk8yRFJYbDJlQjZPbHZBVGJRbVprbk43WFRPUU8tbEl1UVc2UUNYN0dvMFB6YU9UcEE0Y0h3NlQyd2owWHp5Uy1fZjYxX2pOLUVkWFdKeUY0N0ZLT2pZNEFFNUdyczM3UFFPak40cVp2RnhPQUpSZm9aSFNrTWl2a1MtRjhWNVBvdDd1ekIxY0xrOHdfNw?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-18 16:37",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：感謝",
+     "office": "花蓮管理處"
+    },
+    {
+     "title": "蔡易餘公布首波新縣府團隊名單！延攬優秀事務官、延續縣政建設\n嘉義縣長當選人蔡易餘今(18)日公布新嘉義縣政府小內閣團隊，將於12月25日就任後正式帶領團隊推動縣政。\n\n蔡易餘表示，嘉義縣從傳統農業大縣逐步邁向農工科技並進，產業發展、重大建設及生活環境都有重要進展。這些成果是縣府團隊多年來一步一腳印累積而來，不會因為縣長交接而中斷，新團隊的籌組，不是為了換人而換人，而是要讓好的政策延續，優秀主管留任及內部人才拔擢，組成兼具專業、經驗與執行力的行政團隊，讓縣政在穩定的基礎上持續向前。\n\n蔡易餘指出，此次人事安排特別重視內部人才的培養與拔擢，讓具有專業能力、行政歷練及工作績效優秀的事務官承擔更重要的責任。這不僅是對同仁過去工作表現的肯定，也是希望透過人才接棒，維持行政團隊穩定與工作士氣。\n\n在新團隊人事安排方面，副縣長劉培東留任，現任秘書長羅木興升任副縣長，強化縣政推動及跨局處協調能量；秘書長由社會局長張翠瑤升任，林凌聿接任機要秘書，協助縣長幕僚及聯繫工作。\n\n局處首長方面，教育處長由副處長顏廷育升任、消防局長由副局長沈廷衡升任，文化觀光局長則縣政府機要秘書李碧菁接任，社會局長由原勞青處長陳奕翰接任。\n\n新任團隊成員簡介如下：\n\n一、副縣長\n\n劉培東：現任副縣長，具工程及都市計畫專業，曾任嘉義縣政府建設局長、城鄉發展處長及陽明山國家公園管理處處長，熟悉地方建設、都市發展及產業開發。\n\n羅木興：現任秘書長，長期服務嘉義縣政府，歷任建設、城鄉發展、交通及水利等相關行政職務，具有豐富的跨局處行政歷練及政策協調經驗。\n\n二、秘書長\n\n張翠瑤：現任社會局長，歷任社會局課長、秘書、副局長等職務，長期投入社會福利及老人照顧服務，熟悉縣府行政運作及組織管理。\n\n三、機要秘書\n\n林凌聿：熟悉地方組織及溝通協調工作，未來將協助縣長幕僚事務及相關聯繫工作。\n\n四、教育處長\n\n顏廷育：現任教育處副處長，長期參與縣府教育行政工作，熟悉教育政策、學校行政及地方教育需求，未來將持續推動教育品質提升及人才培育。\n\n五、消防局長\n\n沈廷衡：現任消防局副局長，具消防體系內部行政及實務歷練，熟悉地方消防勤務、救災及災害應變工作，未來將持續提升消防救災效能及整體防災韌性。\n\n六、文化觀光局長\n\n李碧菁：現任縣政府機要秘書，熟悉縣府行政運作及政策協調，未來將結合嘉義在地文化、觀光資源及產業特色，推動文化觀光發展與",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CSHZ5NGs3U2tHSkpkc1JNSDUzTUFrN2VsUEd2UXduU0hZMExNNjkzTHlGZ0Y1dTUxYS12QlFpX0wtZUZuOXJDNHNudGlIamFKaWY4SS1udTVnbFhyM0JXZXBseWRLbGtmM0lnTzJBMndKU2dNUWNKMWxMcTc?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-18 12:28",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：成果、提升、肯定",
+     "office": ""
+    },
+    {
+     "title": "農業部農田水利署屏東管理處簡歷表",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iUkJxd0dtQzdSaW5ONV84cks5S3Q2cmh1bmQzQlJYVXN2M3JYcXF2MlNma2RoQjJJWVp3dGQwSTg1S0NfbG9COFBlOUg3R3E3bGdFYTZYMUF1RFVmU3dvcEJmMnpIbVF4eTBCNnFnZ1R0UC1J?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-18 10:53",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "屏東管理處"
+    },
+    {
+     "title": "排水問題不能等，防患未然更重要！\n\n接獲廣德里 #吳在能里長 反映，八德區長興路360巷與聯華街口攔水壩前後水道雜草叢生、漂浮雜物堆積，影響排水功能。\n朝偉親自前往現場查看，並已於12月9日正式發函農田水利署石門管理處，要求儘速派員清除雜草及雜物，維持水流暢通，降低積淹水風險。\n地方服務沒有大小之分，發現問題、立即處理，並持續追蹤改善進度，才是對鄉親負責的態度。\n\n#廣德里\n#排水環境改善\n#防患未然\n#持續關心不間斷\n#親力親為我是楊朝偉\n#行動就是最真的承諾",
+     "url": "https://news.google.com/rss/articles/CBMi-wdBVV95cUxPdTVUcVljeXo3SXB3bTdfQnhEcGc1N1VmOG9oMGRWYWZBMVM2QktBRFlfYlE1THhmTk41TWRtRW91eDRLaTU1TkVrXzRYQ2RQQmNncXR1U3hqYjJiUGk2aHU3cXVrRWNORnFrdmxZTEdibzNLWmNHazNpdVIxSTZLX1VzNXhPMmh1Yk1xWV9TVVMwNXZkRzZzLVlQVUxqUFUzaXRya2MyLW4xWk9TcXc4SXlreWlQbjktT3dQcjFMNG8ta1RxWGpNQ2FueFJhUlFhUVdQS1l1b09XVjdBTDRLNkFuQWtwLXN4d3ZGRjZ2eFRxbVNEVGlXWDV2STNYTGc5UGl3N0Zld0VZa3VGVXJQdWptOEVqdkROVkN0bDgzaWpXRmpydmNYVTJyOTdlRjVkb1E5YUw1T2lqNWkweGVpNjVyMzg4TU5iSDgyY09QY25sc1l5STVOekxkOXJ4bm9Oc2lyX2pXQldCejg4c2dyTG9IYzJUTGZvY0dFMVJxTzVHUzBOTHpoaXNhQmNPd05Iekl1S1dXcE9XQWw3NDJ0VFhXUndLMUtVWnkxd2xIc3pzSDh5cXdOQVhXVEpvNXR4T2kxdWNrbEhhai1hTko2NjVfY0RFTDE4QVlhUy1HOXVrZkJGcENvd2hBUlBPQUtRUE1Nd29ORHk4cDB2b21jZWQ1Sk51dURmdGlidWwzLUY5NE1DRlZINDlhNHJPU0JNUXRxSUpQUXh5RlpmU1MyRmI2U2E1bUVpOE1QTWpzUjZLd0l2M1U5amItN2FLWDduZTh6d3RYN1lnaWVBaTJSY2xqRkNNaVc1WV9DcktSRVkxTFMtOXZ6bTYySVFQb2doX1g1RlhlQlI3aS1oNXhFbm5SV05nWXdvTFhGMU5wQ0ptcjB1b1R0SjRQbUYtMWl2XzdSTzl6NEkxVEpmemtNQlIzcVlSczBVUkVvUUJwbDJhdXlVVFVOa1B3Qm1QM05YWExCanpmODVJYVdqNkRFbnI0TTJPUnFCUjNMUGw2SUo4LVVaSFB1NS1WTmdpazdtN1hRWnlYVVhwM09vM3Y5NDhQQ0p3bG9oeGkxci14Rk5rT2puUHBkYU94Und3dmN5OEZHWFl4WjY5cmRtdExwTmhjcTlFVldjVG9hVTNkQ01RZVZvVl9LSnNjaEVMZjF3S0NfRk9rMTktLW5VTDQteE1NV3daZzhTNWZPOFFlTVNNejJpb0FrNkgzOW9Da2tObnJPZTRjbUgtZ0NmWFdzZDZrMkxkc3IzZFVHbXpsWjZiREljZDlPT25FYTlpZThDdWVBT1NXamRld2hqamhlMVc5YzN5bVUyTTlHUVB0WS12eUsxTWwwZlBsYw?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-18 08:06",
+     "category": "其他管理處",
+     "sentiment": "負面",
+     "reason": "標題含負面關鍵詞：淹水",
+     "office": "石門管理處"
     }
    ]
   }
