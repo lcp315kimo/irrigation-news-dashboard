@@ -29,11 +29,29 @@ main{max-width:980px;margin:auto;padding:16px}
 .full{white-space:pre-wrap;line-height:1.65;font-size:14px;background:#f8faf9;border-radius:9px;padding:10px}
 a{color:#17603c;font-weight:600}
 .note{font-size:13px;color:#555;background:#fff;border-radius:12px;padding:12px;line-height:1.6}
+
+.item.tc-pos{border-left:8px solid #1b7a43;background:#f0f9f2}
+.item.tc-neg{border-left:8px solid #d92d20;background:#fdf1f0}
+.tag.tcpos{background:#1b7a43;color:#fff}.tag.tcneg{background:#d92d20;color:#fff}
+.card.tc{outline:3px solid #14532d}
+@media (max-width:640px){
+ body{font-size:17px}
+ header{padding:16px 14px} header h1{font-size:22px} header p{font-size:13px}
+ main{padding:10px}
+ .cards{grid-template-columns:1fr;gap:10px}
+ .card{padding:14px}.big{font-size:26px}
+ .filters{flex-direction:column}.filters input,.filters select{width:100%;font-size:16px;padding:11px}
+ .item{padding:14px 12px;border-radius:10px}
+ .item summary{font-size:17px;line-height:1.6}
+ .tag{font-size:13px;padding:2px 9px}
+ .meta{font-size:14px}.full{font-size:15px}
+ .group{font-size:18px}
+}
 </style></head><body>
 <header><h1>📰 農田水利署新聞儀表板</h1>
 <p>台中管理處（含臺中）／農田水利署（署本部）／其他管理處，每類分正向與負面新聞（中性歸正向）</p>
 <p id="updated">載入中…</p>
-<p>每天 07:00、12:00、16:00 整理過去 24 小時新聞，公開頁於 07:17、12:17、16:17 更新。來源：新聞媒體＋政府公告＋社群貼文，每則附出處與原文連結。僅保留 30 日內新聞，點擊標題展開內容。</p></header>
+<p>每天 07:00、12:00、16:00 整理過去 24 小時新聞，公開頁於 07:17、12:17、16:17 更新。來源：新聞媒體＋政府公告＋社群貼文，每則附出處與原文連結。僅保留 30 日內新聞，點擊標題展開內容。台中管理處新聞以顏色標示：綠色＝正向、紅色＝負面。</p></header>
 <main>
 <section class="cards" id="cards"></section>
 <div class="filters">
@@ -67,7 +85,7 @@ async function load(){
    const p=ALL.filter(f=>f.category===cat&&f.sentiment==="正向").length;
    const n=ALL.filter(f=>f.category===cat&&f.sentiment==="負面").length;
    const total=p+n, pp=total?Math.round(p/total*100):0;
-   return `<div class="card"><h2>${cat==="台中管理處"?"台中管理處（含臺中）":cat}</h2>
+   return `<div class="card ${cat==="台中管理處"?"tc":""}"><h2>${cat==="台中管理處"?"台中管理處（含臺中）":cat}</h2>
    <div><span class="big">${total}</span> 則（近 30 日）</div>
    <div class="bar"><div class="p" style="width:${total?pp:0}%"></div><div class="n" style="width:${total?100-pp:0}%"></div></div>
    <div class="legend"><span class="pos">● 正向 ${p} 則</span><span class="neg">● 負面 ${n} 則</span></div></div>`}).join("");
@@ -90,10 +108,11 @@ function render(){
  for(const f of rows){
   const g=groupName(f.publishedAt.slice(0,10));
   if(g!==lastGroup){html+=`<h2 class="group">${esc(g)}</h2>`;lastGroup=g;}
-  html+=`<article class="item"><details>
+  const tc=f.category==="台中管理處";
+  html+=`<article class="item ${tc?(f.sentiment==="負面"?"tc-neg":"tc-pos"):""}"><details>
   <summary>${esc(cleanTitle(f.title))}<br>
   <span class="tag">${esc(f.category)}${f.office?"・"+esc(f.office):""}</span>
-  <span class="tag ${f.sentiment==="負面"?"neg":""}">${esc(f.sentiment)}</span>
+  <span class="tag ${tc?(f.sentiment==="負面"?"tcneg":"tcpos"):(f.sentiment==="負面"?"neg":"")}">${tc?"台中":""}${esc(f.sentiment)}</span>
   <span class="tag src">${esc(f.source)}</span>
   <span class="meta">${esc(f.publishedAt.slice(5))}</span></summary>
   <p class="full">${esc(f.title)}</p>
