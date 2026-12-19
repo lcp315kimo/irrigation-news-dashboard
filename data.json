@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19 22:09",
+ "updatedAt": "2026-12-20 07:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -507,6 +507,54 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2026-12-20 07:18",
+   "resultCount": 188,
+   "newCount": 4,
+   "summary": "其他管理處正向 1 則；農田水利署正向 3 則",
+   "findings": [
+    {
+     "title": "雜湊值驗證",
+     "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOeldNbkxUS2RFemhSNDI2MkZTWHhtT1pCRHpvXzNtc1F3MFl3T2JaY1g0Y3d0d1Z3Wm9CR3RrbzFEcWcxZU9XeFNDZXJmQVpWRlBtNnNXOHlLYk5GNktZWEladHJWTlBxdnpUS0pfVFJFU0FZZ1RESHd5ZDVZd3UxTW5zdUVPT3ZOOUZRMkJucGRWZVE4U3RhOHo5cXk1YlFxM3BTanB6Smo2bGItYkJaZWN1cVNiUWRCbVZiWmZ3U0VMX0RRemp3VkN3S2poTnV2dTNDTXA5RVFyNXZfaGRLdVp0aFE1REJVOVhnUTJlSVVPNnczX040VWVneE9kWlZKMEFuX3JvV2FVU3BfNkVFaFhMR0tDN1A3UUgtQVZVRG80aS0zOWdHcEtJWExucWgxTFBMMWo2ZVV2cFc0cU93Zm84eC03N2s?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-20 01:50",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    },
+    {
+     "title": "🔥永康區｜巷子裡已成交 30 幾萬，臨 12 米路這塊開 28 萬上線了🔥\n‼️ 做生意 開工廠 擴大營業，這塊借錢都要買｜留言「永大」‼️\n\n我先講一句刺耳的。\n這種價格的建地，\n通常輪不到你猶豫。\n你猶豫的期間，\n別人已經在算貸款了。\n\n但麻煩我先攤開，\n照規矩來。\n\n前方現況通行，\n是農田水利署跟工務局代管，\n處理方式要洽政府，\n不是買了馬上動工。\n地上鐵皮倉庫未保存登記，\n出租中，月租 4.2 萬，\n租期到 2028 年 7 月 1 日，\n買賣完成地主排除，\n時程方式簽約前寫清楚。\n現況買賣，先問清楚再買。\n\n缺點講完了。\n為什麼我說借錢就要買？\n\n永康大安街，94.4 坪，\n開價 2,658 萬，\n單坪約 28.16 萬。\n附近巷子建地成交 30 幾萬，\n這塊臨 12 米路，\n貨車進出、上下貨都方便，\n開價反而比巷子低。\n\n等待期跑流程月租 4.2 萬進來，\n年收 50.4 萬，\n有人幫你付利息，\n你慢慢規劃，不用急。\n\n永大商圈成熟地段，\n永康市場、大灣黃昏市場、\n大灣國小國中、探索公園在附近。\n不是等重劃，\n是現在就能做生意的地方。\n\n土地可以不完美，\n資訊一定要完整。\n麻煩在前面，價格也在前面。\n巷子 30 幾萬，臨路 28 萬，\n價差擺在那，重點是還可談\n就看你敢不敢接。\n\n留言「永大」，我傳完整資料給你。\n帶看請提前預約。\n\n專業服務・值得信賴\n最佳新人 ｜ 龍虎榜 ｜ 單月百萬戰將 ｜ 帶看500組\\年\n土地・大樓・透天 專業銷售\n\n☎️ 賞屋專線：李元博 0933-870-957（台南三寶爸，懂你對生活品質的堅持）\n\n🏢 鴻運豐不動產開發有限公司｜幸福家不動產九份子加盟店\n📜 營業員證號：(112)登字第441394號\n📜 經紀人證號：(111)高市字第01476號\n\n＊ 以上資料僅供參考，如有因誤繕，誤寫等記載錯誤事由，一律以謄本登記為準。\n\n＊ 上架資料僅於委託銷售契約期間內有效。若因契約期滿，成交等情形而生無法銷售等事由者，請務必與承辦人員再次確認。",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53RXRlZTRaR2ctbEtNTUNoSkpvVmJWQXlnTTZMTENuRjVRclh3SFQxdkZkWWU5NkNVNTlONzFVMlY1dTlvOHZpVEVveEp4SmNoRi1nb00xeDVsZTQwSFJjTFNkSG5YTmNhclprRU1KLUZKVkhucUdBa1RkdVg?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-19 16:03",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    },
+    {
+     "title": "【後續追蹤：下坪里枋坪段農田灌溉溝渠正式動工清淤！🚜💦】\n還記得前陣子玉鈴邀請農業部農田水利署雲林管理處竹山工作站，與下坪里鄉親一起沿著下坪路會勘灌溉圳溝嗎？\n當時看到泥沙、石塊淤積嚴重，影響大家辛苦耕作的灌溉用水，鄉親們著急的心情，玉鈴一直放在心上。在多方協調與地主鄉親們的熱心協助下，下坪里枋坪段（龍田灌溉溝）已經正式開始清淤作業了！ 👏\n感謝農田水利署竹山工作站的效率，趕在明年春耕前積極進場施工，也謝謝沿線地主與鄉親們的體諒與配合，讓機具能夠順利進場，並妥善規劃清淤土石的堆置，避免二次淤積。\n灌溉用水是農民賴以維生的命脈。玉鈴會持續盯緊工程進度，確保水路暢通。🌾✨",
+     "url": "https://news.google.com/rss/articles/CBMinghBVV95cUxOT2U4RHlGRGN6ZkxHVTh5X0t3RHVDcGJOYmZwWWNDMTlQN1JFX1ZSQ2hVdUN4UmtZVW5sNnVKalJhcjBKakZhX2plNjY1VFR0dXNpWm96b2Nha21DTllJNVZ3OTVzNGw0LTNrMDhDQnpGSDBjM3o3UXU0MDJDYzI0WDVaeUZ1aXljM1pPWGJaWTZwNzB1SXhRTWwzUEZxQ2pQdTlkY3ZNNHl3Z2xuTjkzN3p6THpaQnFTaTg2SmFyT3RNb2dwczhKdUJmYjlxRTloMWNGczlWMG8xVWtHVEdwWHFxNW8wLVpLa05oTU82VXplMDdBR2N0ME9qOHlUV1VqS2NicDY2WXJDc0o3UVpuLXRMdHNtLUhIdWtCLXMwRG1pNjVlN2xEM0V3aE42OVBBZVV2dzdhMkNvU1B3ZVdTR3lCSFlwOEJLbkZkTFFGS2JTN3VfRmxzYlowdW1hajNlUENLUGpQeGlXMmtndlJiaEVscV9nOFkxMUtYSmRPODIzMVgtXzFMVzhsZmxqMHFlNEF6MnlITXRKYTJwcnQyQlJnSGdEbVRoalVyUnU0M2M4VDVhc195TDJLV2M4aFJpSVlqQTNOLWV2RE9oeFM4dTEyYWNia25kQmZ1NktRb0xDdVd6YjI2M1ZCTm5uS1FUZDNrSHRrdmxZUFB5MG1VTWRIa0ZLZ002VFNmVXYzaWh3MjU3Y25IR292Q1lablV3a1BmRktZT3poNFpuSUpwRDJ1NUVtUUxFWmNRbXRMN1d0SVNDYnE5aG91b2hWdjVXYnNkRDZEVEs1aWpKQXJzNUxFS1VYZHo1SThBZ29nVTFjOVlEOFRBREZqNzh6T3Fjb0ZtUmZMVjRKdGwtS1hxYVdKbnFyRktsWGY1dlBHR0F6NHhwclNjN01hNVhORm5kZkNCeHlRcnREaFRjci1neWRHdDR2RTNKZWU2SzRTdkM1RUN0d1l0eXh5NVVseHN1Y1JWc3Y4VkVTLVhMSmNDZDBfcldLR2tTLUN0Y05ZRFNsM0VKdWRFZzJHWFVSODczNGVPb0pjZ252S1BuTmNGZFo5bmFqOGV1QXdOTUhqMV9ldi1sNDMxVXdGbF9WeTU0Q3UzYnBGZ0dGZEkzbE5Ka2xScGdiTlc2X0lTRHhXdVJUMG1GdHR3Y0kxNmdiXzBOSHMyLWRhUmdHZk5tOHVuRGNlNVZRdEUweTFBeFBrV0U4bGxvRlZJSXdzMFVnSWNqajNkT3JmUmhlR0Naa25mektrbTNBejAwd213ZHhFWU1MWnh5LThHRHNDLUNPaEl5UjVLcGg4SzR0QWN3RC10b1BneU12S2VBb0g1dTdtb05QZTFQSTNCdV9ZYTZCRDctYUdyWUJoZ0pDQk1QWnd0ZDR5RVhUNlBWSDVPdl9n?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-19 16:03",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：感謝",
+     "office": "雲林管理處"
+    },
+    {
+     "title": "【2026農田水利之美全國攝影大賽】#徵件只到12月21日中午12點\n\n📸本次攝影大賽的指定拍攝範圍遍及全臺 北、中、南、東部，共 38 處農田水利設施與周邊景點。\n整理出完整分區名單搭配地圖供大家參考，方便確認手上作品是否符合範圍✅，或是規劃最後的拍攝路線🗺\n\n📍 指定拍攝地點一覽\n\n【北部地區｜18 處】\n廣興蓄水池、茂興店圳、八股三圳、大溪墘二圳、洲美橡皮壩、相思仔溝圳、半嶺圳、九丘溝、魚池溝、桃園大圳9-13號池、桃園大圳4-7號池、蚵殼港圳4號池、員62號池、過嶺支渠、隆恩圳(三民公園)、竹東圳、汀甫圳幹線(汀甫圳渡槽)、街頭圳幹線\n\n【中部地區｜5 處】\n葫蘆墩圳、后里圳、東西三圳、後庄子埤、斗六大圳\n\n【南部地區｜8 處】\n嘉南大圳北幹線沿線自行車道新建工程(嘉義段- 朴子溪渡槽~崙子橋)、道將圳、新烏山嶺引水隧道、新營支線、獅子頭圳、柚子林線主給、曹公舊圳幹線、龍鑾潭水庫\n\n【東部地區｜7 處】\n萬長春圳、張公圍圳、充館圳、吉安大圳、豐田圳沉砂池園區、吉安圳二幹線農田水利體驗園區、迪佳圳進水口\n\n✏提醒參賽朋友把握收件時間⏰，實際設施位置與徵件規範請以活動簡章及官方公告為準。\n✏活動簡章、拍攝範圍地點地圖 請參考下方留言⬇️\n\n#2026農田水利之美全國攝影大賽 #農田水利 #攝影比賽 #農水署",
+     "url": "https://news.google.com/rss/articles/CBMi9AZBVV95cUxPMnZiMTVVM0F5TE4xZG4yYkhDNkpHUzVvRTdfVVpUMm9fLVhkSVhUdmN2WElhWmlHUHV2Uk9UTFNObmtDVGZEVkg3NS1RelY5Mkh3bWdhSGpQNWFnZEp0QmJPYnZXbVlSV0pfamxDNVVPd0RCd3ljbU1PMDhOaDFUY3VyZmJwOG50VE0tSmc5NzdRM19MX2JyemRQZmlqRTFfU0lGdzhXYVRIa19sWFltOV9mSVZTMl8yVGZrVmFtODdfcmNwcHpIMDEtYktJeHBOVV9HWWdMSjh5Y3E3RnYwUncxVFlTVDg3SzBYcE5wYjBxS3hUUnRzVkxjY3F6X2x4M0pDMktSbzBMc2NfVjZYRkFsYTMwMTJtcmEwNFI3bWMyUkVBUUdNUDFLTU9zaGFDcmFWTEJiOUJ3YlNYN21ONXdFanlGcHdpdlduOXduaU9DQlVrVy1tVjJmYkl4Um5CVXF6QkNDTUhmLVlJV24waWliSjBhZ1JhQWJjRnhNZmRkUVB6OWR5a3NOM1dmQ2F3Q3Jyc3U4bVN4eTY1U29qaUpFcDJITkxOUHA1ZHB6WHNIaXVmZC1UT0RvbEh5Z1o5NkVnLWVoVFlZQ3J5VTRkRWs0U2RVUF9rczdHTnR4OXUzTnhCVHdDNXNodzVWZ281a0xMTWQwTTFwcEFpMzNjUmtoeV9HRnZlajhTeTVBaFJRaElDYURURzdnY0E4ZkRfd2VrSHdaMFZiRU56OHg5N0NRYmQwaVZrUkozT19TWmljQy1FeGRSVlVkMXB2eGxEaGNQblFsYm9jM3UzNWJCV0VPRDFpZGZOV19mUkJWRWtvSUU2blVlMGlhRW1VRFJjSlpfOUFpV1lIOUdyMVVtX3hPeGwxSVc2QlV3c3NmM3RxTHpXZF9sb05LeGNTVGxaQnZ0VElDRDhCaVdiYTcyVVQ1RXBQU1dTVzdweGJLcGhDdmJSQmJUamgtS3NocWdGaDF2dktJVnJnbTlickExVHgyNHlVMkhra2tLbGNxNEJZWlJrakExZXlDZjhTX1A2elp4cDFCZVk4X3dnSl84VElzVTFXN1JYeVA3eGJrMi1UOTNEeV82Y1VVbnNwTi1WVjhCWngxdG1BaDlUc1Vlc0YwM2JQekFXZHVibTVGR1Q4dy1JSGZWc3NIVGxNWEVydjdORA?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-19 12:00",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：活動、體驗",
+     "office": ""
+    }
+   ]
   }
  ]
 }
