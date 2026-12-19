@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19 07:19",
+ "updatedAt": "2026-12-19 10:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -415,6 +415,64 @@
      "sentiment": "負面",
      "reason": "標題含負面關鍵詞：淹水",
      "office": "石門管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-19 10:18",
+   "resultCount": 229,
+   "newCount": 5,
+   "summary": "其他管理處正向 2 則；農田水利署正向 3 則",
+   "findings": [
+    {
+     "title": "🎀近大灣國小、臨永大商圈，商圈成熟機能好\n🎀前方現況通行為農業部農田水利署與台南市政府工務局代管，處理方式請內洽\n🎀地上物為未保存登記鋼構鐵皮屋，現為倉庫出租中\n🎀租金4.2萬/月，如買賣完成地主會排除\n\n-----------------------------------\n\n🔺開價：2,658萬\n🔺面積：94.4 坪\n🔺面寬：約 8.65 米\n🔺深度：約 36 米\n🔺土地種類：都市計畫區\n🔺使用分區：住宅區建地\n🔺地點：台南市永康區大安街\n\n⚠️『以上資料僅供參考，如有因誤繕、誤寫等記載錯誤事由，一律以謄本登記為準』\n\n⚠️上架資料僅於委託銷售契約期間內有效。若因契約期滿，成交等情形而生無法銷售等事由者，請務必與承辦人員再次確認。\n\n-----------------------------------\n\n歡迎詢問｜預約賞屋\n吳羽羚📲電話：0926-667-605\n\n✔粉絲專頁：羚兒賣厝｜台南市中古屋\n\n✔LINE點擊下方：⇣⇣⇣\nhttps://line.me/ti/p/MGmI2ZuTIS\n\n✔營業員證號：(110)登字第398539號\n\n經紀人：黃淑珍(113)南市字第01003號\n鴻運福不動產開發有限公司「幸福家不動產大灣加盟店」",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZcnI2YTVVdHFacGZScXdWb0t0WDNoM0tHS3RyVDNGemJ4R2tVRnMtWDRnS0NEVjRoZS1SSzJ0Y2NKZFBQNHhZRDc1SDJySklVaEhIV1d5eFFhWGdEcVFyR0ZqZHd1d2kxcXc1V1ZYeXY?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-18 22:26",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    },
+    {
+     "title": "農田水利署",
+     "url": "https://news.google.com/rss/articles/CBMiswVBVV95cUxNNUNvVExva3ZORElESUJRMWx5a2t0MlNfRkd3QzQ4ODJEZDl6b0VuZTFiZS1ReE02YjV3NUFxQXMyM093N0o1YnR6M1huZHo5dzJhejZVelM1bjY1RzVOaWZMSEcxTGRPNGpXbWNCNHc2TkZxaGQtOEo2ODZ4TEEwa2NQaEY2em94cElvZ3VpdUxZdm0waGxIazYtclBqQW9mdW82XzFtTUZGZ3lBend5OFBwTkVSY0hTS2tuMl94UEhTajVuaUZndHVVMFJPaXhZWVhMRV92cXdGcC1ZTXpncENpYmQ3VTZxcF8tOEExRFI4d3RvdmZRdzBNaHlTY1JLZTRjb2FFcmk5Tk1fQnRHM2Qta3dWd19uZnlmN1BDV2ZZNEE0bnVoYjloSnJLRWcwQnpmSUg3YjhTaUVsNEpGclFZU0FaaEF2XzRqUDlBUmk0dG1TUXVLWkowTHZBT0lfMVkzbURWazFUd0pGZXhyTEZYcW94dGlHTEdod3ZmV0VuWXg1NHd5V2V5ZFJYbl9ob2ZFSFhQTnJoWDZRMEhQVjE4dGZ0cUplUDY4UVFBLURoODBuYzZOSF9kV0JEUE14NURySloza1ROWkdSRVNXTzZ6VlVjajRnR0JpNi1mYTdkRUlHX2dXbzA0OWJFYUk0djVHc25qR1JXZnppeGxMNDdteko4RERZWEJlVExwUGtfSURoc3ZsRFlOY1Q2dWZadUJwaW96dnYwZ1N1aFJWWWhtM3BWdFhic1U0dC1uaUFDTjhndG5XbTZwSEhWQWd2Y3I4UHF5WVNPWHcwVmZyZ2tOYXlfR29XcnlVQ214WV94QmdJd2syRmp1b0JRb1Y1cU1XLWsyMEtvWGpyZXc1MEhDeU52QWlab1RSWHVheHQtQTYtQm9QSWI2b1oyay1acE1j?oc=5",
+     "source": "雲林管理處",
+     "publishedAt": "2026-12-18 21:53",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "雲林管理處"
+    },
+    {
+     "title": "✨ 永康區｜永大商圈精華建地釋出 ✨\n\n✅️ 前方現況通行為農業部農田水利署與台南市政府工務局代管，處理方式可洽開發\n✅️ 地上物為未保存登記鋼構鐵皮屋，現為倉庫使用，出租中\n✅️ 租金4.2萬/月，租期到117/7/1如買賣完成地主會排除\n✅️ 現況買賣\n----------------------------------------\n委託價：2,658 萬\n地點：台南市永康區大安街\n面積：約 94.40坪(312.09 m²)\n面寬：約 8.65米\n深度：約 36米\n土地種類：都市計畫區\n物件類別：建地\n使用分區：住宅區\n建蔽率：60%\n容積率：200%\n\n鄰近市場：永康市場.大灣黃昏市場\n鄰近學校：大灣國小/國中\n公園綠地：探索公園\n金融機構：京城銀行.土地銀行\n----------------------------------------\n歡迎詢問｜預約賞屋\n✅0937287359☎ \n幸福家不動產大灣加盟店『吳國裕』\n✅LINE ID：dofather\n→https://line.me/ti/p/TDZJgbg19w\n鴻運福不動產開發有限公司 💁‍♂️ 吳國裕\n不動產營業員證號：(109)登字第359328號\n經紀人：黃淑珍(113)南市字第01003號\n\n＊ 以上資料僅供參考，如有因誤繕，誤寫等記載錯誤事由，一律以謄本登記為準。\n＊ 上架資料僅於委託銷售契約期間內有效。若因契約期滿，成交等情形而生無法銷售等事由者，請務必與承辦人員再次確認。",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zT2xialBQQjh5VVUxRWVsUlExWjVDVWJadElvMzZzQ1RfVXZGTGltTkM2Z0I4ZnFzZjFia0s3OUFfZTMwOTNfSWY1V01EaC0xOXhyYU5jcng2OGFURXNTUDNIR3hUQ1FIRWVDVzZ0SVdtMVViX2ZqcEQyTQ?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-18 21:30",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    },
+    {
+     "title": "【2026 農田水利之美全國攝影大賽】#徵件只到12月21日中午12點\n攝影比賽主題：洲美橡皮壩\n\n位於臺北市承德路六段、外雙溪雙溪橋下游處的「洲美橡皮壩」，是維繫洲美與石牌地區農田灌溉及防洪安全的關鍵水利設施。\n\n這座壩兼具蓄水與生態友善設計：\n\n✏攔水防潮： 攔蓄外雙溪水源供灌溉，並阻隔基隆河漲潮回流。\n✏附屬設施： 右岸設半玉米型結構階梯式魚道，左岸設調節箱涵、水門及操作管理房。\n\n在繁華的臺北都會區裡，這座橡皮壩默默調節著水脈，維繫周邊田園與自然生態的平衡。🐟🌿🐠🌱\n\n📸\n2026 農田水利之美全國攝影大賽 正在徵件中！\n\n空拍攝影組｜地面攝影組\n總獎金10萬元，等你來挑戰！\n徵件截止：2026年12月21日中午12:00\n\n歡迎分享貼文，邀請更多人一起發現臺灣農田水利之美🤳\n\n🔵欣賞過往【農田水利之美攝影大賽得獎作品】、【本次活動網址】 請見留言區⬇️\n\n#攝影比賽 #農水署 #洲美橡皮壩",
+     "url": "https://news.google.com/rss/articles/CBMinwdBVV95cUxQUkNkWWczYUVwek1aNEZPWThmZGFhdGloSDd5MFIzdlBTMXNwdTk3Z0lLMzZDbl9VYnBoSmgwS2FxV2NIdHZ4WkVmNzJIeWRyblpNUUFfRkhqLTVBNGJsQmZRYmdkUG9qTXNIcW5JeFdERDh3SFpGM3c2RGZjOXhVMWE1cUJ4d05zcmxaVUZkUWlVTlVZcTMwZnZCWm1XbzlSVDd3dzZTVGRmTGNXNURKT04wQi1Ba3oyNnE0RGNZWFhMb1Iwc1Q2eDdDQ0ViVUFPcWMzLWtXRjI4VUthaVpmOWJreWxkOG02WTdUMWFmYXlIWjNsNVlrb0NoeS02dHllZ0ViY1Y0VEtQMDNtQUl2SjVQeUwwaWpncXExRF9BVlg5eTlYZW1MWFJUZVZsYUdXSGlzcFRETE5XLTdqT04weFR3cDVYRURLYmk5RVIxOTE5Zy1rWjcwcTRGVmQyMzEyOXdwSmhMZVJ1ZzFHX1lDZEJkTFAxb19uWTRZLVBsM0VmTXVIc0pWYkp0U2dyYjJodmd5MDgzRjkycXNZajcyYnoyWmJPVzlQQ2tWNVFRdUMtbFdDbTRRZGdMZXRJTkFtSTZ5U2pRTjhMQ01vV1BzMHJDUnoxUU1EaEV6Z3hPdllFNGdRcXhJd2Z2ZGROTWpEalRpRHVHZG8ySzZqLU10WWRJQUx5MzlnZGl3SkRoeF9aWFJHTmtxT2pTVHQ0bXBkelJzZ0o5Q0NzSVgxSlJxenk1RnJaLWhqQkV4cWhVSW9iT2s4Y2JmMGRIMjUzeGpPYTRXUzlMeXhKMmM2Qk1mMmdMdWpuZmZNQ2Jnenp6OWVxM2JLUmdzWERjcXpUS3I0M09IcmRtdWpjR0Zqc3RTdkxscDhkR2Y2THNKN0hkSDlSZ0VXMjNHVVlDVi03Q2J5dHZLTi1vZ25RNjZrX1AxeTVJWjFOeWhrRjdPOUdDeENwUlJ2NGU0Z2NyX1NUa0tTUE9sYUZvMlhxdmJ2QVVXQXkwR1JyeDY1dTR2bHJqd2VFbHIwYS13UXZFQkFrbGpOTDV6STdWakdBWjVTRUVnSTV3WmtuTnBQbVZmbE5XWjk4QVVURkVFbjhOMm1NOWpUS0kyMXZDem11bHY1bVowY3hHWmF1UW5KU0dzd1pRYnRaWGNjYnpieW9PWUhYWERibEZ5S3JzVEFmd0tUbExqM2tMNmxDVklYTTA2UDFldEh3ZEZmZkoxQ2NjOHBKbzg?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-18 12:17",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：活動",
+     "office": ""
+    },
+    {
+     "title": "農業部農田水利署屏東管理處簡歷表",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iZFd3eXR3aWZIOGN6LUtnNFZoUVk1Smc0QkpjeVMtMFExT1pqeTdTdWgxMVJDaXpRWnE0aHc0R0ZWbWZ3X2YyZWFwMEcyWk1BRk1yT0c1czg2Z1lxUF9TTFpnbEpRZTVWcFNZTzlpOWZTS3li?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-18 10:55",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "屏東管理處"
     }
    ]
   }
