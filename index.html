@@ -47,6 +47,12 @@ a{color:#17603c;font-weight:600}
  .meta{font-size:14px}.full{font-size:15px}
  .group{font-size:18px}
 }
+
+.tabs{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.tab{flex:1;min-width:100px;padding:12px 8px;border:2px solid #14532d;background:#fff;color:#14532d;border-radius:12px;font-size:16px;font-weight:700;cursor:pointer}
+.tab.active{background:#14532d;color:#fff}
+.tab .cnt{font-size:13px;font-weight:600;opacity:.85}
+@media (max-width:640px){.tab{font-size:15px;padding:13px 4px}}
 </style></head><body>
 <header><h1>📰 農田水利署新聞儀表板</h1>
 <p>台中管理處（含臺中）／農田水利署（署本部）／其他管理處，每類分正向與負面新聞（中性歸正向）</p>
@@ -54,17 +60,18 @@ a{color:#17603c;font-weight:600}
 <p>每天 07:00、12:00、16:00 整理過去 24 小時新聞，公開頁於 07:17、12:17、16:17 更新。來源：新聞媒體＋政府公告＋社群貼文，每則附出處與原文連結。僅保留 30 日內新聞，點擊標題展開內容。台中管理處新聞以顏色標示：綠色＝正向、紅色＝負面。</p></header>
 <main>
 <section class="cards" id="cards"></section>
+<nav class="tabs" id="tabs"></nav>
 <div class="filters">
 <input id="kw" type="search" placeholder="關鍵字搜尋（標題／出處）">
-<select id="cat"><option value="">全部類別</option><option>台中管理處</option><option>農田水利署</option><option>其他管理處</option></select>
 <select id="sent"><option value="">正向＋負面</option><option>正向</option><option>負面</option></select>
 <input id="from" type="date"><input id="to" type="date">
 </div>
 <section id="list"></section>
-<p class="note">說明：正向＝表揚、獲獎、完工、便民、政策利多、活動成果及中性報導；負面＝抗議陳情、工程爭議、停水缺水、弊案調查、災害損失、被質疑批評等。自動分類為初步判定，實際內容以原文為準。同一則新聞只歸一類（台中管理處含臺中＞其他管理處＞署本部），歷史紀錄保留 30 日可查詢，超過 30 日自動移除。Facebook 等社群貼文標題截短顯示，點擊展開全文重點。</p>
+<details class="note"><summary style="cursor:pointer" id="noteDate">更新日期：載入中</summary>
+<p>說明：正向＝表揚、獲獎、完工、便民、政策利多、活動成果及中性報導；負面＝抗議陳情、工程爭議、停水缺水、弊案調查、災害損失、被質疑批評等。自動分類為初步判定，實際內容以原文為準。同一則新聞只歸一類（台中管理處含臺中＞其他管理處＞署本部），歷史紀錄保留 30 日可查詢，超過 30 日自動移除。Facebook 等社群貼文標題截短顯示，點擊展開全文重點。台中管理處新聞綠色＝正向、紅色＝負面。</p></details>
 </main>
 <script>
-let ALL=[];
+let ALL=[],TAB="台中管理處";
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function cleanTitle(t){
   let s=String(t||"").replace(/\s+/g," ").trim();
@@ -77,6 +84,7 @@ function cleanTitle(t){
 async function load(){
  const d=await (await fetch("data.json?"+Date.now())).json();
  document.getElementById("updated").textContent="最近整理："+d.updatedAt+"（Asia/Taipei）";
+ document.getElementById("noteDate").textContent="更新日期："+d.updatedAt+"（Asia/Taipei）｜點此展開說明";
  const cutoff=new Date(Date.now()-30*24*3600*1000);
  ALL=d.checks.flatMap(c=>c.findings).filter(f=>new Date(f.publishedAt.replace(" ","T")+":00+08:00")>=cutoff)
    .sort((a,b)=>b.publishedAt.localeCompare(a.publishedAt));
@@ -89,7 +97,15 @@ async function load(){
    <div><span class="big">${total}</span> 則（近 30 日）</div>
    <div class="bar"><div class="p" style="width:${total?pp:0}%"></div><div class="n" style="width:${total?100-pp:0}%"></div></div>
    <div class="legend"><span class="pos">● 正向 ${p} 則</span><span class="neg">● 負面 ${n} 則</span></div></div>`}).join("");
- render();
+ renderTabs(); render();
+}
+function renderTabs(){
+ const cats=["台中管理處","農田水利署","其他管理處"];
+ document.getElementById("tabs").innerHTML=cats.map(c=>{
+  const n=ALL.filter(f=>f.category===c).length;
+  const neg=ALL.filter(f=>f.category===c&&f.sentiment==="負面").length;
+  return `<button class="tab ${TAB===c?"active":""}" data-cat="${c}">${c==="台中管理處"?"台中管理處（含臺中）":c}<br><span class="cnt">${n} 則${neg?`・負面 ${neg}`:""}</span></button>`}).join("");
+ document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{TAB=b.dataset.cat;renderTabs();render();});
 }
 function groupName(dateStr){
   const today=new Date().toLocaleDateString("sv-SE",{timeZone:"Asia/Taipei"});
@@ -99,7 +115,7 @@ function groupName(dateStr){
   return "更早（"+dateStr+"）";
 }
 function render(){
- const kw=document.getElementById("kw").value.trim(),cat=document.getElementById("cat").value,
+ const kw=document.getElementById("kw").value.trim(),cat=TAB,
  sent=document.getElementById("sent").value,from=document.getElementById("from").value,to=document.getElementById("to").value;
  const rows=ALL.filter(f=>(!kw||(f.title+f.source).includes(kw)||(kw.includes("臺中")&&(f.title+f.source).includes("台中"))||(kw.includes("台中")&&(f.title+f.source).includes("臺中")))&&(!cat||f.category===cat)&&(!sent||f.sentiment===sent)
    &&(!from||f.publishedAt.slice(0,10)>=from)&&(!to||f.publishedAt.slice(0,10)<=to));
@@ -122,6 +138,6 @@ function render(){
  }
  document.getElementById("list").innerHTML=html;
 }
-for(const id of ["kw","cat","sent","from","to"])document.getElementById(id).addEventListener("input",render);
+for(const id of ["kw","sent","from","to"])document.getElementById(id).addEventListener("input",render);
 load();
 </script></body></html>
