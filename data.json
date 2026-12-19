@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19 10:18",
+ "updatedAt": "2026-12-19 12:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -473,6 +473,24 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": "屏東管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-19 12:18",
+   "resultCount": 204,
+   "newCount": 1,
+   "summary": "農田水利署正向 1 則",
+   "findings": [
+    {
+     "title": "🎀近大灣國小、臨永大商圈，商圈成熟機能好\n🎀前方現況通行為農業部農田水利署與台南市政府工務局代管，處理方式請內洽\n🎀地上物為未保存登記鋼構鐵皮屋，現為倉庫出租中\n🎀租金4.2萬/月，如買賣完成地主會排除\n\n-----------------------------------\n\n🔺開價：2,658萬\n🔺面積：94.4 坪\n🔺面寬：約 8.65 米\n🔺深度：約 36 米\n🔺土地種類：都市計畫區\n🔺使用分區：住宅區建地\n🔺地點：台南市永康區大安街\n\n⚠️『以上資料僅供參考，如有因誤繕、誤寫等記載錯誤事由，一律以謄本登記為準』\n\n⚠️上架資料僅於委託銷售契約期間內有效。若因契約期滿，成交等情形而生無法銷售等事由者，請務必與承辦人員再次確認。\n\n-----------------------------------\n\n歡迎詢問｜預約賞屋\n吳羽羚📲電話：0926-667-605\n\n✔粉絲專頁：羚兒賣厝｜台南市中古屋\n\n✔LINE點擊下方：⇣⇣⇣\nhttps://line.me/ti/p/MGmI2ZuTIS\n\n✔營業員證號：(110)登字第398539號\n\n經紀人：黃淑珍(113)南市字第01003號\n鴻運福不動產開發有限公司「幸福家不動產大灣加盟店」",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LdFFnemMwZmMwMERGT0V2UHROdXJMN1ItMF9YaFBIbWxmLTF6MzIyRzJmLXp5c3VmOHRMR3ZiMWNpdVh1MGZNWE04b1ZxRU1uY0tmaVhTZGtOSWYzdG0teTFPWTVlWkFncTF4X1gzdWRUbGZLWjZwOFlpNA?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-18 22:28",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
     }
    ]
   }
