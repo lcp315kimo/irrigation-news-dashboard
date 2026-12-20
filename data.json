@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20 16:18",
+ "updatedAt": "2026-12-20 22:32",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -615,6 +615,24 @@
      "category": "農田水利署",
      "sentiment": "正向",
      "reason": "標題含正向關鍵詞：補助、提升、創新",
+     "office": ""
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-20 22:32",
+   "resultCount": 124,
+   "newCount": 1,
+   "summary": "農田水利署正向 1 則",
+   "findings": [
+    {
+     "title": "🏯【新竹古城巡禮 15｜隆恩圳】\n🌊水還在流，灌溉的田不在了——隆恩圳，好像被新竹人忘了。\n💎三民路旁，還藏著一個新竹的寶庫！\n新竹 3D 巡禮--15｜隆恩圳：「四百甲」說的不是長度，是這條圳灌溉的田\n三民路步道旁的隆恩圳，還有個名字叫「四百甲圳」。很多人以為是這條圳有四百甲那麼長，其實不是：農田水利署記載，它灌溉的田地最多約四百甲，名字說的是灌溉面積。\n清康熙末年，竹塹一帶開圳，引頭前溪的水進農田；乾隆年間，田地和水圳歸公，改稱「隆恩圳」，成了竹塹重要的官圳。水怎麼分、水租怎麼收、圳壞了誰出錢修，是這條圳能不能長久使用的關鍵。\n後來這條圳旁多了步道。2018 年前後，三民路從東大路到民主路這一段做了親水改造。這支全片約 5 分 20 秒，用 3D 帶你從水面往上看：石砌護岸、岸頂的步道、橫跨水渠的小橋。金線標岸頂，青線標水面，高低差直接畫在模型上。\n七講，跟著水走一遍：\n00:00 片頭｜腳下這條水路\n00:21 01｜為什麼叫四百甲圳\n00:56 02｜水租和修圳\n01:37 03｜跟水走一遍\n02:23 04｜主幹之外還有什麼\n03:06 05｜在市區找三民路親水段\n03:51 06｜3D 看護岸和水面\n04:40 07｜從灌溉到散步\n05:14 片尾｜影像與資料來源\n下次走過三民路，在橋上停一停。低頭看看橋下的水，再想想「四百甲圳」這個名字裡的那一片片田。\n🗂️【新竹 3D 巡禮｜全集索引 01–22】\nhttps://facebook.com/100024465429150/posts/pfbid0p3Qq13AmdV4Au5WEg7c1wN8Cy6LR5X2mdQm8tp3Yq49mvNJuyLLgWkQrmubCbxvxl/\n#新竹3D巡禮 #新竹 #隆恩圳 #四百甲圳 #三民路 #水圳 #文化資產 #3D導覽",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WM2VEd25lRklfNnpWVG1MbW1hTlZUZF9SaWZqdUhKSko1STkwTDgzQk5OdTNYY0tqekF0NDRQY0I2ZWVDejIyWTk0Yk9kRTNia2YxYmg5bTc4dWtCVGhSeUo4b254TEVPOFFJckFydGtDeFpnYVZ6bXRlYjNCUQ?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-20 10:00",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
      "office": ""
     }
    ]
