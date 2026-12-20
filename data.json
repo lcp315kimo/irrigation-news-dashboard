@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20 07:18",
+ "updatedAt": "2026-12-20 09:59",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -552,6 +552,24 @@
      "category": "農田水利署",
      "sentiment": "正向",
      "reason": "標題含正向關鍵詞：活動、體驗",
+     "office": ""
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-20 09:59",
+   "resultCount": 184,
+   "newCount": 1,
+   "summary": "農田水利署正向 1 則",
+   "findings": [
+    {
+     "title": "雜湊值驗證",
+     "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxQQkNUMjE2OVBPYUdWQ3QwNTBiZ1ZKVjRrb05KbVA4OFdaTkxMallfbFFaTDYybUYwQ1JsZEphR3JlMGYybUxZb05sZ0FrN1ZBdVhYenFxSF82TlVpM0NUS3U5c3FLUm5JTzVObW9naUNBWXBQRlV4LWZRTGpqZkFvaFBRaG12MXhIN1RrdWlLZlpyazd3OTdDMFo5MDJqTUpjbzVpMGhicHk3NEx2TE5kOG9vdWoxcE90eDQ0OVFKZ0drXzRWaUxkeVdjUTB2RkdTQkM4Q3Z4SHhJUFhLOThkT1N1MVgydHMxUjFma0pEREc3V1FTUGJKQVJyaDN4OUl0VFd1VlZrbS1RVVNOTXRBa2pCZlZ6YUxuN25JaEgxYUtmNnhZYXdkZDZkV3dFTUJheThuQVFva0hRNk5XWXI5MWlnRkk1dHltUDRTNFNhM2FzY2lVbTJ3eHdrcENiMDlTZEZJak1hWXFHZ0l1OEducW81Z2xZQVBUOGk2NzNaOTdGTWU4OXFHVG9Ed2VRcVp5WkJVTU9XS3A1RFotbHVaejQ1UHZoYzBQeHBfUXVYdHJMcVBGMjhOcE10SklETExlaU56dlUxMEdhenRQSXZaQll4ZGcxekNyVXcybkxUaThLdFZ6ZmtFeEVxUzN4cTRVQUNtTTZCN2NDXzJZZENrT202bGktRnlXRGN5Z2NHMnNtcjRjN25TM0tqZ0M5QzZ4TWU3NzZ3?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-19 20:42",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
      "office": ""
     }
    ]
