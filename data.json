@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20 12:18",
+ "updatedAt": "2026-12-20 16:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -580,6 +580,44 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2026-12-20 16:18",
+   "resultCount": 138,
+   "newCount": 3,
+   "summary": "農田水利署正向 2 則；農田水利署負面 1 則",
+   "findings": [
+    {
+     "title": "本署補助申請指南",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDMmExX0liSmZWcUdQLWE2Q0dFb2lhUHRoc0JObVY5OXkyWXVXcWozNXNGSTM0TzBpMTBBM0NmdHhxaENTQzhPTF91NzVwNzduTWctMy12YjJkQU1aNm5zZGN3?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-20 12:20",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：補助",
+     "office": ""
+    },
+    {
+     "title": "選舉期間吵得沸沸揚揚的「烏山頭水庫光電板爭議」，終於有了新的進展。\n\n台南市長當選人陳亭妃於12月11日偕同環保局長許仁澤召開記者會，宣布12月25日就職後，將立即成立「烏山頭水庫水質安全專家諮詢會議平台」。\n\n畢竟，烏山頭水庫攸關大台南民眾的日常飲水與農業灌溉，水質安全這件事，確實沒有妥協的空間。\n\n陳亭妃提出四大原則：\n\n▪️專家獨立\n▪️科學實證\n▪️全面公開\n▪️公眾參與\n\n未來將邀集水質、環境工程、生態及公共衛生等領域的專家學者，結合環保團體、公民組織及相關機關，並委託具有公信力的第三方專業機構進行檢驗。\n\n過去政府與民間團體對於水質安全的認定存在不同看法，這次希望透過建立一致的檢測方式，讓各方能在相同的科學基礎上討論。\n\n至於大家最關心的光電板去留問題，陳亭妃也表示，若監測結果出現疑慮，將要求主管機關農業部農田水利署要求業者停止運作，若問題仍無法解決，也不排除進一步要求終止契約。\n\n市府將尊重專家判斷，不預設調查結果，也不干預專業，未來更將設立資訊公開專區，讓會議議程、水質檢測數據及調查報告都能公開查閱，並透過直播及公民參與機制，讓市民共同監督。\n\n除此之外，陳亭妃也承諾強化環保、檢調與警方的聯合查緝機制，針對非法傾倒廢棄物、破壞國土、污染水源等重大違法案件加強查辦，並公開案件處理及追蹤進度。\n\n我認為，無論你支持或反對水庫設置光電板，有一件事應該是大家共同的底線，就是飲用水的安全。\n\n過去政府公布的水質檢測結果符合標準，但部分民眾仍有疑慮，這也反映出除了水質安全之外，政府還必須面對民眾的信任問題。\n\n第三方機構由誰選定、檢測哪些項目、多久檢測一次，以及發現異常後如何處理，這些細節才是接下來值得我們持續關注的地方。\n\n成立監督平台只是第一步，後續能否落實承諾，才是重點。\n\n如果未來真的能做到獨立檢驗、數據公開、全民監督，你會因此對烏山頭水庫的光電板放下疑慮嗎？",
+     "url": "https://news.google.com/rss/articles/CBMi0wdBVV95cUxNVllTaWFKX00wNUc5V0J6R3U1bU5abEcyVUl4V3ZfV1VIM2FLYmM5bjJJSGVBWDhQZ3k1ZVoyVXZ3ajlCeUM5TU1HUGJZdmp0ZlY0ZzdVcTdqTWt6TEg4MVRZdkZNOFBxWnJIVlItMVFVLVJvWXhMdnVST1lxT0llVzRmNW9SakpGMElRODNPODRpYVRzNmV1VHQ3cVlPNXRMVUFpZm05d2xQaXdpS2E3YlBGcjRkNWdoY0dnb2JYRDdHa2hVblJJN0NpM19ubm0wcXMwcHF6a3dYb19yTVhnLTdVcFhaZkpCaFhGbF9qem1mZ01CZkVuY2tTSXNTbzdPRDBFY0pqbWdWSFVPRFNUMVh6VWNuU1lGcm4zc0xNZzhTVGVKSFRhdEJTbWxUV0QxVzlna2JsSnFLaU9IRmMzdEF4NTh4M3NPNGNUQjRja2wtZjhSTV9NTHVsaXh5SFFKbVBMcldPMmhLeEdoTENPQnB4QWJ3MUppNTFfM0J0YVplMU5RVTVNUkFjSG5felk5bXI0VnFOTTl5T0JqWGVuX2pYZGFHdU80cFRIMVh1UWpIazIwbll1WkRsWTh1UW1leC1DT3YzMXZ0b0Q4VUYwSVI3enNFVENuNGRleEtWWW5TbWh6al9NclZrSzBBUEJweHZqQk5Wd2k5R0lGbFBPOUFVTkFnLXNIbENtdkhHYktfdVp2RUhZcWdMaW1wWURqNGN0dHA2MjhFTHVpUlVXbGNtTEFZQWdmUW43WXZlWDJxdnJkRGJ3SWhwVFJWc3AwdzNUeUduUjR0WDExNWUzdzY4S25IckVnOXZQcDNLWTVlcmZzeGtQN1haU0swVmlJSU9aWWZwLUxmYVJCQWN5UkV6ajFYTktVV1J5dmozT0RxLWQ0S2p0a2V2RnFZRzhqVTJtMUpydVdTY1lKNnd5N3lQQzRRaE1BRF9iM0x0Q0piY3NOeWpXdTVYX2hkY1lheU1Tal8yZFJRTTJOV20xLWZnYkY2TG56YkRuV3p4Z2M4Qm1hcVZFQVpTeUFvQ0o1ZlNlVmVjcmJ0MVk1TXozcmRsRnFUTmV5MElaZ01TTERYcU1ta281U2IxbEUwbHpkWEpfaXVVTHdSYXdKSWRnUFFwVEpUaDYtSUhqYnVacjhQNG51SHJHekNnbjJwVE8xdmxTaXlNRHlSNGVNc0tlSURFa0dGZ1hxeGVYY2pqWE1lblNnUW9BaS1GUU10N0o2d0Z3S3FBTkNrYzFMaUFvS09WTVI5QzJQWU1HUzRld0pqdkxveEduNHZad25hN1d4bGhV?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-20 11:00",
+     "category": "農田水利署",
+     "sentiment": "負面",
+     "reason": "標題含負面關鍵詞：爭議、調查、違法",
+     "office": ""
+    },
+    {
+     "title": "「永續蘭陽‧共創產業新局」宜蘭縣政府府12月19日舉辦招商說明會\n\n       #宜蘭縣政府 為協助既有產業穩定發展並促進產業土地活化，偕同 #宜蘭科學園區、#臺灣港務股份有限公司、#農業部農田水利署、#財團法人台灣經濟研究院、 #經濟部產業競爭力輔導團 等單位，於今（19）日邀請國內外企業廠商，於礁溪中 天溫泉飯店舉辦「#永續蘭陽‧#共創產業新局」宜蘭縣產業招商說明會，以「宜蘭 產業發展新契機—投資環境與產業聚落」為題，廣宣宜蘭產業環境、投資優勢及 相關扶持政策，誠邀潛在廠商投資宜蘭。 \n\n縣府表示，宜蘭縣內計有 18 處工業區或產業用地，縣府可協助為企業提供 進駐媒合或產業諮詢。其中，宜蘭科學園區聚焦科技智慧產業發展，蘇澳港觀光 遊憩商業區具觀光休憩及商業服務發展潛力，一結工業區周邊已具備成熟的觀光 工廠聚落，各工業區及產業園區憑藉差異化定位承接多元產業需求。透過這類分 層分類的產業空間規劃，既能協助企業尋求合適的投資場域，更能推動產業聚落 發展，進一步強化宜蘭的投資吸引力。\n\n 縣府工商旅遊處表示，一結工業區占地約 17 公頃，縣府已於 110 年完成區 內道路、排水、照明等公共設施，約可提供 13.3 公頃的產業用地，未來適合觀 光、資通訊、電子元件、生物科技等高附加價值產業發展進駐。縣府亦積極推動 七大產業發展:觀光、六級產業、高齡友善、運動、文化創意、智慧科技及綠能等，期透過地方特色產業加值、跨域合作及科技創新，拓展宜蘭產業多元化。 為推動縣內的創新發展風氣，宜蘭縣政府一直積極鼓勵工商投資和技術合作。縣政府實施多項措施，包括辦理地方型 SBIR 以鼓勵小型企業進行創新研發，提供相應的補助。此外，對於符合條件的廠商，更可依據本府獎勵投資實施要點，申請補助房屋稅及地價稅。\n\n縣府也為強化宜蘭縣企業韌性與競爭力，說明會更邀請台灣經濟研究院、 經濟部產業競爭力輔導團來到宜蘭進行說明，讓在地企業了解政府投資資源、產 業輔導措施及創新育成服務等具體內容與申請方向，透過資金挹注、技術研發、 數位轉型及創新育成等資源，提升企業營運效率與競爭力，並促進產業創新與永 續經營，共創宜蘭產業發展新局",
+     "url": "https://news.google.com/rss/articles/CBMi6AdBVV95cUxOZV9ZdjZpUnM4SHhMWDFsZnBZTzFaQnN2cER0Yl9OcVRFQnN6V3BDb0ljZnZodWNFRnlSOVdJcFhEZURFdU4zS3JvSlhEVzd3T3lUQ3J5WDZmTFMxUTg5WUZscDdCUWFZYUpxZzBKdEhibk1oVW8tSTRXWndwc010a1JjcV80eDdqV1licnRSdFBUSnpSMTEyWk8xLVNiUzI1MUZWM3R3TDBodjk4WmlEUmZEOGlzNWJFUHRIb0dSN3NJUHo5UTNvYi1HRk5mSnMyV2k2ZzZpcXdxbTRkT0l4OW9ZZDcxLWhPMjhkQjQ1bjVTcFBDRkdUc0J0aFpObEh5alpFN0NPX3d0MWJSM205aEttSFV5TmNjQUl0QTQxQW1qbk5HYmJSTXdpZHpfQkVBQmlXYzhZbkpLNFdFcG13aVN1cFBpTFctR0ZGcmtqMnlIemhRQi01T1ZyYXBxbGE3bHNVcHdaNHUwQ2p1ZjBuNUQ0dklQTUVMdFc1WjJaMjc4WVJjYk1LeC0zQVhsYkVGcFpFMy1TLXRIVlhaTV9YVVlqSThqWkFDR0xBWFZaa251eFdaZHhjUG9WeEYwU011aTFBbjdpX1dXRE5TaWZsa2lOR0N2T3owMlZPQm9kb216YTVDbVZIckRWU0FORFRNYkJPY3ptUTZUN2ZIN3loaERwc01aSVNwX0R3Tkh1bWpEUWxaVllIeGdCVldET1lhejRkQnNKbUxvQTQwTzdxTXlYbVBycHRmckktd25Nbm84VUxhSk5MQlJ5cDI5SVdGWDJUNXBTaHF0cktrLXJrZVllLW16S2YzZDVxQWlac1lKeWtTMlNfWmNrX3BUakEyeXBXbkNIdi1zcndIUUstbmtlMEt4Tk9BYTJqMzlBTHlxSTdXNnlyNl80aDhnX092dGdUeWVLaWEtSWVYakIwT3VubnVQb2RKM05kYXRyQk5DajJaa3ZCT3B4WDVPc0JmdEtkS0RYU08zOTV2dVhGU1Z3OWZBUWRUZHA3cnJ2eTZRTlBld1BQRTJZMVZOM2xNeU9TTHV6TVlaUjY4MFQ3bjlOdENZTUt5NnRUNHJPYzBxWWs5bklTeVJJT3JCQ3hhelhYcTJWZWxoUUdkc3Q3cmdENkNNNk11Q2N5SUEwcTNLTkhwUTdqelZPdjYtYVVMNEZLM0FDVzB4Y0lEeUJBV0hQY1hqZ3J2d1ptMGFYeU13Q2lVaVI1V2R2YlhLajA0ZE5XV1lDQXVNNmpiUng1bVlYdGJjTGZnSDZ0T2xwTVZKekZtOE5KRVRHZlRQWHJEa1hYNS1TQmdqS201MC0tSWdsdVVVMVpf?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-19 22:21",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：補助、提升、創新",
+     "office": ""
+    }
+   ]
   }
  ]
 }
