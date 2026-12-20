@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20 22:32",
+ "updatedAt": "2026-12-21 07:17",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -634,6 +634,24 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": ""
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-21 07:17",
+   "resultCount": 124,
+   "newCount": 1,
+   "summary": "其他管理處正向 1 則",
+   "findings": [
+    {
+     "title": "🌺 道誼相聚賀宮慶・感恩蒞臨添光彩\n\n無極天圓玉旨宮二十一週年宮慶暨天童師尊聖誕萬壽，感恩各友宮、各位長官貴賓及好友們撥冗蒞臨，共賀聖壽、同享平安福宴，讓這場相聚更加熱鬧圓滿🙏\n\n一份祝福、一份情誼，感謝大家遠道而來，對玉旨宮的支持與關懷，我們銘記於心\n\n誠摯感謝蒞臨友宮：\n\n新北鶯歌天下第一紫元玉天宮紫天九凰母源聖道院\n台中代天五王府\n無極仁心朝天宮\n彰化彰邑福靈堂\n彰化和美龍華慈惠堂\n南投乾元法脈聖賢太子宮\n南投埔里受連宮賢德堂\n雲林虎尾無極天龍鳳宮\n嘉義三寶門保安府\n嘉義水上慈賢宮\n台南順天佛母觀雲宮\n高雄無極德原宮\n高雄無極仁濟宮\n高雄內門順賢宮\n高雄仁武考賢社暘善堂\n高雄橋頭明修善堂\n高雄玄聖壇\n高雄玉旨紫弦宮\n高雄瑤天慈惠堂\n高雄無極慈元玅鳳宮紫瑤金殿\n高雄大寮普惠宮\n高雄玉京玄都龍鳳殿玉院\n高雄大寮玄龍宮\n高雄溫主堂\n高雄靜竹禪寺\n高雄營後忠義殿\n高雄一炁皇元玉鳳宮\n屏東潮州無極九瑤慈惠聖道院\n屏東無極華寶慈惠堂\n屏東萬丹天地人武德會\n屏東無極天宮桃源殿\n屏東瑤池靈修院龍善寺\n屏東東港東隆福安宮凌霄寶殿\n花蓮玉里鳳源慈惠堂\n\n🙏🏼並感謝各位長官貴賓蒞臨指導：\n屏東縣議員  吳慈慧\n屏東縣議員  陳哲蕙\n農業部農田水利署北基管理處　黃信茗處長\n屏東縣愛心慈善會　劉永芳理事長、馮秀麗總幹事\n\n㊗️願各友宮香火鼎盛、道務昌隆，諸位貴賓與善信大德身體健康、闔家平安\n\n㊗️願彼此常相往來，道誼長存🙏🏼我們明年見\n\n《名單如有錯誤疏漏，敬請不吝私信告知》\n\n#丙午年開天天童聖誕萬壽\n#建宮弘教二十一週年宮慶\n#感恩蒞臨\n#道誼長存\n#無極天圓玉旨宮",
+     "url": "https://news.google.com/rss/articles/CBMinghBVV95cUxNeVZUc1QwaktZQ2l1dHFuVnFRbnNsbWE1cmhIWXNwdFh4X3hfN3Nub3VNaEhhTGlrQWNZSUo4NUJwa2o3SURzMnRMMkgxbVVyV3FjcVpNMFZ3bUZCaUdJSmxKdDVNdEtXYmdNY1BScDlNejMwQ1VHaVkyYkRicUhrZVNHQy1ISTFSeE0wc3pkcE12NXptb3JSMmtrZVRQSEMydThWeTZzSm1leUt2S1JGWFN6Q2puUE1DUXJqU3BjTkJRX1JuZE9mUzloaDJrbnZDM1NxLURyRzJ4b0wzSFZyZzZWRFRxOVp0QWZkRFhib1JIbkxBTTNLcFdNZ29XWVpaZW4zQ1k3Z3BDU1JmdlVzX2lsNVVFUjFBUGtqaDJNd1NJN0tpQUZ5STAweld2dFJ2cXFBT3ZKRkJ5empmSmxYQnVzVzR0LWV1eldvQVhMWldlV0x2SFUwYTVZMmgwTENQYTE3MU1LUXR4VU9SR1RYYXgtZTgzQmM5N1NZdXdxYVV4clNlTVM2ZHcwc19WRzNwbHhmMGJaNnNGWlZaTXl1cDNiOVdWOVF1WUxxNmN3Zm4tSXBhOWtVUVYzQW9TY1hMajFWUnlkZzlva1IxY1ROa2czdVo0d0p5UGVJRmhQZ0VKQnl1a0FFN3pNSndJb2JxbkNuN3pNUUJVdHV5cDBudUl5cmRZRVNlQm1SZ0ctMU5UdVBtWTlTTTBLQUhsV1BvcHFIMXFPZXZSZGxpbnF0aWJ4aTNHOHRVN21wbXozVnBNQlgxdFFqWU5nTU9WSnZJZnI4OW1UQVE1aG9JbnhFcGx2ZmhKT1NjTFA5VC1CaTM4Vmt4eWN5REVNSzJYeWhCN05hdU5jR3lmU21US3RsU1RBX2w3YnNOSjVfMnhjSlBSdlRIcEN4SmNkTGhCOW9JVXNTUzFyZ0czZTR1NWtYT21nYWdoSHVvcVZNR0o1TVZIQUZwa3JWczlxRDUxOTB5OS1WZnk0U1AwalIzZ2dxVERvekdKY29tLXNOcFQzQVppNDh5U1RWdUM3Ykg0U2RZYWd2YXh0cVN2MHF4R29SN0syekF5dGtrM1o0WDhUalU4UWx0QnVPQTZESGE1SDhibU5iNGtlSGNxVXpqUy10LWdHUTdjejdFN3g4TDM2NHB0NGJrakxMa1NjcndJYkpHTW5YOEM3cHEyMmx3VWFXeW52Mkx3SGZnZWRmdjg0Wlk3WDVkbWVYMEZudkR5STFSRS1FSERJR2NqdTd0V0JnQXFhS0hWckdRUWlfRnR4czVPb2NySE9UV3o4cHpyYnBLZlVDSTMyTkE1NWZqdEpvMnV1R05JbGJlOXJPMU5TZ2paWm5rb0pGLWdoc1BDSGJLbGl3X3J0UXd1a3V4T01CNV82cjNGaGhQR01DbXN3?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-20 20:09",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：感謝",
+     "office": "北基管理處"
     }
    ]
   }
