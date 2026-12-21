@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21 07:17",
+ "updatedAt": "2026-12-21 10:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -652,6 +652,24 @@
      "sentiment": "正向",
      "reason": "標題含正向關鍵詞：感謝",
      "office": "北基管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-21 10:18",
+   "resultCount": 99,
+   "newCount": 1,
+   "summary": "農田水利署正向 1 則",
+   "findings": [
+    {
+     "title": "🚩一年的結尾，新的開始。\n\n明年想要好好拚戰地政考試，現在開始不嫌晚。\n#地政全系列滿額現折，最高可減2200！\n\n#基哥說就是要趁景氣不好的時候念書，等景氣好的時候哪有時間念書，賺錢都來不及了～\n\n👉看優惠：https://5138.info/WVmBl\n---\n#地政基哥，一堆前輩可問，加群👉 https://5138.info/5ewu6\n---\n#首宇數位 #陳翰基老師 #蘇楷鈞老師 #不動產估價師 #地政士 #不動產經紀人  #公職地政 #國營地政 #農田水利署地政",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5na0dFeElOWEpDZjNmdmZWTExMWWx3Q243OGRTZjQ0T3ExaGNnaWMwa1k4eDNsTDV2U05RSkRYOHY1SEFTU0tvS3EwbG0waVB1RXMyMUJlb1hUTi1tS2lPdkNqaG1CSlkwNkNXNlBiXy0yR29LcjVKaUZTQUI?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-20 21:56",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
     }
    ]
   }
