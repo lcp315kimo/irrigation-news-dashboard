@@ -61,7 +61,7 @@ def fetch(query):
                       "publishedAt": published.strftime("%Y-%m-%d %H:%M"), "_dt": published})
     return items
 
-EXCLUDE = ["招標公告","採購公告","決標公告","免費代辦","商家","徵才","甄選公告"]
+EXCLUDE = ["招標公告","採購公告","決標公告","免費代辦","商家","徵才","甄選公告","雜湊值驗證"]
 
 def classify(item):
     if any(k in item["title"] for k in EXCLUDE):
@@ -112,8 +112,20 @@ def main():
         data = json.loads(DATA.read_text(encoding="utf-8"))
     else:
         data = {"updatedAt": "", "schedule": "每天 07:00、12:00、16:00 整理過去 24 小時新聞（公開頁 07:17、12:17、16:17 更新），僅保留 30 日內新聞", "checks": []}
+    def norm(t):
+        return re.sub(r"[\s\W_]+", "", t, flags=re.UNICODE)[:60]
+    # 清理已存在的重複紀錄（同正規化標題保留最早一筆），並排除非新聞頁
+    seen_titles = set()
+    for chk in data["checks"]:
+        kept = []
+        for f in chk["findings"]:
+            k = norm(f["title"])
+            if k in seen_titles or any(x in f["title"] for x in EXCLUDE):
+                continue
+            seen_titles.add(k); kept.append(f)
+        chk["findings"] = kept
     known = {f["url"] for chk in data["checks"] for f in chk["findings"]}
-    new = [f for f in found if f["url"] not in known]
+    new = [f for f in found if f["url"] not in known and norm(f["title"]) not in seen_titles]
     counts = {}
     for f in new:
         counts[(f["category"], f["sentiment"])] = counts.get((f["category"], f["sentiment"]), 0) + 1
