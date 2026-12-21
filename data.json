@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21 16:18",
+ "updatedAt": "2026-12-22 01:55",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -590,6 +590,24 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": ""
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-22 01:55",
+   "resultCount": 121,
+   "newCount": 1,
+   "summary": "其他管理處正向 1 則",
+   "findings": [
+    {
+     "title": "公告嘉南管理處「曾文－烏山頭水庫灌區116年第一期稻作及白河水庫白水溪灌區供灌期程」",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBraG90Z1BJSWhEMHNwamFKWnVxWHV6aHp4RjY3OGVnRkMxYnMtdmxoRlMzMnVfQVBQNzlhUHVZbUFUNVNVZ1A5VmpYeW16NXVnaGxtT2NqVFUzUFpfS2lEZm5vQ1V1OWZzaTNz?oc=5",
+     "source": "嘉南管理處",
+     "publishedAt": "2026-12-21 06:41",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "嘉南管理處"
     }
    ]
   }
