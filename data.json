@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22 01:55",
+ "updatedAt": "2026-12-22 07:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -608,6 +608,24 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": "嘉南管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-22 07:18",
+   "resultCount": 134,
+   "newCount": 1,
+   "summary": "其他管理處正向 1 則",
+   "findings": [
+    {
+     "title": "115年12月29日招標說明-【採購案號】TY115A051【採購名稱】中油沙崙輸油庫周圍水路及導水路疏浚維護工作",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UVUJmLUNfZkRNdU9INnBNdWhUdmRxcE93MXp2dkV5Tjl1NkVIR0N0bXVkZ1I2SkV2RkhveUZMN2VKaFdFT1BGTjhNTGtlZnE0QjZqZkVMS0NWMmhRRmlQNTJmelhpUC1XNms0?oc=5",
+     "source": "桃園管理處",
+     "publishedAt": "2026-12-22 02:38",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "桃園管理處"
     }
    ]
   }
