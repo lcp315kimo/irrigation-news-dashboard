@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22 11:57",
+ "updatedAt": "2026-12-22 12:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -644,6 +644,34 @@
      "sentiment": "負面",
      "reason": "標題含負面關鍵詞：淹水",
      "office": ""
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-22 12:18",
+   "resultCount": 120,
+   "newCount": 2,
+   "summary": "其他管理處正向 2 則",
+   "findings": [
+    {
+     "title": "機關名稱預算別工作計畫/ 業務計畫補(捐)助對象直轄市或縣(市)別計畫名稱核准日期核定$",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jY3puZ29YZFM4ZHowcG9qNm9xd2JSQnVqOVRYX2REelIwakprLVYxQ0VXOHBLX1VlR2JteWM4YWlaX2FXR3JocUR6UFVYR0xTTzFZMUtYZWIzcEp4SWVpWWNKVEd4cGoxSGlLYTFDUWk?oc=5",
+     "source": "嘉南管理處",
+     "publishedAt": "2026-12-22 06:27",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "嘉南管理處"
+    },
+    {
+     "title": "以公平公開方式辦理之補助資訊公告範例",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWQXZRdnNzNWlhN0hGM0g4MGdnZUwtX3JRT3ZVMm1DLU9FQm1oRzdCY2Uyb2UtSTBmbjN3dnVTMVFQb250T01yMkJJQ3JjYi1jcnFCTEExalh4Wkd2cXpVTkFwRnQxUVU?oc=5",
+     "source": "嘉南管理處",
+     "publishedAt": "2026-12-22 05:32",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：補助",
+     "office": "嘉南管理處"
     }
    ]
   }
