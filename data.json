@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22 23:52",
+ "updatedAt": "2026-12-23 07:17",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -717,6 +717,24 @@
      "category": "農田水利署",
      "sentiment": "負面",
      "reason": "標題含負面關鍵詞：爭議、淹水",
+     "office": ""
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-23 07:17",
+   "resultCount": 175,
+   "newCount": 1,
+   "summary": "農田水利署正向 1 則",
+   "findings": [
+    {
+     "title": "🏠 霧峰區<農試所段>大面寛💕好水路農地\n\n✨ 物件特色\n霧峰區<農試所段>大面寛💕好水路農地 稻作與香米產業成熟 霧峰西側是烏溪沖積平原，平原農地多種植水稻。霧峰區農會也有益全香米契作經驗，對有意投入稻作的買方，可作為了解在地生產與銷售管道的起點。 台3線銜接國道3號 農業試驗所位於中正路（台3線），官方指引顯示，從國道3號霧峰交流道到農試所約2.7公里。若物件也能順暢接上台3線，往霧峰市區、草屯或上國道都方便，對載運農資和農產品有實際價值。 區域有灌溉系統 霧峰有農田水利署工作站，轄區主要作物為水稻。\n\n✅ 物件資料\n📍 地點：台中市霧峰區農試所段\n💰 總價：3500\n📐 單價：3.52\n🏘️ 使用地類別:農牧用地\n土地坪數：993.54\n\n永慶不動產七期市政加盟店\n經紀人:魏英吉\n電話:0970218228\n(111)中市經紀字第02032號",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nVEhmc2g5MUxlUDVKS3BESWhUS0RiVkh2a0k4bHBlN2YzVWFQYnNwbnEzb1FHZzNCT3E1OEtLRmZpcjlOeDU1bkt0MUtmZjAxWjZhMUQ4UW16RWd5SHF1UEdtVV81VkQtYldKMUNySk05WHZidU1KRkMtTQ?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-22 20:39",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：交流",
      "office": ""
     }
    ]
