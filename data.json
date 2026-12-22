@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22 12:18",
+ "updatedAt": "2026-12-22 16:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -672,6 +672,34 @@
      "sentiment": "正向",
      "reason": "標題含正向關鍵詞：補助",
      "office": "嘉南管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-22 16:18",
+   "resultCount": 72,
+   "newCount": 2,
+   "summary": "台中管理處正向 2 則",
+   "findings": [
+    {
+     "title": "公告本署臺中管理處虎眼一圳116年1期作實施輪灌日程。",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wM21jWG9MQW1xaEVVYU02NEVsRjNvckY4eHJQWEd6Nm9acGFQQkhZWWFHZG5HOHVwTjJBeThQQXB5cmdjRGcxMEg0NVBmb2IzZnhhS05LOFlPRDVuTThKcTZrNDNfMDlzbWNN?oc=5",
+     "source": "臺中管理處",
+     "publishedAt": "2026-12-22 02:18",
+     "category": "台中管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    },
+    {
+     "title": "公告本署臺中管理處虎眼二圳116年1期作輪灌日程。",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rTXlBeTVBR0dLUVR1TDUtX2U4My0tSkJQeERnSU0xVTQzZlNIYUtVS2g2Zkxvc1pfRk51TWNCdElxZXJRZHhaQWozckVNNlRmNDRmSTFCR1FTQ2U1TFBPSDhjemJBLWJSamlZ?oc=5",
+     "source": "臺中管理處",
+     "publishedAt": "2026-12-22 00:00",
+     "category": "台中管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
     }
    ]
   }
