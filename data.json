@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22 16:18",
+ "updatedAt": "2026-12-22 23:52",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -699,6 +699,24 @@
      "category": "台中管理處",
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-22 23:52",
+   "resultCount": 144,
+   "newCount": 1,
+   "summary": "農田水利署負面 1 則",
+   "findings": [
+    {
+     "title": "📍 12/22（二）會勘日常｜中壢區福仁宮旁水利溝排洪不順\n\n針對仁美里福仁宮旁水利溝排洪不順問題，市議員吳嘉和服務團隊、市議員當選人吳睿霖及仁美里里長洪文吉，偕同農田水利署、水務局及中壢區公所，前往榮民南路350巷50號（福仁宮）旁進行現場會勘。\n\n🔍 會勘重點及後續辦理方向\n\n🔵 釐清各排水支流的流向及匯流位置，作為後續研議排水改善方案的依據。\n\n🔵 請水務局儘速完成爭議水路清查，釐清管理權責，以利後續交由權責單位接管及維護。\n\n排水問題攸關居民生活品質及居家安全，服務團隊將持續追蹤辦理進度，督促相關單位積極改善，降低豪雨期間積淹水風險。\n\n#吳嘉和議員 #市議員當選人吳睿霖\n#會勘日常 #中壢區 #仁美里\n#排水改善 #持續追蹤 #接力服務",
+     "url": "https://news.google.com/rss/articles/CBMi-AdBVV95cUxQY29DWmxzUGNZMGlYZ083aE1uNkV4YUlsdVY4R1RMVnZMUnpPR3cxaFE2RGN4V25nWHJMRGxuSWo2MmJnLVU4b0JoZENiOUV5Y09zTDdwcEdEeER1UVlwdUh3eWtpdEUtNDJubk9EbHZWd0Mwd2U0cUZ6Z25oM2hKNkRYUXo3SWpxa3lhTmo1aGRWQ2JmeDl6bEdPeFFnREtrUW0weTdXalRJY202N0g2NF85MlVTaS13dl9Sb1VBcGM1cFRYcjZhLWZ6ZHNXODFsa1QyYmVYLV9KeXRMc1ZlQi1ra0pZWTFFam8xUmQwS3FzVURRWHVIUWtranBnakJkbmNaa2hzQmtFcVJvbzRKV0wtTEhwVmNJY2YybDNuUTVGeWY1R0d2cnhQT1pBUFZYc2NDNkVrVlZEUjI2bFVCeno3a19KalVyYkEwNW43dy1ORU5GTkt4UWJTZXI2a1EyS1FxeUNROWRnRlU3bnJTeXptOFBjX3FqODFiMVAyUkJ4aDgxSDdkSWdLeGlHYlNNT0xSLTdsUDJsNHVDdDlPWHlBSTMtYUFhdVlraFRPTGZhSGx6Nno3UDUtNmZyWUN5ZUlYQUpwMlg0QWFTdzV4WldadGRYTndaUjBuRXAtU1Z1Qi1GNFFUVEtrQ3RWWGVlZVZNM3RLNWhiSkRuSXBzSTJaVGh1dkY1RWc5Um04Nml3MlpBcWN4SVlKNjF4N2E1blkwVEFFM1hwdnBuWXJZQTBqdUI2dEVwZmY0YzBVaEJiNFRfZDdXTS1ka3B6WkhoS3QxTFQ5SFNwWDcyRVh6NWlidE0xLUdoTGU1REU0VUhHbkhsWGNzYlVybFFjUGdKSzlEakFhZ2hMZHdfTEsxM3czdFozZXowNUdubi1xSnRxanRQUDVjU3lGUGo0ZEt3cUE0TTZiNlhhMUo0VXZxZDEzY3NEREJlaVFreWtBWkpBOWxMOHdBZGhmRFYtVjRDVEgtZ2NCeXcyWHBZblFZbWE2cU1wU185Q0FlMnRXRm0yZ3ltMnpqYUR5ZjllMldfOVhKNHp5TW9jTmpJaVN3V0lIbHpkTjUtMXpFTDZ4SWRNSmpVNkhwZExGSHlCLVNYZFVKNEFQU0JhZWh2T2hrcWxBQ0JRdUhsaVBIZzRJRmk3TVdDTEkzQzJXa0cyckxzcmtIdzFoQ3dxdDJjUmdNREs1UnplbHRfLUlPWGw5dTZ2UVdWNnAwRGFtcVpUODhtRFpGV1N4bGlWZWJOVkJhSXQxOFJkLUpLVEw3N3BmYmF2MVlrRmppY20waDRTQ0xGb2V1QUZZUUNQR2J2ZVByOHg4dUlRUXo1eGt1TlF0Y3FZbkROZTBUVw?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-22 12:01",
+     "category": "農田水利署",
+     "sentiment": "負面",
+     "reason": "標題含負面關鍵詞：爭議、淹水",
      "office": ""
     }
    ]
