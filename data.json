@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22 07:18",
+ "updatedAt": "2026-12-22 11:57",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -626,6 +626,24 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": "桃園管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-22 11:57",
+   "resultCount": 114,
+   "newCount": 1,
+   "summary": "農田水利署負面 1 則",
+   "findings": [
+    {
+     "title": "邀集農水署、松腳里文慶里長、居民一同會勘關廟大潭埤水門和排水設施，這裡是台灣第一個水利灌溉系統，比八田與一的嘉南大圳還要早，地權也很複雜，牽涉到375佃農、學產地、農田水利等單位，水門和水圳已經無法運作很久，導致大雨來的時候，周邊社區因溢出淹水。\n\n案經定宇協調各單位並取得地主同意，爭取預算也到位，即將開始施工，明年四月完工。",
+     "url": "https://news.google.com/rss/articles/CBMijghBVV95cUxOTFVqdDZ5cUxkQnFBSjNqTmtraFc5YUNKSWJTakp6MkRMbnhNVkluNVVoMmFxenM3N2FGYjFFU1VZRVdOWUxyZ0t6LUlsU0xqVGhlX1ZsZXN6SDlyeHZvb29EVzBXNnJyRFAyUmg4Q1Rsa25RTGFTcUZyZUhtR09jSV9rRmhHblcxeHJBQUYtS0V0S2htd09fWlhrMG5rbnFqaE53WVNKU0pOa0RCSUNRWGVoWi1sOFRlc0wwTmxELTBPR3JaTzlqamdtUENLdkhWSjdmRV9DRDBCX05jakU4TFp4SWRfY29LTTBTSG80YkhUc2VKY1ItZ2k4RnJqcnJWQ193SEF0NFBfZlRxR0M4eEJManNUVlp2elBOMmd4WmNNMDZzQzBuYVpkNDM5WURJWWpTbWdocXRPQTM2Q2dUT0dfaDQxSTV0UV96Ynd4cEcwMXdPcW1xSW05VFIzNktlTnNQOHBoRl91ZGRNYjdYTEdWb0hLX0NGSm1lTU1MamxPdjk2Z1FyVWJmV2Y1NGJRUE9kbzBqWDFxRVh2c1JSaVJIUUQwN21KUGh3ZEszSDdEQWNRN0JFdHlEcktGRUwtYWEzcGdLQ3ViU2pnU0xNdTRLc29waTY4R2I3akVQdW5pLUtVYUROQXpqVFJtTVV2a3g2NjBoZXF6X0tMRi1wWktMTkJObTBUQU5UTF8wd2RpamkyTnB2UFYyRXRWYktfSnpfSVVTWF9wdXpSLVlFZ2FLbjFYYkU0c2M0T3lVaFhDaTdqQmtfYUVHQWUxTWhJLUpSUFplRndiN0Z3STBJdTh0WlBMY2dyX2R1WHZKT2RyUnNDN0txVGJsOXZGcTY3MEdwOWk3Q252Vmh3REpYeW56bDlxVjg4eUJWUmJabk93SzBUbERkQ0Jja3VnUjEwbzc1WlJPYjhpOVI4Tm1QMG1rTDZtckdDX1JDVHBCODNyVTlITHRHUXU4UUV5eWgwOW53Ym81X2ZJQ0Z5cmRSUFRLUGlFdG1oN3J4V01rTTBGcG11Rk93YnRqYXc3Mkx6VzlhWkVmQ3k4QWFKN0t1NWpaZGdQRDMyVXF0QXFZVGtnQ3FlRHBZZWQ3djEwX3B0RlVTY2I1TVJvRWhEWGlTdHlMWUctWmVwaW80eHItd2d4czRoTlZLOUxlSGRoeDcydUFsQ2pKYWZZV2RXblBUSW1oUmt0T2VhYVM1b1BNclZnQ25iY0NSdzZTQXNaSXdmdjRGRWxIb2RvTVRBdmRXWjNmbklTbUQwa0pxRXFsNU9xeW9mMU45N3VqY1BVM29LMVpld3l2Sk0wSGI2SjhySlFabWlkNXo2NjRRNzVrN2xOd21LV083aU13T19OWU1VZHBEQTluSExmRzRMY0E?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-22 11:10",
+     "category": "農田水利署",
+     "sentiment": "負面",
+     "reason": "標題含負面關鍵詞：淹水",
+     "office": ""
     }
    ]
   }
