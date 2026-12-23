@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23 16:18",
+ "updatedAt": "2026-12-23 23:47",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -809,6 +809,24 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": "嘉南管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-23 23:47",
+   "resultCount": 100,
+   "newCount": 1,
+   "summary": "其他管理處正向 1 則",
+   "findings": [
+    {
+     "title": "公告石門管理處繞嶺支渠38號蓄水池用水使用案(第一次公開招標)",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90ZjZySmNrZWZ0ZjdTNjViVWlBTjhHUDJWZDZsOXVlWUdnQlhaYTdZaUZXUTB1VlVtOXVuYlRWRzRIM0NKeW1qN1NzWE1GR3F3SFZxTHlMcWNrTnpYdEI5aHhWem9xNFZTWXU5R2ZPQUMwYVU?oc=5",
+     "source": "石門管理處",
+     "publishedAt": "2026-12-23 02:00",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "石門管理處"
     }
    ]
   }
