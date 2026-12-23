@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23 12:18",
+ "updatedAt": "2026-12-23 16:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -773,6 +773,44 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2026-12-23 16:18",
+   "resultCount": 77,
+   "newCount": 3,
+   "summary": "其他管理處正向 2 則；農田水利署正向 1 則",
+   "findings": [
+    {
+     "title": "公告石門管理處繞嶺支渠33號蓄水池用水使用案(第一次公開招標)",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84eEpyNjZUVkRTRlUxeXN6LXhBNmI5NzBHWHNHLTFiRDdyN3F2a1NCOG1kQkZBczZOSjltVmQzZmQybEpiNnJ0Xy10d2FQRzJndXp0RDZ6R1F3Y2U2cmMteWdpRVJkSGVoVklHMTRuTXZLWUE?oc=5",
+     "source": "石門管理處",
+     "publishedAt": "2026-12-23 15:00",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "石門管理處"
+    },
+    {
+     "title": "民眾反應：仁武區赤南巷大排這幾天臭味濃重並雜草叢生·為防滋生蚊蟲影響環境·服務處已聯絡農田水利處近日將安排整治清除（已經整治清除完畢）🙏",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VMGtURi1ERGhOTFVUckhkeFVRQkl0NGRwMDJrYVliZ0wycHB0QUtkNHNVQXZ6VDZ2SS1QMkdMWG9uMzlTYXpwOWlMeWozeTJrdGw4d0owblJPYk5HSWw1YjllekpqUHlqMk1nUlNkZnJMTWN5RXFZdU5sdw?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-23 12:06",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    },
+    {
+     "title": "公告嘉南管理處河川引水灌區116年度一期作水稻灌溉各灌區供灌期程",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UTXQ0RzE2Q2FuM3E2UGVBdXRVbl9XYi1ONUNMRUNqV284bXVxZlhscTFpaGtSOHdZb1RlZFpFZHF5VjB4dlJFbV9FZ1oxdElYNXc3eVdvN25tRUE3NjlQTjE1Z2w1aGRSV1Jn?oc=5",
+     "source": "嘉南管理處",
+     "publishedAt": "2026-12-23 01:55",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "嘉南管理處"
+    }
+   ]
   }
  ]
 }
