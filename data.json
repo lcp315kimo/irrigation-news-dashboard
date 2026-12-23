@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23 07:17",
+ "updatedAt": "2026-12-23 11:23",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -736,6 +736,34 @@
      "sentiment": "正向",
      "reason": "標題含正向關鍵詞：交流",
      "office": ""
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-23 11:23",
+   "resultCount": 199,
+   "newCount": 2,
+   "summary": "其他管理處正向 1 則；農田水利署正向 1 則",
+   "findings": [
+    {
+     "title": "115年「古圳、農田水利及食農教育國民小學教案設計競賽」得獎教案名單出爐！",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zeENSNWc0b0NTZWM2ZDBCbVh2YWNOTW9pcjc2UHZNcURSNU1MWk9ES2ZMQWZQc1JxbE1Yam1feVY5VlZsSmgtbXZ2c1RYMnd0QlhlaHFUb21wNVJkdXlWR0U1OFhVUlB5eEpFTzJMekk?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-23 01:54",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：教育",
+     "office": ""
+    },
+    {
+     "title": "喀仔汴二分線等改善工程",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4ybTlCQ2x1SW9XUUJlSTM4aW54WkN0bjkySGdGZ1l0RnFlVTJWS215Y3hXWHpUYlFMb0F6WklBTXN6NW5KSl94c0hwNnRWbk9ZUG1EelNYREpjY0w1NFBjV0ttNG16RTRPNTVr?oc=5",
+     "source": "彰化管理處",
+     "publishedAt": "2026-12-23 00:54",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：改善",
+     "office": "彰化管理處"
     }
    ]
   }
