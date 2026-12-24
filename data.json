@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24 12:18",
+ "updatedAt": "2026-12-24 16:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -890,6 +890,44 @@
      "sentiment": "正向",
      "reason": "標題含正向關鍵詞：教育",
      "office": ""
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-24 16:18",
+   "resultCount": 156,
+   "newCount": 3,
+   "summary": "其他管理處正向 1 則；農田水利署正向 2 則",
+   "findings": [
+    {
+     "title": "法官大人、民雄新港已經被抓到沒有縣議員可以補了 ... QQ\n\n繼昨天蔡易餘活力團隊成員、新港民雄區縣議員當選人 陳慶桐 因涉賄選遭收押禁見後，今天同樣是民雄新港選區與農會及農田水利體系關係密切的無黨籍縣議員當選人何秀英也被檢方聲押。\n\n這一區應選出 8 名縣議員，但是被抓走兩個。\n\n如果這兩個當選人都被判有罪，失去資格。那麼落選頭 陳文忠可以順利遞補，完成四連任。但是、但是、但是 ...\n\n陳文忠 之後的 廖昱婧 僅得一千多票、票數不夠遞補門檻。報告法官大人，這兩個如果都有罪，民雄、新港的縣議員候選人會不夠補呀!\n\n-\n因為民雄人口增加，從原本的7席變8席議員，結果被抓到可能不夠遞補。",
+     "url": "https://news.google.com/rss/articles/CBMi7AdBVV95cUxQUnlYc2haOWZqT1JxS3hnY2FkYkZpQmNha1pRSzBac2p5cGc0bmhzOTBPNGgzQzZxaGRZRTlCS3FaaGJ1azZocGx2QlhXdkRzT19jWTI4bEF5aXlHVWViYmVmLWh3cUhSSVk4Sm1BT2t2Y0hvS3BqcTNnLXpzTGJLRnY3cHBPOTVhR3ctdUpuQUhfb2R3OW9menRvdlc2cTlKQVZKdW9ySUZ3WTZ4Q3c2UGp3cFF2MHd0dFhGRW1tZnZ2bE9rcVlDOVc5S0lDcDR0N1d1YmVoUXVhVkktS0NpWjBsUHNqZmRtSlVydjQzU2dvWl85RHpEQ3I5TXZNeW1rOXRBcm03ZFJCbTYtWkFjM1NPbGZIUnBFSGhLbjdHc2tjUHFnZlg5WDFWNmR6dUlzMVBLLVFUV3F2d0NtZGhUNU43Y2kxanBqTEcyMThCWlA0dE1OMjN3WWlhRXpLREo4dWlyc0stdjBuUmRURExpMDUzWFdQS0d4LXNaaXk1M1YxVFh5WWdpRG4yYXo0ZnBzdVEwSWZsZHRieFJuU1pKTUNsTW9ROUNmeGdpTkUtMDBKbkxEa3M2dXVRTG1zYkZyc19BbzF4WGRwb2dmTVM2NC0yVUZPN3I0ZUphX3hHX2xITXZkWE56aHZUWXg0akM0Ylp3aXRmbGlQYmFaWUtleTh0MU5SSEZ0UDRFalJoWktuVktJb3pRN1BTNFlYTktjcmJRZm9iVWVYT1BDUU5uYzJKeW5EREFRMjRXZjhMQy05ZzZ1TWJLOWdLbW1RY0lndXJxYXpURl9ITzBCRWIzMkVKejRTSFV2ZTRMRlM1dUk2WTNYN19JbV9XbHo3d2JNMnk4N1FhbDdPT0o1d3lCdjdHV3UtZjJGTlNoSEtOOS1NT3hmcVpKVG9kV2NDcDJ2VnZTbWtzajBsWVJDY29LcUpzLXRjOUl4eTl6bWR3b3JKUENpejVGZERoMERxa2lPdnZUZE1xcU1laUpyR1FQNHEybjVsYmViVmtOSE5meVZhUFBrYjRrblpTTHJDd2gyWGR2YUxUaTFXNGNxUVphR2JhM250Yk90c3RBSGZmZk81RkNsLXI0Y3RlWjJqTk50R2stNThfUnJGQmpHaDRHMm9EaFZzLWpyX211Mk9vYW1rRDZxREZ6bmpVaTRfVEFzX0hvODFUUEt6TzN6aVNubUE1a3JNd3ZsWFptOVREeksycU4xdW45cGp6Q3h3VGQxN21oclJJaXRRcmxQZTJaNGltVFZQYWJUOXBVa0FZMFJwdEpDM1RZN3lhVE5fYk5tbWYzSWF1azBOcjlKZ3Y2TjdiejNteE5UNWhVSQ?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-24 13:32",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    },
+    {
+     "title": "農田水利署臺東管理職務代理人員(留職停薪部分)甄試結果",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6elF4bndrMlRzZEFhcjd3Z0lkdU5QMmt3d05GaVNpSFoxYWJRTlBKZDgteDJtbXJBa2dQWjlKMGE1dkgxRXJfR19NMlI2UVVWX1k0OGdjVjVLa0U0bWdlS2hCTWtqdG1aVUEzb242eEI3UQ?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-24 07:52",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    },
+    {
+     "title": "農田水利署臺東管理處職務代理人員甄試結果",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDMTFBY09nb2Z4bzdKeHRqYVR1WHR2dlRLR0RORFZGNllaTXk1VG9uZUotVVNndmdqWkJSSXRQNTYyRk5fRkNUTGFhNGwyZm5NSXEtV3BGaE4yWU9Qd3lKLUxieHNkTzlraWh1dUZaYjV6Zw?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-24 07:52",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "臺東管理處"
     }
    ]
   }
