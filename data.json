@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24 07:18",
+ "updatedAt": "2026-12-24 11:26",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -836,6 +836,24 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2026-12-24 11:26",
+   "resultCount": 144,
+   "newCount": 1,
+   "summary": "其他管理處正向 1 則",
+   "findings": [
+    {
+     "title": "農業部農田水利署石門管理處臨時人員錄取名單:吳o文 , 蘇o雅",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zck1ueW1wS3NHODBOcnY4UTdkcXFrYlNvM2hYdlpma2VMTm42VDJhc0RpYWxIanJzUEdrRmVjTlBJd0xIdmtURW12NHU1TWZaNmU0clRYTERVN1ZNZkJNLWVyZDQ4LWp3WXd6NDI4Ul84QQ?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-24 01:27",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "石門管理處"
+    }
+   ]
   }
  ]
 }
