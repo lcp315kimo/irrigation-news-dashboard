@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24 11:26",
+ "updatedAt": "2026-12-24 12:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -852,6 +852,44 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": "石門管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-24 12:18",
+   "resultCount": 162,
+   "newCount": 3,
+   "summary": "其他管理處正向 1 則；農田水利署正向 2 則",
+   "findings": [
+    {
+     "title": "公告桃園管理處「115年度第3批農田水利事業作業基金非事業房地予包租業者依法定用途(含社會住宅)規定轉租使用 公開標租案(TY115HLM03)」第3次公告，共1標，請踴躍參加投標。",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FUWQxaEhxOUhDdlE0ZUU5LTZ0cFFfOHdLRWsxZEVHRmgtQUJoaGJvYl9pNG1nNmZzVWY3S19BV0RfU0pHM1c0a1M0UEh4SDdlQV9lTXFYM1NPUDJMWnBTb040Tjk2YnR0eWJR?oc=5",
+     "source": "桃園管理處",
+     "publishedAt": "2026-12-24 01:16",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "桃園管理處"
+    },
+    {
+     "title": "農田水利署電子報",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUDdDNGJlc3BHSTVPX2hadFNnZjJPVFRMX3VfcFJyWFYwbUtHZE9iUzBLTTVGMHBPSHFNMVJOT2tLaG90M2JnUXh0SHVsN2czRjl6X2htS25xRWlFei1JMl9XTnMtUjhob0VsMWJBRGRCQ0VVR2J6dm1iRUFwRUVvSy1RenZPRFpKMlZRRXlmWTJJNGRtcExaQkNtci1icXdMOTJaZXFkRWc?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-23 19:39",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    },
+    {
+     "title": "115 年古圳、農田水利及食農教育國民小學教案設計競賽教案封面",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MVHJfQTJkS1czTG91VlQ1WGtYZ0VzLVMyaW9PN1ppT0tYZENXaHpQNVBSV3RQX1BvMkxqd21NT0h0aXVPTWRYVVRfSVRjSldXTHJOX1l1OXgxQVFOWkFZbGg4UDA2SjE0bXB3SGx0dGh2NzBp?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-23 15:54",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：教育",
+     "office": ""
     }
    ]
   }
