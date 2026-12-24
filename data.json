@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24 23:42",
+ "updatedAt": "2026-12-25 07:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -937,6 +937,24 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2026-12-25 07:18",
+   "resultCount": 156,
+   "newCount": 1,
+   "summary": "其他管理處正向 1 則",
+   "findings": [
+    {
+     "title": "農業部農田水利署高雄管理處職缺公告",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JWHhQOVpvalFsRktqUGxxemppVjBZaVdXWURCLW1Ua2hMcEtjNVV1Z3RvT0VXV1ZyZzluZEJ4WFpqV3c2dS1ZQUwzY2lBS0NwX1F5U1R1UUhsOHhSUGRXak5GbW1JbV9UUVJhbzFOdHJ5a0tl?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-24 08:52",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "高雄管理處"
+    }
+   ]
   }
  ]
 }
