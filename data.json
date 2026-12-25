@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25 12:18",
+ "updatedAt": "2026-12-25 16:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -980,6 +980,24 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2026-12-25 16:18",
+   "resultCount": 119,
+   "newCount": 1,
+   "summary": "農田水利署負面 1 則",
+   "findings": [
+    {
+     "title": "🎓 雲嘉南的大學生看過來！在地備考，優惠也要拿好拿滿！\n\n還在煩惱畢業後的職涯方向嗎？\n\n想考公職、國營，趁在學期間提早準備，為未來多一份選擇！💪\n\n🐯 藏鏡虎小編報好康！\n\n📣 12/31 前，憑學生證報名全套正規課程\n\n🎁 即享專屬折扣碼，現折 2,000 元！\n\n📍 雲嘉南聯合團報適用學校：\n\n🔹 雲林縣｜雲林科技大學、虎尾科技大學\n\n🔸 嘉義縣市｜嘉義大學、中正大學、南華大學、吳鳳科技大學\n\n🟢 台南市｜成功大學、臺南大學、臺南藝術大學、南臺科技大學、崑山科技大學、嘉南藥理大學、長榮大學等\n\n趁學生身分還在，提早布局未來！\n\n在地備考、提早準備，讓畢業後的選擇更多元！\n\n📩 歡迎私訊虎尾志光，了解報名優惠！\n\n📍 虎尾志光數位學院\n\n☎️ 05-6337155\n\n☎️ LINE一對一諮詢：https://reurl.cc/lyn84Q\n\n📍 雲林縣虎尾鎮林森路一段488-1號（麥當勞斜對面）\n\n#虎尾志光 #藏鏡虎小編 #在地學子聯合團報 #學生專屬優惠 #公職考試 #國營事業 #雲嘉南大學 #虎尾科技大學 #高普考 #地方特考 #一般警察 #公務人員考試 #郵局 #司法特考 #調查局特考 #農田水利署 #公股銀行 #關務特考 #移民特考 #身心特考 #退除役特考",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wcGgwRWZtVnlYYXMtemV3VXFqOHZRc0Y1RC1IR2NoX1pfUm9nSU5ReWtpQ1JDdjVpa3RFYlFydmRkclJGWjR6eFpJanhxWnphaEhFam56SFhEVDhoWXljd3JObTNnN0VwWmVCdFRFVGY2YnZqR2xUOUgydw?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-25 12:07",
+     "category": "農田水利署",
+     "sentiment": "負面",
+     "reason": "標題含負面關鍵詞：調查",
+     "office": ""
+    }
+   ]
   }
  ]
 }
