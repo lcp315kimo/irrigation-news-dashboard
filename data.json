@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25 23:43",
+ "updatedAt": "2026-12-26 07:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1002,6 +1002,13 @@
   {
    "checkedAt": "2026-12-25 23:43",
    "resultCount": 108,
+   "newCount": 0,
+   "summary": "本次無新增新聞",
+   "findings": []
+  },
+  {
+   "checkedAt": "2026-12-26 07:18",
+   "resultCount": 131,
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
