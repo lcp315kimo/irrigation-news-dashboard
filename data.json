@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25 07:18",
+ "updatedAt": "2026-12-25 11:12",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -953,6 +953,24 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": "高雄管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-25 11:12",
+   "resultCount": 160,
+   "newCount": 1,
+   "summary": "農田水利署負面 1 則",
+   "findings": [
+    {
+     "title": "【瓦厝街旁曹公圳排水惡臭，改善進度通告】\n\n前段時間，有鄉親向我們反映，瓦厝街旁的曹公圳排水散發惡臭嚴重影響生活品質。\n\n接獲陳情後，我們已立即通報水利局、環保局及農田水利署，釐清管理權責，並儘速處理污染問題。\n\n目前農田水利署已安排相關處置作業：\n\n🔸 12/21｜已於現場張貼公告。\n🔸 12/27｜將封閉不明排水管線，並安排採水單位進行水質採樣。\n🔸 12/29｜預計恢復通水，透過水流沖刷改善惡臭問題。\n\n每天忍受惡臭真的很不好受，也要拜託附近的鄉親再忍耐幾天。\n\n後續我們也會持續追蹤管線封閉、水質檢測及通水後的改善情形，除了消除惡臭，更要釐清污染來源，避免問題再次發生！\n\n#曹公圳 #環境品質\n#黃飛鳳一心為你服務",
+     "url": "https://news.google.com/rss/articles/CBMinwhBVV95cUxPUGhfRXp2d2xUUE0zd0FSVU5EaFlEbTBLY2htNDI5d0Y5VWhaVVJsRXQydHl0Smd2cmlWWkxBVVhwcTJZQklNMm1XcndPd1FxVWRVZTlFLXdPa3ZoaUF6bzZoT2RoUGJTeThuSmF1RVlYei1mcVV4MlotWTZQbURPZFJsVkc1Z3lzZzVBZEphZThFYXBndGNURVZzNFhRRFBhZERDR1dNMWNpcGZla1BwOGJVNjg1NFluS2NOc1JtbjEyRlVjY3p4bVgzbmZCa0p2SzZWbWtIYWxVSFVVak5zMmNtMWU3SzdrZ3hBUzVjQnh1U0pGVzBmZy11bklqZXhQN3MyeTExSDJuaE5faV9QZy1qU3d6ZlJROUZ6cEFncGlIVDItdmJ0MVJhWkwwaDdIakRucHZsZi1Uc1RfbGdiZUlKSm9kVHVsQ19Ic1lneURNZ0M5VFBiQkxCUGNIeGI5NXJ1dTljYlBsdlBWUmRwZVV3bVpreHpkc2pCNm1uT2h1aE81dzZBNTB3SElXQU9UVW9HVHJqLUpSbW9nMEtpTWlDQTd1LTlGb1p6QzFTc08yWE52NGJHWDJLY2JRTU1IQ0oyVHM5ZlFBYU5QSkZ2ZlNCVFRUNHhId25vZzR3TllkTkRBLWJnTVRrV2VrZjVOcDJobEU2ZXpOYUw3TnFkTmxtSW1HYWF4eFMwdGEtbUxucGNXNVdRQlFxVm9FR0ctdEVQZlVYaDNoRXRyN0tGc0ZYVzA0eFJ5NGtfajZfTnZaRDhibkNhRW9ibzY0RmUwZk5wWG5FYl92bUk2ZEk3WWozcXlNVFB4QjZxeTNkY05kQmhyaWRpSDFKTXB2NmlQSkNUc0kwNENOS08zMGMwRURYb1pYRG9vNmlsOE1fTkhxY3NHM0pCVGJadTlfYjlIRVNKaU1MdTJOb2NST2g5U3Jqc0lzRFk1VUtsbl9FV2VsaE96aVRtMC0zWU9EbVkxM3RGdFQ3dVlmaUhwNDJwa051dlQ1RGg5WHdJUy1nWVM4bFluV1dGbE1hMmlHYWJJVnF0cUJia0IwRGNkQVpMeWtKWll6aXdNSjZJNVhjbGhzVXkwRkczSDZ4YnE2dTdiUkNCTUMtb0hkOEtsRXZMNDZUWmlLR1NKRDFNT09JSGcxRW9MMTRpNVNZRjNSZjZSN0pzUElGOXF4SGZFQ20wc09vX2s5Vy1zMUpmRW04VmZJU0h2cjZMMVZUS1NTYTdsQjdOdGRld1hHUGYyekNjNHB3em4zZGdrbTFPUzBnMi1VdkxOeFlnZEdXUGN2a1djY0xkNkFJZUFZQlNpaVIzdXRLbWxhWUdsS2RvWTgtRTA3Ql8zQUF3M1dMYUNETFdVSGZCd3Q3RlBBTUFicFR2WEV6d3MxUEd3UEl3Uy1mcw?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-24 16:45",
+     "category": "農田水利署",
+     "sentiment": "負面",
+     "reason": "標題含負面關鍵詞：陳情、污染",
+     "office": ""
     }
    ]
   }
