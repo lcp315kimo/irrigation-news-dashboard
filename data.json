@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26 07:18",
+ "updatedAt": "2026-12-26 11:06",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1012,6 +1012,24 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2026-12-26 11:06",
+   "resultCount": 144,
+   "newCount": 1,
+   "summary": "農田水利署負面 1 則",
+   "findings": [
+    {
+     "title": "【雲林好，台灣更好—從建國縣長就任開始】\n\n​看到劉建國縣長深深鞠躬，向雲林鄉親致意的那一刻，我的內心充滿感動，眼淚差點奪眶而出。這是一步一腳印走出來的路，建國從市民代表、議員、立法委員到縣長，長年無休地付出，才走到今天的台上。\n\n在​就職演說中，建國提到有三位雲林鄉親給他的建議，剛好分別代表年輕人、壯年人與長者。建國將這些聲音都牢牢記在心裡，這正是以人民為主的施政初衷。\n\n​雲林農業年產值超過九百億元，是台灣最重要的農業大縣。過去建國在立法院，與我們並肩作戰，共同推動多項關鍵政策，像是完成「三保一金」（農保給付加倍、建立農民職業災害保險、農業保險與農民退休儲金）的農民福利制度、促成農業部成立、建置農產品冷鏈物流、完成農田水利會改制為公務機關，以及推動學校午餐採用在地食材。我們用這些實在的成果，回應了 38 年前 (1988 年) 雲林農業前輩北上參與520 農民運動、爭取權益的呼聲，將當年的訴求逐一化為現實。\n\n​今天建國縣長就任，要擔負起帶領雲林及雲林農業轉型的重任。2016 年小英總統的「新農業」翻轉了台灣的農業部門；現在，建國的「新雲林」將讓雲林農業加倍升級。誠摯呼籲所有雲林農業部門的夥伴，一起陪著建國向前走！\n\n［​後記］：今天和建國的阿母坐在一起。聽著台上的演說，她輕聲告訴我，覺得建國講太多了，怕耽誤到大家的時間。我笑著安慰她：「不要擔心，建國是在向雲林鄉親認真報告他接下來要做什麼事。」總是替人著想、謙卑又體貼，這就是台灣婦女最動人的特質。",
+     "url": "https://news.google.com/rss/articles/CBMipghBVV95cUxQZlllX3dhZkEwanFqSWQ3TzhkRG54eVRxVW53TW5SUWVmWU9PWXo2ZnE3aVRvajhFcVVKTGs4ZFJEOVB4RVViZmRVNjI0UkVCWWVtQmZEdGl5WHQzdkhVRHdVbkNsVGF6MktpdThxZzlyaVQtSVZqOElmbEEzRUVZc3VqdG1LdkhnWV91NldQbmhsc2NlbV9XbFhoNXBvd09jWjV1eU5aUWxxRWhDUGMtV21nZEpxT0QyQ1pQSTQwYTNaRzdRMGFERDRBZFlGaDJJRnp5ZE9IS2RRUlBmSGFkeEdHa09pMUVJUWthbVhEUW5uTVI1RUNPU3ZtVXlLMUNra2tPZl9TVV82VzRSMUkzeUtCcHA3TFBwa1JCaE5Oa0pJSTVKY1FhMk8zVW9oYk40MU1CbjR3MXhJaVNOby1iZ0VMeWFIemFJWXdZcWV2bGNVNGhVQmZWeERfMmxOaHZNVmhqNTlnckJuSl9WUWdFdzcwdk9Rd3dYNnhYbm40R01ScFJMSkFuRE1JckRvbnJTaF9PS01HQmRMallxdTZuMXFJZHVJSTNhN1VJRnQyVzhWUWFHOS1wUlBuUlo3RFF6aW9ObnY0bmtCNUlaMjhzcG9VdDVpQUZPNlJXS1ptdWVqRlJpZXQxY3ZmaHV1d09wM0FEaDIyT0FZZnpFU21yc3A4ZGV4UXZ0RDB4NXpBRXI2M2N6R2tHcEE5VUwyaFVuMzZGZl8xM2tFcWZfc29heU16V3F4dktHY2I3cnhma0FZb1VzWWZueThtMFdkQnZXOVFLYzVKNEVReWNIOGE5VUUtX0VXdkpJd0Q0TUNkbFNpcEx3M2pCeUYyaV9RMGhEdU82VWtSWlJNNUJNa28yY2xwV0hYUEZNeU9nNlJkWjZoQi1GRGJ0aFhCVXBmQXg0X0xxc29QbXE2ek9KSTNEdzNYdDQ0dlp6TTVuamtPZFc1ejZmN3pMM3BQY3o4TS1aQUZGOWFPRjZqTVZuRXN4NnZHek5uUER6UnlfYjNXM204QnlrSjFXWDlTT2JRVjVBMGlETVFEM2VkNmRtTjJZMWpUcjZLZmp6ZDRhRlliSWtYc0s5MEVVRWdBRnNESFZaSzhadV9jejFkMzJmdUJPTV9yT2ZJTk9qYUE1cUxyci1NWVVad2VzT0ZtQ1RqeVpyYkNqVTl6Wm00ajFZTTdhRDR3czBzM0FBUExnVDRMWGE0OUZ5a1FpWS0tMTAwNS00TVhuaW5vT09JX0o0Z0NueTNvRWhfdkVES3dBbTRmdGtXUmRRTm03WGE0VzI0Y1RjZnlBZUVaNVlOT1plUDQwS2pyZmNfY0VLQ0VfODhOOTM0b1dtUjZPY203SXBhQWVOWWluVUp4amI5QjZKeGVuWU9WUnlpTWE4N2ZHUjlEcUJTdks5U2c?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-26 07:55",
+     "category": "農田水利署",
+     "sentiment": "負面",
+     "reason": "標題含負面關鍵詞：災害",
+     "office": ""
+    }
+   ]
   }
  ]
 }
