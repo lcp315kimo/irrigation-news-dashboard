@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27 16:18",
+ "updatedAt": "2026-12-27 23:20",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1079,6 +1079,44 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2026-12-27 23:20",
+   "resultCount": 63,
+   "newCount": 3,
+   "summary": "其他管理處正向 1 則；農田水利署正向 1 則；農田水利署負面 1 則",
+   "findings": [
+    {
+     "title": "成功爭取鹿谷竹豐村庄口圳改善工程904萬\n12/28即將開工\n\n鹿谷鄉竹豐村庄口圳幹線，因山坡地崩塌造成水圳斷裂，失去灌溉供水功能，加上強降雨造成邊坡嚴重侵蝕，影響農民耕作及農地安全。\n\n游顥成功爭取904萬元改善工程經費，並於12/24由游顥服務團隊及農田水利署雲林管理處召開施工說明會，向鄉親說明工程內容及施工期程。\n\n📌 四大工程改善重點\n1）修復約50公尺水圳幹線，恢復灌溉供水。\n2）新設50.5公尺護岸，強化邊坡安全。\n3）施作永久性鋼軌樁及固床工，提升結構穩定性。\n4）施作掛網植生，減少邊坡沖刷及土壤流失。\n\n📅 預定開工：2026年12月28日\n📅 預計完工：2027年5月26日\n🚧 預計工期：150日曆天",
+     "url": "https://news.google.com/rss/articles/CBMizwdBVV95cUxPd2w5LXkwOGpfY0QtcjctV0xzZGtKQWd5ZjRGS29SVGl0dFlDeE9UUmZzOHpvTGlzd1R1NmtsVWhKVURQa3FRNGFNS3VJRHdGR1NXQzh5MWtpUzJTc3dMWkFKQnV1YkNUeE5vTk5SYWc3ME92NVp4amxidGlpa1BZSWttQ2E4d1Y1N0cxcXZUdGtxRzVUUkFQeGhBUGROSHduUmVyYnBUMHkyUHNEVEd2Mm5naHdRVm9SR21hZURjR180SHAzenZHUmMyRzB4V05Hc1drSlhwc2FrdzhmMlBfOEdPZjU3cGoxZlFqbWxITExRMW5TdFRGWDNXSGVtQ2xkYTMzanNZY3E1VkRzcG9jdFhjRVpGbVFVX2RERE5xNTZocjRXZ0pPRDRQUDJZUGRtaUctOTNyRzZMRmF0TEIzT2tFWjZzTVQ2b1pmX2xJd0UzQ0FhOEhXVWFHZHBXLWlJakZ4V0o2OGlJSDZmWVBBTmsxUHlPdG10QkFWY3VfU1kxZ3pJMGN3V0xoZmM1WlVLTks2T2E5SUY5aFZfem4zeHdVd3JnSEhBREFwbVF6RkpaWEcxckdFU3NFV0hPVzhwRi00YV9nYUxmSkdYMWFYY3F4ZGthQ1ZKV1pHc1ZDYzFobFZNQlRsVVRuZ3ZLa1RHMGhNWWdTQjNOcHZpMEVZVnNSRjloV3laN1BWa2dhTzk3NXAxcXhTV1BETXZKeWxKTEo2VzJYcHk2TjVwTEMySFVkRlVMbGhsSUJfaGtxSUpuamFfbE0wd1l4cy1PcmRxdWVGMEJOWUhwYy1NemdkdXRyNTZ1YWhSZFJJR3JDeGxXRU1hdVZyeTF6MU5PZDVVb2ZQQmZLT1h3aXk2anQyclpydVB2VENKNnBkWjFPT1FiV2ppWkF6SUhsS0tVSG94OFRteXFqS2RkZU5Ya1ZVR3pmRjVtT0ZEc3hlZG42dE00elJBNlVMYU5KaUdxbEFFYjN2M21YVjEwb3RWd2lBS1pfTGZLZEhqdFE1NUdxWk1QU2tYVWp0WVYwMnRwUjdBdUxzenllMjFmU3BVbkhIaDJxYy0tTk5Ea3hpeFA0MF9Pd2Zuc2lKU3BaNUJqZ0w1bF9DR1d0RjN5amI1a05xbDNwOHFDakNZMmE3SDNfWU1waE1uTW56VGRtT0lKZ0RCUTdlWlJybVpDaDNuc0dwN0VPSXhrVDNvZDFiTGR1YUhKOWZ3UzdTTFo2TnpWbDNCTnlzdndsYXdDalNRaklETVMwQmFDcW9VVXFFOFNSTkFFMkhFOGpKRFZxNWxyWm8?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-27 18:58",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：完工、改善、提升",
+     "office": "雲林管理處"
+    },
+    {
+     "title": "陳吉仲前部長：【雲林好，台灣更好—從建國縣長就任開始】\n\n​看到劉建國縣長深深鞠躬，向雲林鄉親致意的那一刻，我的內心充滿感動，眼淚差點奪眶而出。這是一步一腳印走出來的路，建國從市民代表、議員、立法委員到縣長，長年無休地付出，才走到今天的台上。\n\n在​就職演說中，建國提到有三位雲林鄉親給他的建議，剛好分別代表年輕人、壯年人與長者。建國將這些聲音都牢牢記在心裡，這正是以人民為主的施政初衷。\n\n​雲林農業年產值超過九百億元，是台灣最重要的農業大縣。過去建國在立法院，與我們並肩作戰，共同推動多項關鍵政策，像是完成「三保一金」（農保給付加倍、建立農民職業災害保險、農業保險與農民退休儲金）的農民福利制度、促成農業部成立、建置農產品冷鏈物流、完成農田水利會改制為公務機關，以及推動學校午餐採用在地食材。我們用這些實在的成果，回應了 38 年前 (1988 年) 雲林農業前輩北上參與520 農民運動、爭取權益的呼聲，將當年的訴求逐一化為現實。\n\n​今天建國縣長就任，要擔負起帶領雲林及雲林農業轉型的重任。2016 年小英總統的「新農業」翻轉了台灣的農業部門；現在，建國的「新雲林」將讓雲林農業加倍升級。誠摯呼籲所有雲林農業部門的夥伴，一起陪著建國向前走！\n\n［​後記］：今天和建國的阿母坐在一起。聽著台上的演說，她輕聲告訴我，覺得建國講太多了，怕耽誤到大家的時間。我笑著安慰她：「不要擔心，建國是在向雲林鄉親認真報告他接下來要做什麼事。」總是替人著想、謙卑又體貼，這就是台灣婦女最動人的特質。",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ISGkyU0RZMGlEZXRnY0tDX2RpeWRsaEc1NG5OVVFuODlURnhzaFgtTG0zTkZuQUxJNUxMbElaN2RRb0tVRlBVZ2EwTEdNY1g0R3RUX28xaklRQkFEX2ctV2NsWFBOejU1TS1JOGYybFZmSXFwa1NwVlE2cw?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-27 16:01",
+     "category": "農田水利署",
+     "sentiment": "負面",
+     "reason": "標題含負面關鍵詞：災害",
+     "office": ""
+    },
+    {
+     "title": "🚩地政士/高普考「專攻班」新開售。\n\n✅從現在看到明年考前。\n\n✅全部科目都有。\n\n✅適合有基礎者再衝一把。\n\n✅費用便宜，最高減１萬。\n\n👉優惠詳情：https://5138.info/m9fcK\n\n---\n\n▶有問題問官方Line→ https://5138.info/d6Rxn\n\n---\n\n🔥歲末優惠全館適用，最高減2200：https://5138.info/WVmBl\n\n---\n\n#地政基哥，一堆前輩可問，加群👉 https://5138.info/5ewu6\n\n---\n\n#首宇數位 #陳翰基老師 #蘇楷鈞老師 #不動產估價師 #地政士 #不動產經紀人 #公職地政 #國營地政 #農田水利署地政",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hbEFsMURUNzZTX29IdllWUXZ6QkMzLXF2RFRBVkg1R2FhTUh0SXVqaExtNW1yWV8zb3lIZ0k4dFN1WFRiWFZMLWpjRkVrWnlWeHBpMHpJRkx4d0k5SlRtdWk5dUtGRjNQd2lIRkppVUdjaXA5MHBqRXA3d0s?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-27 09:52",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    }
+   ]
   }
  ]
 }
