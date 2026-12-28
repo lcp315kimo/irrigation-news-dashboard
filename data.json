@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28 16:19",
+ "updatedAt": "2026-12-29 02:59",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1156,6 +1156,64 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2026-12-29 02:59",
+   "resultCount": 126,
+   "newCount": 5,
+   "summary": "其他管理處正向 3 則；台中管理處正向 1 則；台中管理處負面 1 則",
+   "findings": [
+    {
+     "title": "📌📌天崩開局的路況如何改善，這是個好問題！？\n\n💮​啓邦暨服務團隊​接獲里長與地方鄉親陳情，指稱此處路段不僅道路狹小，加上周邊燈光昏暗、轉彎處的水利溝圳又未加蓋，每當汽機車會車時險象環生，甚至經常發生人車掉落水溝的交通事故，嚴重威脅居民的通行安全，建請協助改善。 \n\n💮今天（12/28）下午，啓邦暨服務團隊邀集臺中市政府建設局（海線工程隊、路燈管理科）、農業部農田水利署臺中管理處、大安區公所及龜殼里辦公處，一同前往大安區龜殼里龜殼路（新龜殼段711、731地號）現場會勘。 \n\n💮業經​會同相關單位現場查勘，啓邦暨服務團隊針對溝圳加蓋與照明不足等問題，請管養單位儘速研議改善方案，務必要讓該路段更明亮、更好走、更安全。 \n\n​#鄉親議員楊啓邦 #大安區 #龜殼里 #龜殼路 #用路安全 #現場會勘 #傾聽民意 #守護鄉親\n\n🔆訂閱加關注，追蹤啓邦粉專動態不迷路~\nhttps://www.facebook.com/share/p/1ChpxVSxSm/\n\n《幫邦對，幫邦我，邦幫您，啓邦暨服務團隊與您共同為我們的故鄉甲安埔持續努力。😊😊😊》",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YT3EzTmRHem03STVpVTlONnl1dTg2QTN1MEdYaks2X1c1VXc1d2FoU0xHQVhpUlNUc0o0ZFRyZnFOc2pNVTktZHM1cnF1aGNVQlY5Mnp2RWI0ckMtVkVCZEtJbFYtWWh2MmxoZVBMb3NKR2k4alZOdW5Tdnk?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-28 21:03",
+     "category": "台中管理處",
+     "sentiment": "負面",
+     "reason": "標題含負面關鍵詞：陳情",
+     "office": ""
+    },
+    {
+     "title": "守護鄉親用路安全，啓邦一刻也不敢鬆懈！\n\n​今天（12/28）下午，啓邦與服務團隊邀集臺中市政府建設局（海線工程隊、路燈管理科）、農業部農田水利署臺中管理處、大安區公所及龜殼里辦公處，一同前往大安區龜殼里龜殼路（新龜殼段711、731地號）現場會勘。  \n\n​接獲里長與地方鄉親陳情，這處路段不僅道路狹小，加上周邊燈光昏暗、轉彎處的水利溝圳又未加蓋，每當汽機車會車時險象環生，甚至經常發生人車掉落水溝的交通事故，嚴重威脅居民的通行安全。  \n\n​現場實際了解後，啓邦已請相關局處針對溝圳加蓋與照明不足等問題，儘速研議改善方案，務必要讓這裡的路更明亮、更好走、更安全。  \n\n​感謝所有到場協助的單位與關心地方的鄉親，啓邦會持續追蹤後續進度，把大家的安全放在第一位！\n\n​#鄉親議員楊啓邦 #大安區 #龜殼里 #龜殼路 #用路安全 #現場會勘 #傾聽民意 #守護鄉親",
+     "url": "https://news.google.com/rss/articles/CBMi-AdBVV95cUxNTVpxZW1HNDRhOVlLQkJJYVZEa0dyVElXRzh0cVppWWFrY3dJeVd2cEZkeTU1TVVJaW1RdVdoSUhLTXhGZXhuaE5yRk9aNTZjWWFxUlRjUnkwb0drZWhvS1NOMkNlQzNVVTdfcllWZ0xXNUZCYlVWSFA3M2tRX2JXTlhES0NTdURFekRvc2JrMlloUUE1Yi0wRmVyR2l5TG5SNWdpaVprTGVjTjlqYWRaZUZ0bWpKS0pad1oyQ3hqR20tU0pxMmNIU0wwYzJMSkZJRGtqbENLYlZRdXV4aFZCdk9CRENEdktBMHluWGpVbU1LQlpmTXhFOURIQ1VWM19qVmROejVnOWFiNUpjWUdnX0RneUI0cEItSFhlUUNoanpqZGZaVUYyVC1SUFBid1plTlJLMnRaaEVGSldaOGFvekZfVTd6QWh5REFvNXJGWVN2U3huSk9fTjh4bjY5djVHazFhLVNuRTltbXE2cDNROGpVMFlLMERoUUQ1dDZoZGItNGJCMFZnY2VGMlJaMUR6ZTBnRERPcXJfZkRnRmIwVFJ0NHdJaHhFMHBtektqS0N3ZzhEXzV6MTYyRl9WcDBWSVplRnFBNFhGcTROb0FpdGtYQ2hoZzNPcEthQ2lDMEJkZ3JsY1lYdWRhamVHSk9VOEYyVDhBWUVqbWtoQmpvLXRwb0tvVGJUUnFjci1KLXU5MXgtdFRMWC12U1JqWFVSeTVOUzk4aC00bnpPVXBoRl9nUGN4RWFZeXp3d3FmbkRVZFhwWjJhVURzZE1XeDJJUnZ2UUQzY3RfaXpfQThDVDIxdG40ZVg0MzdUZUtRRGVpcXlnbVlJa3JobEZyWk1mZHFwLUU5QlpKNjVxYlY5WUZPWXRfcGJjQllWX2ZDLURRYl9jODItQXRBOXlsQnJCUkYtbDNVdU9OUFpsaVIzUk5XMHdhdzBLNkhiZ2dSbXc3bV8zN2lGWndWTnJpODVNRldiUWZGck1YU3JuMmhzcllTV0NJRHE3ZEswZHAzREZhY195b01oalpkSnY1Zm9rc0xYak02OHIzbkNWdDJpdVE4SGxuUjNLZG0xYy1EY00yczFkSTl4UTVIU3N4eXZja2N0QjMzd29vLUZWMVR5LXBMU0oyM21TVjhQTHFBWkxNZk9BT0lCVGNvdERnRm9WeHh2WnBFT0gzUXNRNGNKenU5YmJ6R0hzdThuTkRMajU0VTZFR3cwM0hmX2tJczdoZ1h3dFBHSHlsamtpY3o4QzhpU2Y5ckVLQlg2RnMyZG1wNFRKeWh2MVB3UzI1b0dEbVRUbi0wZ0tQeFQyNFB3anlaMnk1elJyVGZzT2VDZVNJTzMyOS0yVA?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-28 15:18",
+     "category": "台中管理處",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：改善、感謝",
+     "office": ""
+    },
+    {
+     "title": "【向海致敬】本處攜手社子美學會辦理「社子排水水體清淨活動」圓滿成功",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DSWtneTdFZjlpMTlYdHhfcmtHR2lHejh5dmpJdWYxdHRQWjNCU0RKRVUwMmtjR2ZvTmt1RXpwb1NwdWJYVk01empaclBDLTdaZnJyRHotWThQbmFoNnoxY0pySmczOGtPcGc?oc=5",
+     "source": "瑠公管理處",
+     "publishedAt": "2026-12-28 11:29",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：活動",
+     "office": "瑠公管理處"
+    },
+    {
+     "title": "七星管理處「公告標租本處115年第三批農田水利非事業用不動產」",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUk9SUnhMZXE4UFNMNDZqeFgtX2E1YkRnMFRhMjIxQm8tSy1sTGRhTVpBaXNaLU5uYnU2WnJSRDRsTmJvT0tEUUdtZW8yRDdiSGR2eVkta2o0blY1U2ZYUVpPeDdNMVVNSnN3WlB3MUdIOWxzXzhINGR1YTVTWXpKLXVpelJiR0JCUUgwaDA1cDRtdURYMjJBcHBrRTV2NzMwMkM4?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-28 10:03",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "七星管理處"
+    },
+    {
+     "title": "農業部農田水利署桃園管理處臨時人員報名簡章",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sWUlCWFR3cUZVMUxVMW51TG94YVRQTmRKeTVVX3RaZkE5YllNN2ljamFrUjhCTlBCdlhnRjRvOGJTdGlUYWR2dUlzWG8ySXRpNTJYeUlMZUZoTlJXMl9Eb2o5cXlLQlY5Q0p6UGoxLU15aWp0?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-28 08:36",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "桃園管理處"
+    }
+   ]
   }
  ]
 }
