@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28 07:18",
+ "updatedAt": "2026-12-28 10:54",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1124,6 +1124,24 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2026-12-28 10:54",
+   "resultCount": 97,
+   "newCount": 1,
+   "summary": "農田水利署正向 1 則",
+   "findings": [
+    {
+     "title": "本處公開招聘臨時人員1名，詳閱附件招聘簡章。",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsLXJsZ2pjb1VNSzU3T0ZCdHU1b1ZOYWFZZDFLZDZTRDlTRWxxZTFnZ1JZbVFBZ0p0V253eEhHalphTFZtV2wxUGtHOUFnazd2TkZScTBOVDNscWV4S1N2YzVaLXc3Q0JxU0VBcmRRcG5wQQ?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-28 08:00",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    }
+   ]
   }
  ]
 }
