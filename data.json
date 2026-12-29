@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29 16:18",
+ "updatedAt": "2026-12-30 00:31",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1282,6 +1282,24 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": "嘉南管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-30 00:31",
+   "resultCount": 43,
+   "newCount": 1,
+   "summary": "其他管理處正向 1 則",
+   "findings": [
+    {
+     "title": "高雄農田水利創新中心新建工程榮獲行政院公共工程金質獎 農水署蔡昇甫署長嘉勉高雄管理處團隊",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iUjc4dS1oT3VKZDczdWpfVVUyRmhSbThHcWM1ZERXZlJZTnQ1NnpseWpocTV6M0luSmlvV3M5dTJWclBTdUowbUlYdEpBcFlqUGJoUzNMcmxjempSTjVXVGVCbS1ieVg2ZzlKWG02UVc?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2026-12-29 09:34",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：創新",
+     "office": "高雄管理處"
     }
    ]
   }
