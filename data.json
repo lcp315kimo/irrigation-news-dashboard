@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29 12:42",
+ "updatedAt": "2026-12-29 16:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1256,6 +1256,34 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2026-12-29 16:18",
+   "resultCount": 182,
+   "newCount": 2,
+   "summary": "其他管理處正向 2 則",
+   "findings": [
+    {
+     "title": "轉知農田水利署訊息農田水利署:彰化管理處116年第1期作濁水溪系統實施輪灌日程表",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYUxQWXB1MFF2OHdFck83WjE3UHZ1MTRnT0lBdVhXMHRRRVM5dURrbmQ2aTR5cThySENxNmNwSXo3VFdGeWZpWkFkZXllTWtwaXBFcUk1YVRZa0JHRzdlRFRQVXlnNy1Qek9fQU9GUDRWM3R0aHlJNXpwd0pBOXQ5Q2lTT3Mwdw?oc=5",
+     "source": "彰化縣政府全球資訊網",
+     "publishedAt": "2026-12-29 14:06",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "彰化管理處"
+    },
+    {
+     "title": "■移除八田與一銅像連附議都不敢讓我們附議！這個政府到底在心虛什麼？■\n\n現在這個政府已經是無恥到了極點！我在12月16日提出撤除烏山頭水庫八田與一銅像的提案，足足等了十二天，結果政府竟然以涉及〔特定個案提議，非屬政策或法規草案事項〕為由！\n引用〔公共政策網路參與實施要點〕第1點及第5點，直接拒絕讓我的提案進入附議程序！\n他媽的！這到底是什麼胡說八道爛理由？\n\n第1點明明就是鼓勵人民提出公共政策建言！\n第5點則規範行政院及其所屬機關的業務範圍！\n請問烏山頭水庫由農業部農田水利署嘉南管理處管理，難道〔農業部〕已經不歸〔行政院〕管了嗎？\n公共空間是否應該繼續紀念日本殖民政府官員，難道不涉及公共政策？\n\n最他媽可笑的是\n2025年7月1日，有人提案移除中正紀念堂內及周遭蔣介石銅像，隔天就通過檢核！他媽的！隔天就是隔天就直接開放覆議！\n蔣介石銅像就不是特定個案？\n八田與一銅像就是特定個案？\n我看這個政府就是怕！我可以接受附議人數不足，但是我無法接受政府連讓人民表達支持的機會都剝奪！\n這就是你們整天掛在嘴巴上的民主？台灣的民主已經嚴重倒退！\n\n雖然撤除八田與一銅像的行動必須暫時延後，但是我絕對不會善罷甘休！我會持續推動移除日據時代銅像跟碑文！\n\n另外\n熊哥這邊還有一份重要提案，希望各位朋友幫忙附議、分享，用實際行動讓政府聽見人民的聲音！\n■要求行政院撤回中正紀念堂轉型方案,停止政治性改造,維護 中華民國歷史文化資產■\n官方附議連結:\nhttps://join.gov.tw/idea/detail/0487ec27-1395-4782-a2f8-4cee85546def",
+     "url": "https://news.google.com/rss/articles/CBMi_gdBVV95cUxQMGVydFRhSDJHTmxfcjB2czFQQlVTMXJsNlZQQThOZ3l2TERWalAtMGR2SFhsdmR0c05WSThHOVNHeXZuT2xrS1Zxb1FPMWZLdVpYMUVDVjU0QVFDcWlaNGRFSDBUbkY1d2ZuWGMydGlrdGJQQVM3SmkzRThHVGFsRE5qZXZPc184MTVFeGkwVW1wQm5PQUtGdkI0OWpOQ1ZxQ0dwTzNBNEZIaUZXRExkUm1nS1hSU3hFTURnNjVpT2ZRc3F4LWM2eFN5MXFPLXhvMGhlcGlXeGQ2NGZiYjllVVBpSEVIUFloTEFnNGViNzFSVWlfRzlHV0J2UVFaZFlrdnRubVQzWDlqVkZHdWdycGRPVUFnRWMxa2lJWWhIcjUwbjd5RWJIdFBJRXlCcExaNnB5aFRQTWNTZmVLMHVZaXVuS2J5ZHl6ckxnQjZzaG1qX3FGeUpIVVR6S2NFcWxuVFBBLWNCT3lNOHN2aFVSLUJ1MFBKZFlMTW4xcEtoZDNkOWhLZnUtU19TN3RLY1FVbTN3R3BrdXpXMFNncVNZMVhFLVpsQ1AwT0RsYkNSeTVrcHE0d21YOTZvNjFMNXhCTFJpMndJTTAydkNjcUViT1VpN0xaRGdlWTR1NWhPdU8zVU52NEtscnM4UzlubXJkVjB4c2R0NHVfU2lReDFlU1BkYTRXbF9oVmoybTJkNzVUZWVyYktsY1hZRFlhaVAzNnRQZzJzTWhCeEdpRXZ6eVZsR0MzclJ2cmFwanYwX21ueHdSbks4Ukd4dVB3VU9MY3RDZThoVThiTkpFSi1DRTZKQzZCNjdsLWtFb1MzYkNTcXBnalpWeTNiUnNqVVp1b0diRnhWZ0lxMDVqNjctUHFkdVdhX1J1M2ZHZGtfU0JvUUJCSVZWY0NNNDNSRjBlMHMyeTU2dzFoSC1Ia3FPaTRqNlR0ZS1xYk9WWGdnN1lOUnpSaFBSdWlJdzF5S01KTldZMXg4eThLbi03NktQR2xKZ0NWYjdrZklnaXQ0YVAzQTBobEw4Sjc1em1VUTZaRjAta25SeWhmX0Q0QVlFUDNsa1ZXdENXdkNmdVhpMmVIcGN2SzBhSERjQkpxa3owRmJxcGc3azB2Z25hOVZjNUNJYVJFWW5PdU1jbUx2LURTOXdFOHZqMzRtQi0wOVJDYTVyeHNIbzk2MlZoUl9ZMDhaVWlZUmE3eElyeEtiNXI1ckZhWWpnb3NvOG9XRDRFd0p4eVcwc3Z2UHR0S04wTzQ1alYydGIwdFNLaFhFam5Eb3kxQWJoUVZZdkQ1MnotUTM4UWlJNG05SkZfaDRUZG1oVk1FX0l4RnFSWmFhVlllS21YRy0zVHNFa0NNdw?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-29 12:55",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "嘉南管理處"
+    }
+   ]
   }
  ]
 }
