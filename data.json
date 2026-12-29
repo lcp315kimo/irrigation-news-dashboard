@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30 00:31",
+ "updatedAt": "2026-12-30 07:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1300,6 +1300,34 @@
      "sentiment": "正向",
      "reason": "標題含正向關鍵詞：創新",
      "office": "高雄管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-30 07:18",
+   "resultCount": 172,
+   "newCount": 2,
+   "summary": "其他管理處正向 2 則",
+   "findings": [
+    {
+     "title": "農業部農田水利署瑠公管理處",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2b3pTT1U5XzFja1d5c0J0aEpuYmpaTmNvejZ1UHRyS0hrU0hxODBnUGkzSmRtMHdOSjl4bTJyOWVEd0dyYVc0S2lMWGpqa3hJZDdhTmtUUGZ2LTFoUC1jM2dxQXJTZkFZRFJRWTdqZ21vbnpEZ0E?oc=5",
+     "source": "瑠公管理處",
+     "publishedAt": "2026-12-29 13:10",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "瑠公管理處"
+    },
+    {
+     "title": "中央政府總決算北基農田水利事業作業基金附屬單位決算之分決算",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53czlRRmFPSlJod1R5OU14eVhGdktYV1h6OU5yQ2VBQ3phTnd2VEJHSmdhbkYtZ3Z1cXVJTm9XS3pCX3liTHZURUJQb0s1MGYzMGVDUHdxMHRfZzUzcnB6Q01oRTJ6cGNuaElodVZDUjM?oc=5",
+     "source": "北基管理處",
+     "publishedAt": "2026-12-29 07:23",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "北基管理處"
     }
    ]
   }
