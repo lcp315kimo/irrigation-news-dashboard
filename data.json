@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29 07:18",
+ "updatedAt": "2026-12-29 12:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1221,6 +1221,34 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2026-12-29 12:18",
+   "resultCount": 178,
+   "newCount": 2,
+   "summary": "其他管理處正向 2 則",
+   "findings": [
+    {
+     "title": "公告農業部農田水利署新竹管理處申請地下水農業用水水權展限及變更登記。(O0100051)",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSThZbExMSWtQQl9GMHFMclhWOHUzSDBpZWxzU3NqeTRwMF9jRWZpNDdQSUk0NVV1cXJJeEFsV3NLTnl5aXQwMVNUcjhlYS16WEIySDNXX2RjNzVaNHpQTHNieHFTVk9jOW5pT0lPdFg2c1RQdWszQjBWVmhuUU9yQkJLNDdEQ2d6YVJnbUZlU1B0WVViNWtESS1tY1lfWkl0bS1tUXFjczY2N2gxd1d6RF9jMk4?oc=5",
+     "source": "新竹市政府全球資訊網",
+     "publishedAt": "2026-12-29 11:40",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "新竹管理處"
+    },
+    {
+     "title": "公告農業部農田水利署新竹管理處申請地下水農業用水水權展限及變更登記。(O0990001)",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVXpCakhacXBoMm1zLTNSQkVKWUo0MTA5c2ZFN3doRmlVb1dKbXRIdXJMcWMzV2tfTVdUdE5PQTJyZVNaeW9GbGQxdE1vMkdhNDhERzAzZFpIbTlUOXVfdjdPaE1QNkJJRVYtWTBYQUMyb3hkcWxKMnEyUVhSUXZqZUhYTzd5TE1oVk1yNU5IMUpQcmlzOFJ6Z3g5S2pGVl94UF9GZUQ5SjVhNXlZMjFMZXQ2cVE?oc=5",
+     "source": "新竹市政府全球資訊網",
+     "publishedAt": "2026-12-29 10:41",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "新竹管理處"
+    }
+   ]
   }
  ]
 }
