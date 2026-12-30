@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30 12:18",
+ "updatedAt": "2026-12-30 16:19",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1355,6 +1355,24 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2026-12-30 16:19",
+   "resultCount": 159,
+   "newCount": 1,
+   "summary": "其他管理處正向 1 則",
+   "findings": [
+    {
+     "title": "公告：農業部農田水利署彰化管理處116年第1期作濁水溪系統實施輪灌公告及日程表",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLU5aQXhzUnlNNlZtTVlNSXVHcldpNlc2SlFTbnZUd1RNdnJxY21MclJJaEhDV01tbUJLX3NwcjRWNWxYU0dRX3pHWk8xWC1ZUU5GcUNTdTVuTWlkNDhpZUZwcW96a0xGS1BsSk9hWmNBNHNsdmJsR2lIQks4VkFwMFFxM1A3YXM?oc=5",
+     "source": "彰化縣政府全球資訊網",
+     "publishedAt": "2026-12-30 14:06",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "彰化管理處"
+    }
+   ]
   }
  ]
 }
