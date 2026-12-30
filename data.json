@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30 07:18",
+ "updatedAt": "2026-12-30 11:34",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1328,6 +1328,24 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": "北基管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-30 11:34",
+   "resultCount": 182,
+   "newCount": 1,
+   "summary": "台中管理處正向 1 則",
+   "findings": [
+    {
+     "title": "買了全新社區大樓，結果交屋後發現車子根本開不進去？\n台中潭子這條巷子，根本是當地居民每天上下班的真實夢魘。\n超過200戶新鄰居入住，大家卻只能擠在不到2公尺的夾縫中求生存！\n\n潭子頭家厝生活圈近年發展大爆發，得天街69巷周邊農地陸續蓋起透天厝，最近更有兩棟分別約130戶及90戶、合計逾200戶的社區大樓交屋。原本寧靜的農路瞬間湧入大量通勤、接送與採買車流。偏偏整條路被中央灌溉溝渠硬生生劈成兩半，兩側通道連2公尺都不到。別說會車了，尖峰時段根本是人車爭道的大亂鬥，居民出門常常只能無奈繞路。\n\n為了終結這種「看的到家但開不到」的窘境，立委楊瓊瓔與市議員賴朝國接獲里長黃聖明及居民陳情後，28日上午大陣仗邀集養護工程處、交通局、農田水利署台中管理處、台電台中區營業處及潭子區長劉汶軒現場會勘。養工處拍板定案，這項總經費約410萬元的工程，將由農田水利署負擔260萬、市府建設局自籌150萬。預計新設長約60公尺、寬3公尺、深約2公尺的箱涵幫溝渠「加蓋」，並同步改善長約60公尺、寬約11公尺的AC路面，一口氣釋放道路空間提升行車安全。\n\n這波改造不只鋪路這麼簡單。交通局將評估增設三色號誌及特種號誌燈；台電也配合辦理管線遷移與併桿，順便美化市容。針對過去上游曾有除草雜草落入渠道影響水流的問題，也要求農水署加強巡查清疏。里長黃聖明直言：「得天街69巷早期為農路，如今住宅聚集已不敷使用！」立委楊瓊瓔也強調，基礎建設必須跟上人口移入與都市發展腳步，會督促各單位加速定案與發包，兼顧灌溉排水與施工品質。\n\n買房看地段，但門口的路通不通真的更重要。把水溝蓋起來變大馬路，對外地人來說只是個小工程，但對當地住戶來說，可是每天出門不用再跟對向車輛「黑羊白羊過獨木橋」的終極救贖啊！\n\n#潭子得天街 #地方建設 #每天考駕照 #道路拓寬 #祐祐\n(圖／楊瓊瓔提供)",
+     "url": "https://news.google.com/rss/articles/CBMi8AdBVV95cUxPd2ExSV9iSGtKVVpQMFA4WjIzd3d5WE5VdjlJckpsY2xzeEs4bXJRdnRqUTJWX0dfd0JUbDM4RVlzWEN4bllUOEdTcEJIQXpJdXZ4alFmcF9nR0s0ZVJNeS1XSVQ1MkpqV2RYcWxKOEQxRjFjQnJJWnh3SzFXNkptZmN6aDRIc1ZDckd4ampjT3NYUkVTSFBZeHB0ZENCTm9iZVRFdS15cm80bmdvRVF1S3UwTlJtUkNEY1JvSXY1bV9qWHdXdnVlMmRtZmRnalRLVjFQRjZjbGRXTW95Vk1JdjhLb1EyOTgxLVFrUUs4X084V0NkYUVFbnJmY1hfMVVWVklpckRzUG5HTkpWZVlzSXNtUC1rNG92OUd3SjQ4QUF6R0MtdV9hOHRmTGd6VG1xQy1YMUxfUzZUZHZzTFd5NjFESUxLcThUUXkwTHFoYWdVdzZfY1FlaEROZk1BbU0tYVBYWDZJaG5GV3J5WW1BYmpvdEdqNjRUa3N1SGdnLS1zQUtkQ0NxNllMV0tJR0hyV0dFcnVsVzB0U2poMTh4QU1xN3ZhWWpqS2FkSjZuMEh0V3JjbWVsZlpRWklERnJ1N1lmMkVENEctclNUaXNhVExZUTNyTWp4Z0VSVGhrYUE0Z1h1bG1fT2ZLZnN4aFJGR3UwM0NJcVp4ZFpyRTRSUWRZbkFaUnZIQmhCU1lFb281bkpBQjBqVjBHYW5HYVEzSS01b3pvTlpIT3RiNHpuUm11VHg4Y09KREJ0THpDbzdURE4tTk9yTDVUQXhWQVdUNGdwaFo2QmVFdEhZelNjSlpfU3lUdGpNaW1XSm9FNkZEcEtUeGN0cnBmNUFNLXB3REs3TjBxaXJXNVY3cjhTMDFDa2p6c3ZxUlV1SlZISWFNSk9GMmxRemlIUHhFMW5ZZDFVaUtJQzZuby1qXzFqczN0UThzSTVPOEJLdFBUQlloVmQtOVZOOXhxM2tXVjlLYTQ3eTE1NW9BcVFnLTNOcGVJbDVrQnBxaGV1Wm9JS2k5WHk1bzFZMko1RnRXVl91Vnd2SV9GWlRQNFo4cnNxSTQyUEZELVdCQUw3Sm1wTHREV0NWQ1FKYVlRd2d1RHAzWW5JVnVycDZwOUMzQktLcFBQQnlUWUpsTDY2TXRFMWV3Tkp1NUZHNDZzVGwyQlJ0YkRfcE11MjlMNGUwazdLUVVpcUh4dDFRVHdocmotUkVRRVFsUkZzaGlLQXRDTnVfQmRjeHpUSUM0eklHTWFZU0lkbnprMUUzVXFwZUxMdmZlOFVVNGh0OVVKZ1BuRElqQnBBU3hGdWNlbzdSVXo2M01NQ2plVi1jQlBjM2JpdGk?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-30 00:18",
+     "category": "台中管理處",
+     "sentiment": "正向",
+     "reason": "標題含正向關鍵詞：改善、提升",
+     "office": ""
     }
    ]
   }
