@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30 16:19",
+ "updatedAt": "2026-12-31 00:05",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1367,6 +1367,44 @@
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLU5aQXhzUnlNNlZtTVlNSXVHcldpNlc2SlFTbnZUd1RNdnJxY21MclJJaEhDV01tbUJLX3NwcjRWNWxYU0dRX3pHWk8xWC1ZUU5GcUNTdTVuTWlkNDhpZUZwcW96a0xGS1BsSk9hWmNBNHNsdmJsR2lIQks4VkFwMFFxM1A3YXM?oc=5",
      "source": "彰化縣政府全球資訊網",
      "publishedAt": "2026-12-30 14:06",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "彰化管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2026-12-31 00:05",
+   "resultCount": 132,
+   "newCount": 3,
+   "summary": "其他管理處正向 2 則；其他管理處負面 1 則",
+   "findings": [
+    {
+     "title": "今年6月26日米克拉風災重創竹北東海里，造成當地 淹水災情，民眾反映每逢颱風🌀或豪大雨🌧️，竹22銜接豆子埔溪支流犁頭山溪的T字路口，因水流直接衝擊對側護岸，造成水流壅塞及周邊淹水，影響民眾生活甚鉅😥\n\n今天與彭信康代表、農田水利署新竹管理處、縣府工務處水利科、竹北市公所和里民共同現勘，研議改善方式。\n\n🔍目前現場初步研議改善方向：\n將原護岸調整為約45度斜向弧度，讓水流減少直接衝擊護岸，順勢轉向，並評估將護岸基礎向下加深、修整護岸，讓水流更加順暢。後續將進一步確認工程細節及施作可行性。\n\n💧水患問題不能只在淹水後才處理，我會持續追蹤後續改善進度，希望透過實際工程改善，降低強降雨造成的淹水風險，讓居民生活更安心💪",
+     "url": "https://news.google.com/rss/articles/CBMi0wdBVV95cUxQU3RkcVNmVU5JWDd2aUk2a2ItQ2Uya1NPNFh3c0JFcVJEYVpUT2F6N0huWWFJV19MRlU0cmExUmVncE1ldFFkNU8zaFM2dXFzTGNJWlZZMC1faFlOU1ZqTERIeFRQRG5lenNiVU8tdTYycGxiQnpUd0V4N0dsMlV5cTl1QnlOaVNFcFZOZmVzSFpoRzlZZXI2RVpGUks2SXZyQmZuRDA0ellacTU2SUlSZmlMZHg2emEtQ3dIZkhHdHE0ZGItMFdoZ2tDV0k4OW1pSWJySkJCbkJzVjJ5ZDVHeGc4NDBRTWRESE5HOTJMQUVOcF80UXhXRjhaRnh3VW4wVTlMdVpSMmFtQjlIQW9CRUd2RXFUUDJnSFN4eTE0ZHdUamt6LTFYSWZGTTdpUHNjNkU4V0g2c2g1Sm50VXN4S3J4aFFqNVJ2TXlSbDdOay02ZmFTYmtHRDhEYk8wNjd0R0ZIQlA0TkxNYWxuS3ZjTGxyc01KWlY3cDA0cTFjLXJ4dlBEYmh1ZU9MN1dWZy0tWlZNLVpoYnF0LXZSN1plZFpQeWZDbkpFdlJ2UFRMejB0N2FFMXZPaDMxLWZFdWF5TnJqQW1JUWdLNC1GbWNPek52YlBzU21yd1NUdnZXMDNISlZ5cDhQdGJoUjlWQ1hZNXd2ekNidmNNVjVONGd5NjNKdjNjVVZHMXlQT212Z1RhT1dUWm1SLUwwSmcxQ19qcFFMRGs5aVVIcnpZVEM0QmVDb1pOdHJIRWhMNXNGbEZxR2NPT1VrM3JHZXZxYnJzdXl5V0Q3SzJ3NzltdDFIcFBTOENOUnVyMDVxekt4WVR0WEplNEtPbFJoUk83d1VPSDJlTHluMnU4TXI5TTF1Nmdoc3ZPWU1VWGtIb1hUclRnSmdBcVl0S09oN2FBVUtQamtydGhoLWx2eGE4ZDdFOXl5SmVkOG5EVlM0emNxclNteDBPRTM0NWpTeXoxS2RWNE82TXRnejdLVTc1OS1RaFFWcGNteThGRG1jLVpVSTlMaVh3c0YxWVpDTDFSTGxVLWJXVlA1TG42NUlNcW03TGI5R3pFQ0xXSVdlamlkOGFGZ2RwcHBMcjd2ei0tdmhDcVp1dWNGZWVxVVBhWkRMRk13cm4waDE5SjZvWmJteVhuM1VKWlJacDktOGxBNlNZN242eVdjbWtzRkFfck9KQ05UTHNZd2stQThoS3Z2MjYzMXhxV3hES1RGOGxYdHctMEd4aTBmcDJ1eTdCR1l4eUV4UWxnekV5c2ZMYWlQQll2c3pRNDBXd0tiMk9fMVlVbUpR?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2026-12-30 22:30",
+     "category": "其他管理處",
+     "sentiment": "負面",
+     "reason": "標題含負面關鍵詞：淹水",
+     "office": "新竹管理處"
+    },
+    {
+     "title": "轉知-農業部農田水利署彰化管理處116年第1期作濁水溪系統實施輪灌公告及日程表1 份",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZY0t4aEFTbkRBb2RnNm1RTE5lZ2lHVnJubExCZEc1a0luQXVOOU1sWUZYVWpfZjVMcURxMG9UbGVyU3B5Nk1WQmk2YlRjMmtJMi1IRnZiMUp4c21JRzJwNU9yYm5DWDZPWEk5MkRzcmg3NnFjOUE?oc=5",
+     "source": "lukang.gov.tw",
+     "publishedAt": "2026-12-30 21:07",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "彰化管理處"
+    },
+    {
+     "title": "【轉知】農業部農田水利署彰化管理處116年第1期作濁水溪系統實施輪灌公告及日程表",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZHFldzdOQVkzdzgwdExCSF9BTjdpcUZ6SllScV9Oc1MxbjQ1ZjdVbU1yREE2QTFqU0x0ZTdaRk9peXduUTdRZVM4QnpKWVVxbGR4VjJtMzViZDZMU0JOTzBxR3hDaEpSSnlPaUFLUEFjNHlCMWhsZWp0elVUREVWRFBpWm9OQQ?oc=5",
+     "source": "彰化縣政府全球資訊網",
+     "publishedAt": "2026-12-30 17:28",
      "category": "其他管理處",
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
