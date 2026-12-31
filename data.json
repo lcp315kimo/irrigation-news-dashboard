@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01 00:24",
+ "updatedAt": "2027-01-01 07:17",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1497,6 +1497,34 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": "瑠公管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2027-01-01 07:17",
+   "resultCount": 127,
+   "newCount": 2,
+   "summary": "其他管理處正向 2 則",
+   "findings": [
+    {
+     "title": "農業部農田水利署七星管理處",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyTy1MYW1wUWFOanFud2FRY3A3ZTEtQ2w3a01vNFhlYzFHSjY5NkR4OWxzaS1nSlJHYzlESUJicXZIcFM3N1RHLVZjUlZjU3ZVMXB0cl9zellYdkhMbmFacFB4V1lzcGVVMEZ1ZW9QVTdvbk51?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2027-01-01 00:23",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "七星管理處"
+    },
+    {
+     "title": "修正「農業部農田水利署七星管理處農田水利事業區域」（如附件），並自即日生效。",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYVlGRjE5dFg0bXBTUlkyTTROdlZmWHdibXhxckczeWliZldjUEp0TXF4alZyZUVzbTlwRWhxTlBxQl9ycTVjcWU4OW9aMVlmZ2VQbVdZZkRwQ1YxRjFfYU5hWUc5RDhsaHFyZjJEZVNBbmE1ZzRjeGtoVXJCc2VnWUY5MEdHVU03RnJpdEM4SjBCeXN3dFNXTHJ2cWYzbzl3aS1wLTk0UlFMMGE1SlFrelEtc1kxWFBOdlVJM2l2UDN0VWFQcUlJS1JsdElKV1E2bU9xZ0NB?oc=5",
+     "source": "行政院公報資訊網",
+     "publishedAt": "2026-12-31 13:49",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "七星管理處"
     }
    ]
   }
