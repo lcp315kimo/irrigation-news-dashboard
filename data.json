@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31 16:20",
+ "updatedAt": "2027-01-01 00:24",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1479,6 +1479,24 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": "北基管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2027-01-01 00:24",
+   "resultCount": 102,
+   "newCount": 1,
+   "summary": "其他管理處正向 1 則",
+   "findings": [
+    {
+     "title": "農業部「科技農企業雙軸轉型躍升發展」科技計畫",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zLWpBN2l3a0FjVUJIVUNzSzBFa0ZFOVVreGtYYXI2MlluRmdNeDhWQ2lkWHJVbmFEemtyYVRjSGhWRE9QNmxJR2NyenBydEdmLTdicTBQbjZ2aGdLMEd6TGZRMHZENlJWREVN?oc=5",
+     "source": "瑠公管理處",
+     "publishedAt": "2026-12-31 02:32",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "瑠公管理處"
     }
    ]
   }
