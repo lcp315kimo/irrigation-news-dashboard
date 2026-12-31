@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31 07:17",
+ "updatedAt": "2026-12-31 11:44",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1418,6 +1418,44 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2026-12-31 11:44",
+   "resultCount": 166,
+   "newCount": 3,
+   "summary": "其他管理處正向 2 則；農田水利署正向 1 則",
+   "findings": [
+    {
+     "title": "公告農業部農田水利署新竹管理處申請地下水農業用水水權展限及變更登記。(O0109547)",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTk1SSTRacV9CU3BubkthSkQ1WnBHSlN0UlZiLXhoY2Y1TGZ5U0k5MVcxV2FTZVcwck9EaVNoa05mVDFTMHJqeWc0YUJ3YWttSkpDak1tc0hSelJZWU8yV2xkbGRRcFV2SEo1dmVjWm9tcEZSNncxQmE5NE5BWjU0eFliT0RocXl0YVFWUV96VWJrMkpQdnc1VTZ2ZzNKaFI0dGxGXzNTbGdjSURNTVRnekxjWnI?oc=5",
+     "source": "新竹市政府全球資訊網",
+     "publishedAt": "2026-12-31 04:40",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "新竹管理處"
+    },
+    {
+     "title": "修正「農業部農田水利署宜蘭管理處農田水利事業區域」（如附件），並自即日生效。",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVW9na0ZuWVZBd1JERU5ZTXAtR0dRLVlMWms3UFJGNVZlbFdhNFZpT3p1RE1oSXI2VTY5RWMyNXdldFJURm5taGdqdHNCNUF5R1J0eHRqODduWkRKR3pFY1JxVHM1RW85d0RJcmdfOTFxMmljZzBLb0NMRHBWYnRLbVNKMm83ZmRBd3Y4R1REMU4ybTJBWTY2SHBRZXpiMFVCSTc5RGRxX3ZBZG1vdXdMMDdhQmpjekpwZVNya3p1dGhUZmZvQTFkUnlRdkgwdnh6NmJTY1Fn?oc=5",
+     "source": "行政院公報資訊網",
+     "publishedAt": "2026-12-30 22:04",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "宜蘭管理處"
+    },
+    {
+     "title": "農業部公告中華民國115年12月30日農授水字第1158054833號主 旨：修正「農業部農田水利署北基",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSG5Iczhyd19yTExwdjVlNklwZTFfUHRqTTFDb0ZjRzFMUUQzOXdFa2QxN0xMUXNkeVA4ZnUwZVhvSGl2WlJiN05wQ1dob21oMU0zT0ljR3lxbGZHWXNEV1FOR3haZUMyRzc1QUF6S2F0bHhPLXItMm5WMFJBcTk1VVZqR1FxSWdvUk5YV1ZuUXJxdGFHRXpZ?oc=5",
+     "source": "行政院公報資訊網",
+     "publishedAt": "2026-12-30 18:57",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    }
+   ]
   }
  ]
 }
