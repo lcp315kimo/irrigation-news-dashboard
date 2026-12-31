@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31 12:18",
+ "updatedAt": "2026-12-31 16:20",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1463,6 +1463,24 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2026-12-31 16:20",
+   "resultCount": 135,
+   "newCount": 1,
+   "summary": "其他管理處正向 1 則",
+   "findings": [
+    {
+     "title": "修正「農業部農田水利署北基管理處農田水利事業區域」(如附件)，並自即日生效",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE02Nmx5aVo4Zjk5YzRvZ3Nzc2YtcDgyXzRXdWpaeXRLeUY5OW5mT2pucWhLc3lBUU9LcnUwVzU4b0tMeEZkTmpTdFFkSDVYdzBnQWE2OUpuY1FZeS1QdXJtRDJNT21rVDJmS2JJWnpKU09UQQ?oc=5",
+     "source": "農業部",
+     "publishedAt": "2026-12-31 10:50",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "北基管理處"
+    }
+   ]
   }
  ]
 }
