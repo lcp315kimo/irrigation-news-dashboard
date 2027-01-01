@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01 07:17",
+ "updatedAt": "2027-01-01 11:50",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1525,6 +1525,34 @@
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
      "office": "七星管理處"
+    }
+   ]
+  },
+  {
+   "checkedAt": "2027-01-01 11:50",
+   "resultCount": 107,
+   "newCount": 2,
+   "summary": "其他管理處正向 2 則",
+   "findings": [
+    {
+     "title": "修正「農業部農田水利署南投管理處農田水利事業區域」（如附件），並自即日生效。",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeFhGSDcyTDZocURDYlJ0c2dtZHlHZTRvZU9xd0VrX2h6OFF4N2tXOGRvOGRORmtVY3FmU1Z6bjVqSWhObzFuYVc4eV9jY2VyOU1ZZXRPcU81YjJ6bG95V3lUQmpLeW8wMWMxQndlOXhGRGdFMHI4c2c1ckphb0lxXzhhUkJSdnlsQldJakVkc0lfYjhQVmlmYWIxdVBMamNUR2ZHZHlGa2oxcFVyWTY4V3p2Qm9ESC1JMll3eWlvRS1nMjVFRmhfdEVFd0hsR29KV3ZNSXNR?oc=5",
+     "source": "行政院公報資訊網",
+     "publishedAt": "2026-12-31 21:37",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "南投管理處"
+    },
+    {
+     "title": "修正「農業部農田水利署彰化管理處農田水利事業區域」（如附件），並自即日生效。",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNeDBZeE1kbml4LTFDOWZXUWhKT1BGdUl6OUFiWVF6VzQwUi1iXy1rOUVqdUtlN3lnU1JPVUNERGUweTVCb09NMVpZVUJEU05uTE5oN085TFpZeGtwUTBMTmNWLTBBTlc3R3N5RVBvOHlaSWVtTk9qWTZ0X0p5cWZFbzN2RlZlclFXRkNpdUtuSkdia0tkbmJtSVVYSkRWMWJpcGE3SFdQV0E3MVRpX3AxNUVNdVk5Y1BHbUg0NllFN3k0NnpyTHg4YnRlUlhOdW5uMUltLU13?oc=5",
+     "source": "行政院公報資訊網",
+     "publishedAt": "2026-12-31 12:12",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "彰化管理處"
     }
    ]
   }
