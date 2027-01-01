@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01 12:18",
+ "updatedAt": "2027-01-01 16:18",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1562,6 +1562,24 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2027-01-01 16:18",
+   "resultCount": 118,
+   "newCount": 1,
+   "summary": "其他管理處正向 1 則",
+   "findings": [
+    {
+     "title": "修正「農業部農田水利署新竹管理處農田水利事業區域」（如附件），並自即日生效。",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdHc2UEJlMWtBa05CWjJBVVVSeHZiZ09Dck9mSndxRl9zZkVoVUxNOUlIYUV1ZXJIeHVUQWlrZG1UT3ctZHUtUE0zMGNxamZnaHByaG1ZaWdIZUlJVEtSYXZKYjYwT2lJa24tc0JPSlk3QUtxbWhZbEtNMFVzRWlsVzU5YzBuY18tdjllZFNQbERxU2lsUjRWX0RDVHhCSHNULXIyR3FGc19NdjZ3eVgzckw3dWNhOTdiSkFMVVlObnZRZ1o0Nk9ad0RpYzlPV3Vsd0g5SHV3?oc=5",
+     "source": "行政院公報資訊網",
+     "publishedAt": "2026-12-31 22:23",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "新竹管理處"
+    }
+   ]
   }
  ]
 }
