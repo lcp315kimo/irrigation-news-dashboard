@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02 00:41",
+ "updatedAt": "2027-01-02 07:17",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1587,6 +1587,24 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2027-01-02 07:17",
+   "resultCount": 124,
+   "newCount": 1,
+   "summary": "農田水利署正向 1 則",
+   "findings": [
+    {
+     "title": "公職人員利益衝突迴避法第14條第2項公職人員及關係人身分關係揭露表範本",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LMkYzaTdaWExLekxxODFsc0dtQ0NESFpTR1B0WGs3Wm5CY2tZUlNLaHZ1a1VGOGpkajA2X005RERESjUySk1FY2hCbnhnd180OV85azdyaGRkSnlmTVgyeGJuVUlhTFA3My11LVVEWQ?oc=5",
+     "source": "農田水利署全球資訊網",
+     "publishedAt": "2027-01-01 08:24",
+     "category": "農田水利署",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    }
+   ]
   }
  ]
 }
