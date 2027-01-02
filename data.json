@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02 16:18",
+ "updatedAt": "2027-01-02 23:19",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1647,6 +1647,24 @@
    "newCount": 0,
    "summary": "本次無新增新聞",
    "findings": []
+  },
+  {
+   "checkedAt": "2027-01-02 23:19",
+   "resultCount": 73,
+   "newCount": 1,
+   "summary": "其他管理處正向 1 則",
+   "findings": [
+    {
+     "title": "農業部農田水利署苗栗管理處",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UYkx3ZE5VcV9OV2xZczVMYk10Mm1YdXVabVN3NVFHaVlTVHpmRGEtYlFHM3Z4a0JHTmE5X242V1Q4Sy1SeUF0NWx3bWUtTWI2VTNsSjNMWUVweDRhZmpFbTFZVHNnTDgya3Y4eFpYZWVpMXU0REE?oc=5",
+     "source": "苗栗管理處",
+     "publishedAt": "2027-01-02 10:21",
+     "category": "其他管理處",
+     "sentiment": "正向",
+     "reason": "中性報導，依規則歸入正向",
+     "office": "苗栗管理處"
+    }
+   ]
   }
  ]
 }
