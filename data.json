@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02 07:17",
+ "updatedAt": "2027-01-02 11:31",
  "schedule": "每天 07:00、16:00 整理過去 24 小時新聞（公開頁 07:17、16:17 更新）",
  "checks": [
   {
@@ -1602,6 +1602,34 @@
      "category": "農田水利署",
      "sentiment": "正向",
      "reason": "中性報導，依規則歸入正向",
+     "office": ""
+    }
+   ]
+  },
+  {
+   "checkedAt": "2027-01-02 11:31",
+   "resultCount": 102,
+   "newCount": 2,
+   "summary": "農田水利署負面 2 則",
+   "findings": [
+    {
+     "title": "北基農田水利會紐澳水利工程參訪(一)流奶與蜜的紐西蘭\n\n1997年4月底，我參加的北基農田水利會第一次邀請會務委員參訪先進國家水利工程，由會長帶隊。\n\n第一天晚上搭機，隔天一早抵達澳洲雪梨，這個城市我約十年前已去過，是世界上能讓我喜歡的極少數大都市之一。導遊帶我們快速走過幾個重要的景點後，在雪梨海灣內的遊艇上享用午餐。\n\n這群老農民會務委員搭了一夜飛機，整個早上沒有休息的走遍雪梨市區，在遊艇上竟然拿出自台灣隨身帶來的幾瓶烈酒，划起酒拳，讓我嘆為觀止! 難怪他們在會務委員會議開會當下動起手腳時，都是虎虎生風。晚上喝酒的陣仗就更驚人了，原來他們托運行李中皆是烈酒!\n\n下午前往離雪梨不遠的Community Relation Education Centre 的水庫參訪，此水庫的規模不小，以澳洲乾旱的氣候條件下，這個水庫讓包括雪梨在內的新南威爾斯省不用擔心無水可用的困境。\n\n我們專家學者委員中，有一位許銘熙教授，他是當時台大農工系(民國90年，更名為「生物環境系統工程學系」)的教授，後來曾任國立聯合大學校長。他是真正的水利專家，雖然我是他台大土木系的學弟，但去年初我在此粉絲專頁中提過我只是撈過界的混混。\n\n隔天一早，我們就搭機到紐西蘭南島第一大城基督城。紐西蘭有南北兩大島，南島的畜牧業與峽灣地形特別吸引人。我們在前往位在南島正中央的Lake Tekapo路上，觀察其山澗中的溪流，由於上游冰河切割河床兩側灰白色的石塊，許多石粉懸浮在湍急的溪水中。這全世界最乾淨的曠野溪流，就像聖經裡所描述的流奶與蜜應許之地。\n\n整個南島只看得到混凝土及奶粉工廠兩種工業，其他幾乎都是畜牧業。一路上都可發現滿山遍野吃草中的綿羊，也常看到野放的乳牛、馬及鹿。\n\n次日上午，走訪Lake Tekapo西邊的Mount Cook國家公園。Mount Cook幾乎與玉山等高，走在半山腰，地上沒有一片雪花。但感覺觸手可及的山頂處舖滿了永凍的雪，在這南半球的初秋時分，這景象有些令人無法想像。在半途中來到Pukaki湖的水壩，我們受邀參觀其水庫供應的水力發電廠，與台電大甲溪流域的幾座水力發電廠並無二致。\n\n下一天，我們走訪位處南島西南方的Milford Sound峽灣，此峽灣地形與北基水利會幾年後再訪挪威的巨型峽灣有些不同。峽灣是古代冰河往下游緩慢滑動時，將河流兩岸及河床切割所形成的低窪地形，海水遂侵入填平。",
+     "url": "https://news.google.com/rss/articles/CBMi6AdBVV95cUxPNG5IUW1rckd4LUdSZm1LbmxzTmh4NzVWQ0R0Sjhpd294ak4yQW5rU0tyWnMzZi1BUWl2a19CSGhXYmg3MkJnaWxvNlo1MHNCTFhGT1dyTFJud2drUWlxdGtxSGpTNTNrTWh3Qm5BeFJNSVJLenAwMVZwekRDaHRoOExnbzRDUmFNaUdUaERzb2dsRjNfTjhUU01xOE5DeDZ5cUlheVNDWU1pbGFmLXJXSkRXd21waXJCNi1BaEdVSDRsODE1LUF0cWRaZEl6b2JRcmZPSldsN1RrUDdsbWIwbG0yZzc3M3JHWXdmN3BFODdFWHhtd3VtTjZ2VnowOHNGbXdPSTc1Qm1aczRmNFIzR3A2eTRydHF0WlRLZnNaU0tHMThtazAwaWF5TElMMHJHRTQ4NElhNDVIMmFvd3NaMFowMFZ3RTM5bmxwSUduX0dZWjFJYl9aQl9PRmUxR0sycGkyMmRYSFAyQmlTdFVwbkpmYkZlNVNSYm1nWmVnQzdObGVxdmdvdVlvQ3h6Q3hhc0xoT1VOWl9XVkQ1OFFiaEVvMng3ZVNvclM5R1pLeElmTFA0UjNJTzBpc01lc3hyN3U3czRIX3lzNUhGYzJaMHljZnRHNEo5WUF1TW1QUVVTMGpxR3hGemR3QUVsNHh1TWVjVHJqYlBWMTF2bVJoRGZNamdTUUxjelpSektYalFPWmFpZVo2Q0FlRzdMY1dzUzNLMTR4WEpPMnBuOW84elZQOWU3M3hvMWZob3ZQWENEaGxOMzNLa0pSSndoTXhudmo5Z1FmTklYcXdNSkVFemRHUUxrTWh6OERRYzgzaEZ3NmtMVnpTQ05KenJlbTJ6ZG9BMklnWk1VdkpkWF9oOHNfNXhDb2FDc0M0VnZ5bHB1Vi1aZ2gzcEJjTm1nc0hVVEx1aE5EbXlLdU9PaTdteERaNzZveUlBMWtDaXFwd0tIQWNpWEtMdXZsZ0hMUWtldUtHWXdrRG9TNWs5a2pURnhkWDRvRnBsR3ZGRHF2YnVZRVNNc3JHbzQ3eFdSTG9UZnpXdk1salFhdHZaWWNCTGV2QVdMZENWenByby1zUWlMX01UUWo2emxzSVN5Q2Z6M053cExuZTBaQk1mczFpZG5OTWlTQXlxX3M4bHRJaF9lWHc0QS1WV0Z3MVJtVk9TaUpfVjRIZEZKLW1TZjBfZVRhQkU5czgyYUF4ODU3ZEtKNXZEcFE5WnJIUzFLWldSMHRjRG0xNkJXZEdPajBtZHdoMFJLSzN0QTJHWmpnQ0NIY2FDTGVGN185OS1oMkxHeHBKOU1VQk1vYnN3SHFiN2lUazNOQ1Nq?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2027-01-02 07:39",
+     "category": "農田水利署",
+     "sentiment": "負面",
+     "reason": "標題含負面關鍵詞：乾旱",
+     "office": ""
+    },
+    {
+     "title": "選戰狂打的水庫光電板要搬家了？\n近4成民眾對水質「不放心」，總統正式下令研議遷移！\n\n水庫鋪太陽能板到底會不會污染水源？這題在九合一選舉期間吵得沸沸揚揚。1日總統賴清德親上火線表態，他強調科學研究目前並沒有證據顯示光電板會污染水源，但政府不能無視民調顯示「近4成民眾仍感到不放心」的現實。\n\n為了避免社會疑慮繼續擴大，賴清德已明確指示行政院，研究將水庫的光電板移至滯洪池或其他適合的地點。而對於這項能源政策淪為選戰攻防最激烈的題目，甚至造成社會影響，他也坦言感到遺憾。\n\n對此，台南市長陳亭妃第一時間表態「樂觀其成」，喊話行政院盡快落實總統的政策宣示。她也特別點出，目前整個台南只有「烏山頭水庫」設有1座光電板，且該設施屬於農田水利署的管轄範圍。言下之意很明確：後續要搬去哪、配套怎麼做，權責全在中央，相信中央會有自己的規劃與處理方式。\n\n畢竟每天喝下肚的水，大家難免都會用最高標準來看待。不管科學數據怎麼說，能消除民眾心中的疙瘩才是最實際的。\n\n你覺得把光電板改放到滯洪池，會是個兩全其美的好解法嗎？\n\n#賴清德 #水庫光電 #順應民意 #政治攻防 #祐祐\n(圖／翻攝自臉書)",
+     "url": "https://news.google.com/rss/articles/CBMimAhBVV95cUxQc2NWYnFOVXVhcE5MWlRsc0w2LWdIV3VmNW5FZ0JLQURDWnFzWVlOd3Z3c09HU1h0MVJQdnp3dDhnOG83YUN3dV9YNnNsTnNVZWh1NFh0bncwRVF4ckctU3RNdHpScUJnYl9iQjMwblV1SHQxd05BRVBrazJzWVhNMDBrajFrdmkzR3VGaXBSY3NFQkxpemNZaUxHWW1IdlBid2laWTdMVkRVVV80d2hWN2RBVWlYbFYxalhpSkR5bUs1SmxESXAxRFVkVFNOMndMSmhhbGNkeDJmaFZlYnd0dVc3MlBBR1AxZHhUeFJlR2NtZF9CTG55bU9kdnM3SDJBY19Na3pmeE9Zbjlxc1F6WWZ5UHc0VG1fY1NzZjVRWG53OTI5dnlNNTF2a1JEa3gyS05MZG9vNFV5QVh1bXU1Q2FwbHJudng5MHJOenkxU0FUQ0pnanpqc3ZhZ3lPamdmdXBGZkhWVE9wRk9oenRoaFhzVnBEMkJQY2FmT2dEVlZSOXB0ODA4TXhCRW1EUU5YUWdDWnJwbTk4VEVjMU1EM1hoTm5UUmoydVpxdkJKcVA3MTRPQWNXZ2RlVWJtaFloMkJmOUhDVDFoUlFHb3ZnSmIxMGY3RDd6ZTBPQnp1SHdSanFxbnE4cXMzS0k3R21TMVM0UFJvNEJub1NCRzlWeWQxd2ctb0RvZ2ZNR1hya1VJTU9lWkZRdlIwbVF2amJIY043aS1iV1lWY3BQcXM0RGs1UGdIYTdfUDRHQW84Z25MNFpqZ1VWbE92M1Q4eDh5QlJwcTNLZ3NxZWE2ejlpek9NZHQ3YzZSYmlTSUM5V05Jd0N5WVJVWHZBNkJTaU1Pc2R2Rk9sdmJJaE1rTDFyZnJSQ0pudWhPUnBrN0djZmpGcDZFWlhQQl85N3lYTjRxNEw1c1lwOG51dmFrblItdllxc0RBdkZndlR3bGt5ZzhaTXN4N05UMHJ3MG5XNkQySEhDalN4emh2ZjhrU25hOWVqd1JBYjIxT2VISWxqdl9uUG5HNjRPY2ZGT3R4QU04VlBrSF8yS0p5TjNxd2FmdXBrazZzU3N3SXNyQUdLbUF3OVJvZ01zV0JUSjZobUZXbVN1SEFXRFRLMjhEY0Rhd0pmNHpTTVU0Y3VEZEZzTkFmZVdJZ29YaldHbHV0SUdYR0toS3c2N3cycC1iQWlMekIyZl9qcncwQUVKRUlIZjhZQ3M3WF83VXVTc0tzUENYNzFfN3BvYmdSaGYxZ0x0SHZ6YTVmWDF0c0Z3LS1pbVRLSTJXOEwtcXJPR1RDam02bWtUWVR3VE5QRGVUUDNmWGZQaE9aTjlFaHdIektaeWVfZzlIbkh3WnVNdjFLMXRWSXg0a0pZdFpSM1RpSEdNM1lJczkwX0RW?oc=5",
+     "source": "Facebook",
+     "publishedAt": "2027-01-01 20:18",
+     "category": "農田水利署",
+     "sentiment": "負面",
+     "reason": "標題含負面關鍵詞：污染",
      "office": ""
     }
    ]
